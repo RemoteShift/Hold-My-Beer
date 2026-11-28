@@ -16,20 +16,9 @@ public class Singleton<T> : MonoBehaviour where T : Component
     {
         get
         {
-            if (_instance == null)
-            {
-                // Menu and storyboard keep configured gameplay objects inactive.
-                // Reuse them instead of creating an unconfigured duplicate.
-                _instance = FindFirstObjectByType<T>(FindObjectsInactive.Include);
-                if (_instance == null)
-                {
-                    GameObject obj = new GameObject();
-                    obj.name = typeof(T).Name;
-                    _instance = obj.AddComponent<T>();
-                }
-            }
-
-            return _instance;
+            // Player components require the bindings and references on the authored player prefab.
+            TryGetInstance(out var instance);
+            return instance;
         }
     }
 
