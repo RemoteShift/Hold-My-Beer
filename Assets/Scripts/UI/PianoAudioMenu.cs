@@ -14,7 +14,7 @@ public sealed class PianoAudioMenu : MonoBehaviour
     public CanvasGroup panel;
     public UnityEngine.UI.Slider musicSlider, sfxSlider;
     public UnityEngine.UI.Button backButton, openButton;
-    [Min(0.05f)] public float travelSeconds = 0.45f;
+    [Min(0.05f)] public float travelSeconds = SharedSettingsMenus.DefaultTravelSeconds;
     public bool IsOpen { get; private set; }
     public bool IsTransitioning { get; private set; }
     private Vector3 homePosition;
@@ -94,7 +94,7 @@ public sealed class PianoAudioMenu : MonoBehaviour
         float startFov = menuCamera.fieldOfView;
         for (float time = 0f; time < travelSeconds; time += Time.unscaledDeltaTime)
         {
-            float t = Mathf.SmoothStep(0f, 1f, time / travelSeconds);
+            float t = SharedSettingsMenus.TravelCurve.Evaluate(time / travelSeconds);
             menuCamera.transform.SetPositionAndRotation(
                 Vector3.Lerp(startPosition, position, t), Quaternion.Slerp(startRotation, rotation, t));
             menuCamera.fieldOfView = Mathf.Lerp(startFov, fov, t);

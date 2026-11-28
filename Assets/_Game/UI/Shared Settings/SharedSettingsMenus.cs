@@ -4,6 +4,12 @@ using Unity.Cinemachine;
 /// <summary>Shared world-space settings that remain active independently of the title menu.</summary>
 public sealed class SharedSettingsMenus : MonoBehaviour
 {
+    public const float DefaultTravelSeconds = .38f;
+    internal static readonly AnimationCurve TravelCurve = new AnimationCurve(
+        new Keyframe(0f, 0f, 0f, 0f),
+        new Keyframe(0.5f, 0.5f, 2f, 2f),
+        new Keyframe(1f, 1f, 0f, 0f));
+
     public Camera mainMenuCamera;
     public Camera menuCamera;
     public CinemachineBrain cameraBrain;

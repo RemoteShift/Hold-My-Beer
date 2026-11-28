@@ -83,8 +83,9 @@ public sealed class ReceiptControlsView : MonoBehaviour
             previousBlend = sharedMenus.cameraBrain.DefaultBlend;
             blendOverridden = true;
             sharedMenus.cameraBrain.DefaultBlend = new CinemachineBlendDefinition(
-                CinemachineBlendDefinition.Styles.EaseInOut,
-                sharedMenus.audioMenu ? sharedMenus.audioMenu.travelSeconds : .45f);
+                CinemachineBlendDefinition.Styles.Custom,
+                sharedMenus.audioMenu ? sharedMenus.audioMenu.travelSeconds : SharedSettingsMenus.DefaultTravelSeconds)
+                { CustomCurve = SharedSettingsMenus.TravelCurve };
             SetInteraction(false);
             receiptCamera.Priority = 30;
         }
@@ -115,10 +116,10 @@ public sealed class ReceiptControlsView : MonoBehaviour
         var startPosition = camera.transform.position;
         var startRotation = camera.transform.rotation;
         float startFov = camera.fieldOfView, startNear = camera.nearClipPlane, startFar = camera.farClipPlane;
-        float duration = Mathf.Max(.05f, sharedMenus.audioMenu ? sharedMenus.audioMenu.travelSeconds : .45f);
+        float duration = Mathf.Max(.05f, sharedMenus.audioMenu ? sharedMenus.audioMenu.travelSeconds : SharedSettingsMenus.DefaultTravelSeconds);
         for (float elapsed = 0; elapsed < duration; elapsed += Time.unscaledDeltaTime)
         {
-            float t = Mathf.SmoothStep(0, 1, elapsed / duration);
+            float t = SharedSettingsMenus.TravelCurve.Evaluate(elapsed / duration);
             camera.transform.SetPositionAndRotation(Vector3.Lerp(startPosition, position, t),
                 Quaternion.Slerp(startRotation, rotation, t));
             camera.fieldOfView = Mathf.Lerp(startFov, fov, t);
