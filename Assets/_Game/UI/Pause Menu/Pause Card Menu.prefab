@@ -45,7 +45,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41f27e04295953d40ae21940c64635cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseCardMenu
-  mainMenu: {fileID: 0}
+  settingsMenus: {fileID: 0}
   restarter: {fileID: 0}
   stage: {fileID: 6521107186186668790}
   cardCamera: {fileID: 8324245676963498260}
@@ -59,12 +59,12 @@ MonoBehaviour:
   browseSmoothSeconds: 0.075
   openSeconds: 0.34
   browseRepeatSeconds: 0.3
-  continuousStartDelay: 0.24
-  fastBrowseRepeatSeconds: 0.095
+  continuousStartDelay: 0.2
+  fastBrowseRepeatSeconds: 0.15
   browseAccelerationSeconds: 0.14
-  browseDeadZoneHeight: 0.045
-  continuousBrowseStartHeight: 0.16
-  fullSpeedDistanceHeight: 0.28
+  browseDeadZoneHeight: 0.14
+  continuousBrowseStartHeight: 0.25
+  fullSpeedDistanceHeight: 0.45
   backdropOpacity: 0.52
   fanDegrees: 10
   backgroundBlurShader: {fileID: 4800000, guid: 88ae118da0ab0824c8862d2c7c274155, type: 3}

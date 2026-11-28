@@ -251,7 +251,7 @@ public class BottleResultsScreen : MonoBehaviour
         else
         {
             IsAwaitingNext = true;
-            // Keep a black transition screen until the next part is connected.
+            // Hold the fade while the level flow takes over.
             instruction.text = "";
             onFinished.Invoke();
         }

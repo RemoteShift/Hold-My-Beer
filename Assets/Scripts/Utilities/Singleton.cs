@@ -38,7 +38,8 @@ public class Singleton<T> : MonoBehaviour where T : Component
         if (_instance == null)
         {
             _instance = this as T;
-            DontDestroyOnLoad(gameObject);
+            // Nested player components share the lifetime of their persistent parent.
+            if (!transform.parent) DontDestroyOnLoad(gameObject);
         }
         else if (_instance != this)
         {

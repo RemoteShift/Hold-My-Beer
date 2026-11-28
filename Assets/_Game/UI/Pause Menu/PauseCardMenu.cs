@@ -19,13 +19,15 @@ public sealed class PauseCardMenu : MonoBehaviour
     [Header("Presentation")]
     [Range(.04f, .3f)] public float browseSmoothSeconds = .075f;
     [Range(.15f, .6f)] public float openSeconds = .34f;
+    [Header("Pointer Browsing")]
     [Range(.15f, .7f)] public float browseRepeatSeconds = .30f;
-    [Range(.1f, .5f)] public float continuousStartDelay = .24f;
-    [Range(.06f, .2f)] public float fastBrowseRepeatSeconds = .095f;
+    [Range(.1f, .5f)] public float continuousStartDelay = .45f;
+    [Range(.1f, .3f)] public float fastBrowseRepeatSeconds = .20f;
     [Range(.05f, .3f)] public float browseAccelerationSeconds = .14f;
-    [Range(.02f, .10f)] public float browseDeadZoneHeight = .045f;
-    [Range(.08f, .3f)] public float continuousBrowseStartHeight = .16f;
-    [Range(.12f, .4f)] public float fullSpeedDistanceHeight = .28f;
+    [Range(.05f, .25f)] public float browseDeadZoneHeight = .14f;
+    [Range(.25f, .45f)] public float continuousBrowseStartHeight = .34f;
+    [Range(.45f, .65f)] public float fullSpeedDistanceHeight = .50f;
+    [Header("Card Appearance")]
     [Range(0f, .65f)] public float backdropOpacity = .52f;
     [Range(2f, 16f)] public float fanDegrees = 10f;
     public Shader backgroundBlurShader;
@@ -106,9 +108,12 @@ public sealed class PauseCardMenu : MonoBehaviour
         }
     }
 
+    private int FirstCard => settingsMenus ? (int)CardAction.Controls : (int)CardAction.Resume;
+
     private void Awake()
     {
-        settingsMenus.receiptControls.ClosedFromPause += ControlsClosedFromPause;
+        if (settingsMenus) settingsMenus.receiptControls.ClosedFromPause += ControlsClosedFromPause;
+        for (int i = 0; i < FirstCard; i++) cards[i].gameObject.SetActive(false);
         stage.gameObject.SetActive(false);
         cardCamera.enabled = false;
         BuildOverlay();
@@ -224,8 +229,8 @@ public sealed class PauseCardMenu : MonoBehaviour
         if (!IsOpen)
         {
             // Existing settings retain their usual Back/Esc behavior outside the pause menu.
-            if (settingsMenus.audioMenu && (settingsMenus.audioMenu.IsOpen || settingsMenus.audioMenu.IsTransitioning)) return;
-            if (settingsMenus.receiptControls && settingsMenus.receiptControls.IsOpen) { settingsMenus.receiptControls.Close(); return; }
+            if (settingsMenus && settingsMenus.audioMenu && (settingsMenus.audioMenu.IsOpen || settingsMenus.audioMenu.IsTransitioning)) return;
+            if (settingsMenus && settingsMenus.receiptControls && settingsMenus.receiptControls.IsOpen) { settingsMenus.receiptControls.Close(); return; }
             Open();
         }
         else if (view == View.Cards) Resume();
@@ -251,7 +256,7 @@ public sealed class PauseCardMenu : MonoBehaviour
             previousActionsBlocked = playerInput.ActionsBlocked; previousPauseInput = playerInput.PauseInput;
             playerInput.ActionsBlocked = true; playerInput.SetPauseInput(true);
         }
-        menuOptions = settingsMenus.mainMenuOptions;
+        menuOptions = settingsMenus ? settingsMenus.mainMenuOptions : null;
         if (menuOptions)
         {
             previousOptionsInteractable = menuOptions.interactable;
@@ -286,7 +291,7 @@ public sealed class PauseCardMenu : MonoBehaviour
 
     public void SetBrowsePosition(float index)
     {
-        float next = Mathf.Clamp(index, 0, cards.Length - 1);
+        float next = Mathf.Clamp(index, FirstCard, cards.Length - 1);
         if (Mathf.Approximately(next, targetBrowse))
         {
             if (index != next && !edgeFeedbackLatched)
@@ -305,7 +310,7 @@ public sealed class PauseCardMenu : MonoBehaviour
 
     private void CommitActivation(int index)
     {
-        if (view != View.Cards || pendingActivationIndex >= 0 || index < 0 || index >= cards.Length) return;
+        if (view != View.Cards || pendingActivationIndex >= 0 || index < FirstCard || index >= cards.Length) return;
         pendingActivationIndex = index;
         liftedCardIndex = index; clickLift = 0;
         pendingActivationAt = Time.unscaledTime;
@@ -458,7 +463,9 @@ public sealed class PauseCardMenu : MonoBehaviour
     {
         int direction = 0;
         bool inside = pointer.x >= 0 && pointer.x <= Screen.width && pointer.y > Screen.height * .1f && pointer.y < Screen.height * .9f;
-        float edge = Screen.height * browseDeadZoneHeight;
+        // Keep the outer zone reachable in a narrow Game view.
+        float zoneScale = Mathf.Min(Screen.height, Screen.width * .7f);
+        float edge = zoneScale * browseDeadZoneHeight;
         float delta = pointer.x - Screen.width * .5f;
         float distance = Mathf.Abs(delta);
         if (inside)
@@ -480,7 +487,7 @@ public sealed class PauseCardMenu : MonoBehaviour
             ResetPointerBrowsing(); hoverDirection = direction;
             SetBrowsePosition(Mathf.Round(targetBrowse) + direction);
         }
-        float continuousEdge = Screen.height * continuousBrowseStartHeight;
+        float continuousEdge = zoneScale * continuousBrowseStartHeight;
         float releaseContinuousEdge = continuousEdge * .85f;
         bool inContinuousZone = distance >= (isContinuousBrowsing ? releaseContinuousEdge : continuousEdge);
         if (!inContinuousZone)
@@ -488,7 +495,7 @@ public sealed class PauseCardMenu : MonoBehaviour
             isContinuousBrowsing = false; browseStrength = 0; continuousRepeatProgress = 0;
             return;
         }
-        float fullSpeedEdge = Mathf.Max(continuousEdge + Screen.height * .01f, Screen.height * fullSpeedDistanceHeight);
+        float fullSpeedEdge = Mathf.Max(continuousEdge + Screen.height * .01f, zoneScale * fullSpeedDistanceHeight);
         float desiredStrength = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(continuousEdge, fullSpeedEdge, distance));
         // Ease acceleration only; moving inward slows or stops browsing immediately.
         float acceleration = 1 - Mathf.Exp(-Time.unscaledDeltaTime / Mathf.Max(.01f, browseAccelerationSeconds));
@@ -501,7 +508,7 @@ public sealed class PauseCardMenu : MonoBehaviour
         }
         float interval = hasRepeatedContinuousBrowse
             ? Mathf.Lerp(browseRepeatSeconds, fastBrowseRepeatSeconds, browseStrength)
-            : Mathf.Lerp(continuousStartDelay, fastBrowseRepeatSeconds * 1.25f, browseStrength);
+            : continuousStartDelay;
         continuousRepeatProgress += Time.unscaledDeltaTime / Mathf.Max(.01f, interval);
         if (continuousRepeatProgress < 1) return;
         SetBrowsePosition(Mathf.Round(targetBrowse) + direction);
@@ -527,7 +534,7 @@ public sealed class PauseCardMenu : MonoBehaviour
 
     private void ConfigureFilmLook()
     {
-        Camera source = settingsMenus.menuCamera;
+        Camera source = settingsMenus ? settingsMenus.menuCamera : null;
         foreach (var state in cameraStates)
             if (state.camera && state.enabled && (!source || !source.enabled || state.camera.depth > source.depth)) source = state.camera;
         var data = cardCamera.GetComponent<UniversalAdditionalCameraData>();

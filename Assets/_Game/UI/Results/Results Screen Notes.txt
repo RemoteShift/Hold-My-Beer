@@ -20,8 +20,8 @@ Settings
 Victory integration
   The scene instance listens to the real Level Manager, not Tutorial Level Manager.
   It freezes RunStats before taking a snapshot. After dismissal it fades to black
-  and raises On Finished once. Connect the future next-level sequence there.
-  No next scene or extra gameplay has been invented.
+  and raises On Finished once. LevelRestarter loads the configured next level
+  if it is available in the build, otherwise it returns to the Level 1 title menu.
 
 Stat definitions
   Time: active game time since the real level started (tutorial excluded).
