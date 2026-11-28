@@ -11,11 +11,19 @@ public class GameplayStarter : MonoBehaviour
     [Tooltip("Switched off in the scene while the menu is up, and switched on when gameplay starts.")]
     [SerializeField] private GameObject[] enableOnStart;
 
+    [Tooltip("Begin immediately in gameplay-only scenes.")]
+    [SerializeField] private bool startOnSceneLoad;
+
     public bool HasStarted { get; private set; }
 
     private void OnEnable()
     {
         if (storyboard) storyboard.onFinished.AddListener(StartGameplay);
+    }
+
+    private void Start()
+    {
+        if (startOnSceneLoad) StartGameplay();
     }
 
     private void OnDisable()
@@ -30,6 +38,8 @@ public class GameplayStarter : MonoBehaviour
 
         // Hands the screen over to the player's camera
         if (storyboard) storyboard.Stop();
+
+        if (PersistentGameObjects.Instance) PersistentGameObjects.Instance.SetPlayerActive(true);
 
         foreach (var target in enableOnStart)
         {

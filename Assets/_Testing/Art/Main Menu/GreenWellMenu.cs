@@ -11,10 +11,12 @@ public class GreenWellMenu : MonoBehaviour {
  public Quaternion startRotation;
 
  public GameObject options, controls, quit;
+ public ReceiptControlsView receiptControls;
 
  public CinemachineCamera chalkboardCamera, storyCamera;
  public CinemachineBrain cameraBrain;
  public CutsceneCameraPath cutscenePath;
+ public PianoAudioMenu audioMenu;
  private bool storyStarted;
 
  void Start()
@@ -41,6 +43,12 @@ public class GreenWellMenu : MonoBehaviour {
      Cursor.visible = true;
  }
 
+ public void Audio() {
+     if (!audioMenu) return;
+     if (audioMenu.sharedMenus) audioMenu.sharedMenus.OpenAudioFromMainMenu();
+     else audioMenu.Open();
+ }
+
  public void NewGame()
  {
      if (storyStarted || (cameraBrain != null && cameraBrain.IsBlending)) return;
@@ -58,9 +66,9 @@ public class GreenWellMenu : MonoBehaviour {
      }
  }
 
-public void Back(){controls.SetActive(false);quit.SetActive(false);options.SetActive(true);}
- public void Controls(){options.SetActive(false);controls.SetActive(true);}
- public void ConfirmQuit(){options.SetActive(false);quit.SetActive(true);}
+public void Back(){if(receiptControls && receiptControls.IsOpen){receiptControls.Close();return;}controls.SetActive(false);quit.SetActive(false);options.SetActive(true);}
+ public void Controls(){if(receiptControls){if(receiptControls.sharedMenus)receiptControls.sharedMenus.OpenControlsFromMainMenu();else receiptControls.Open();return;}options.SetActive(false);controls.SetActive(true);}
+ public void ConfirmQuit(){Quit();}
  public void Quit(){
  #if UNITY_EDITOR
  UnityEditor.EditorApplication.isPlaying=false;
@@ -94,8 +102,8 @@ public void Back(){controls.SetActive(false);quit.SetActive(false);options.SetAc
  label(options.transform,"HOLD MY BEER",0,285,530,65,53,headingFont);
  line(options.transform,0,232,430,2,0);
  button(options.transform,"New Game",0,155,NewGame);
- button(options.transform,"Sound",0,45,()=>{});
- button(options.transform,"Controls",0,-65,Controls);button(options.transform,"Quit",0,-175,ConfirmQuit);
+ button(options.transform,"Audio",0,45,Audio);
+ button(options.transform,"Controls",0,-65,Controls);button(options.transform,"Quit",0,-175,Quit);
 
  controls=rect(root.transform,"Controls Panel",310,0,600,700).gameObject;
  label(controls.transform,"CONTROLS",0,240,540,70,57,headingFont);
@@ -119,3 +127,4 @@ public void StoryBack()
      ShowMenu();
  }
 }
+

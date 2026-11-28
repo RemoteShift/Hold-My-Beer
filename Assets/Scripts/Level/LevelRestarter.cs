@@ -3,8 +3,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 /// <summary>
-/// The game over buttons. Try Again reloads the level straight into gameplay, skipping the
-/// main menu and storyboard. Main Menu reloads it as normal, which opens on the menu.
+/// Routes retries, returns to the title, and victories through the loading screen.
 /// </summary>
 public class LevelRestarter : MonoBehaviour
 {
@@ -12,6 +11,12 @@ public class LevelRestarter : MonoBehaviour
     [SerializeField] private GameplayStarter starter;
     [Tooltip("Switched off when a retry skips the menu.")]
     [SerializeField] private Camera menuCamera;
+
+    [SerializeField] private BottleResultsScreen resultsScreen;
+    [Tooltip("Scene to load after victory. Leave empty on the final level to return to the title.")]
+    [SerializeField] private string nextLevel;
+    private const string TitleScene = "Assets/_Testing/Scenes/Level 1.unity";
+    private bool transitioning;
 
     // Survives the reload, telling the fresh copy of the level to skip its intro
     private static bool skipIntroOnLoad;
@@ -25,6 +30,7 @@ public class LevelRestarter : MonoBehaviour
 
     private void OnEnable()
     {
+        if (resultsScreen) resultsScreen.onFinished.AddListener(ContinueAfterVictory);
         if (!statsScreen) return;
 
         statsScreen.onTryAgain.AddListener(TryAgain);
@@ -33,6 +39,7 @@ public class LevelRestarter : MonoBehaviour
 
     private void OnDisable()
     {
+        if (resultsScreen) resultsScreen.onFinished.RemoveListener(ContinueAfterVictory);
         if (!statsScreen) return;
 
         statsScreen.onTryAgain.RemoveListener(TryAgain);
@@ -60,28 +67,28 @@ public class LevelRestarter : MonoBehaviour
 
     public void TryAgain()
     {
-        skipIntroOnLoad = true;
-        ReloadLevel();
+        LoadLevel(SceneManager.GetActiveScene().path, true, true);
     }
 
-    public void GoToMainMenu()
+    public void GoToMainMenu() => LoadLevel(TitleScene, true, false);
+
+    private void ContinueAfterVictory()
     {
-        skipIntroOnLoad = false;
-        ReloadLevel();
+        if (!string.IsNullOrEmpty(nextLevel) && Application.CanStreamedLevelBeLoaded(nextLevel))
+            LoadLevel(nextLevel, false, false);
+        else GoToMainMenu();
     }
 
-    private static void ReloadLevel()
+    private void LoadLevel(string scene, bool replacePlayer, bool skipIntro)
     {
+        if (transitioning) return;
+        transitioning = true;
+        skipIntroOnLoad = skipIntro;
         PlayerParryFeedback.CancelActiveFreeze();
         Time.timeScale = 1f;
         AudioListener.pause = false;
-
-        // The player and HUD are kept between scenes, but the reloaded level brings its own
-        var player = FindFirstObjectByType<LocomotionController>();
-        if (player) Destroy(player.transform.root.gameObject);
-
-        var level = SceneManager.GetActiveScene();
-        if (level.buildIndex >= 0) SceneManager.LoadScene(level.buildIndex);
-        else SceneManager.LoadScene(level.name);
+        if (replacePlayer && PersistentGameObjects.Instance) PersistentGameObjects.Instance.PrepareForRestart();
+        if (LoadingScreen.Instance) LoadingScreen.Instance.LoadScene(scene);
+        else SceneManager.LoadScene(scene);
     }
 }

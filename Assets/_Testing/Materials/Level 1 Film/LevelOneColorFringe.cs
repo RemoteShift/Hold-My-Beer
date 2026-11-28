@@ -11,9 +11,13 @@ namespace HoldMyBeer.Rendering
         public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
         {
             var cameraData = renderingData.cameraData;
-            if (cameraData.cameraType != CameraType.Game
+            if (!cameraData.postProcessEnabled
+                || cameraData.cameraType != CameraType.Game
                 || cameraData.renderType != CameraRenderType.Base
-                || !cameraData.camera.CompareTag("MainCamera")
+                || (!cameraData.camera.CompareTag("MainCamera")
+                    && !cameraData.camera.GetComponentInParent<BottleResultsScreen>()
+                    && !cameraData.camera.GetComponentInParent<PauseCardMenu>()
+                    && !cameraData.camera.GetComponentInParent<FilmCursor>())
                 || SceneManager.GetActiveScene().path != LevelPath)
             {
                 return;
@@ -23,3 +27,6 @@ namespace HoldMyBeer.Rendering
         }
     }
 }
+
+
+

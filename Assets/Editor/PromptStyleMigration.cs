@@ -30,7 +30,7 @@ public static class PromptStyleMigration
         CreateFont();
         CreateIcons();
         int changed = 0;
-        var prefabs = new[] { "Assets/_Testing/Prefabs/Persistents.prefab" };
+        var prefabs = new[] { "Assets/_Testing/Prefabs/Persistents 1.prefab" };
         foreach (var path in prefabs)
         {
             var root = PrefabUtility.LoadPrefabContents(path);
