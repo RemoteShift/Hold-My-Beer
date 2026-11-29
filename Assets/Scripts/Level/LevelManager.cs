@@ -17,6 +17,9 @@ public class LevelManager : MonoBehaviour
 
     public bool IsComplete { get; private set; }
 
+    [Tooltip("Room progression owns enemy counting and reward completion in this level.")]
+    public bool externalCompletion;
+
     private int mostEnemiesSeen;
 
     private void Awake()
@@ -26,7 +29,7 @@ public class LevelManager : MonoBehaviour
 
     private void Update()
     {
-        if (IsComplete) return;
+        if (IsComplete || externalCompletion) return;
 
         var remaining = 0;
         EnemyBrain last = null;
@@ -54,8 +57,9 @@ public class LevelManager : MonoBehaviour
         }
     }
 
-    private void CompleteLevel()
+    public void CompleteLevel()
     {
+        if (IsComplete) return;
         IsComplete = true;
         if (levelCompleteBanner) levelCompleteBanner.SetActive(true);
         onLevelComplete?.Invoke();

@@ -107,8 +107,19 @@ public class EnemyBehaviourChecks : MonoBehaviour
             yield return null;
             Assert(!keg.IsLit, "Keg stays unlit just outside its fuse start range");
             target.transform.position = origin + Vector3.forward * 2f;
+            var fuseWall = GameObject.CreatePrimitive(PrimitiveType.Cube); created.Add(fuseWall);
+            fuseWall.transform.position = origin + Vector3.forward;
+            fuseWall.transform.localScale = new Vector3(4f, 4f, .2f);
+            Physics.SyncTransforms();
+            yield return new WaitForSeconds(.15f);
+            Assert(!keg.IsLit && keg.FuseRemaining == 0f,
+                "Nearby target behind a closed doorway does not start the fuse");
+            fuseWall.SetActive(false);
+            Physics.SyncTransforms();
             yield return null;
             Assert(keg.IsLit && keg.CanBeBeered, "Keg lights its fuse and becomes parryable within hand range");
+            Assert(Mathf.Approximately(keg.FuseRemaining, keg.fuseSeconds),
+                "Ignition preserves the full countdown for the first visible frame");
             keg.TryReceiveBeer(0.1f);
             var fuse = keg.FuseRemaining;
             yield return new WaitForSeconds(0.15f);
@@ -127,8 +138,15 @@ public class EnemyBehaviourChecks : MonoBehaviour
             var farProp = Prop(origin + Vector3.left * 4f, false);
             Physics.SyncTransforms();
             Assert(keg.TryReceiveBeer(1f), "Keg can be beered before a lethal enemy hit");
-            keg.TakeDamage(999f); keg.Die();
-            Assert(keg.IsDead, "Lethal damage detonates the keg even while beered");
+            var pausedFuse = keg.FuseRemaining;
+            keg.TakeDamage(999f);
+            yield return new WaitForSeconds(0.15f);
+            Assert(keg && !keg.IsDead && Mathf.Approximately(keg.FuseRemaining, pausedFuse),
+                "Lethal damage honors the remaining fuse and its beer pause");
+            Assert(keg.TryTakeBackBeer(out _), "Taking back the beer resumes the damaged keg's fuse");
+            var detonationDeadline = Time.time + pausedFuse + 0.5f;
+            while (keg && !keg.IsDead && Time.time < detonationDeadline) yield return null;
+            Assert(!keg || keg.IsDead, "The damaged keg detonates after its fuse runs out");
             Assert(blastVictim.currentHealth == 120f, "Explosion causes friendly fire exactly once");
             Assert(protectedVictim.currentHealth == protectedVictim.maxHealth, "Solid scenery blocks blast damage");
             wall.SetActive(false); protectedVictim.gameObject.SetActive(false);

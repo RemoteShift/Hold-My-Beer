@@ -12720,8 +12720,8 @@ MonoBehaviour:
   statsScreen: {fileID: 119078317}
   starter: {fileID: 2087125904}
   menuCamera: {fileID: 1845710242}
-  resultsScreen: {fileID: 7370022001001}
-  nextLevel: Level 2
+  resultsScreen: {fileID: 0}
+  nextLevel: 
 --- !u!82 &119078319
 AudioSource:
   m_ObjectHideFlags: 0
@@ -219432,17 +219432,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioVolumeChannel
   channel: 0
---- !u!114 &7370022001001 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8445063747444356684, guid: a83fa5edf3030a84ea5361ebc54b8b09, type: 3}
-  m_PrefabInstance: {fileID: 1492560747002029007}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d8ce1f277fee5be488b23bdaf3ae4110, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BottleResultsScreen
 --- !u!1001 &570442065807531533
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -219596,6 +219585,10 @@ PrefabInstance:
       propertyPath: stats
       value: 
       objectReference: {fileID: 2087125906}
+    - target: {fileID: 8445063747444356684, guid: a83fa5edf3030a84ea5361ebc54b8b09, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8445063747444356684, guid: a83fa5edf3030a84ea5361ebc54b8b09, type: 3}
       propertyPath: levelManager
       value: 

@@ -17,7 +17,8 @@ public class PowderKegEnemy : EnemyBrain
     public Light fuseLight;
     public float FuseRemaining { get; private set; }
     public bool IsLit { get; private set; }
-    private bool exploded;
+    private int ignitionFrame;
+    private bool lethalHit;
     private TMPro.TextMeshPro fuseStatus;
 
     protected override void Awake()
@@ -60,13 +61,29 @@ public class PowderKegEnemy : EnemyBrain
 
     public override void ReturnToDefaultState() => SwitchState(new FuseState(this));
 
-    public override void Die() => Explode();
-
-    public void Explode()
+    public override void TakeDamage(float damage)
     {
-        if (exploded || IsDead) return;
-        // Beer pauses the fuse, but lethal damage and chain reactions still detonate the keg.
-        exploded = true;
+        if (!lethalHit) base.TakeDamage(damage);
+    }
+
+    public override void Die()
+    {
+        if (IsDead || lethalHit) return;
+        lethalHit = true;
+        // Fatal hits can light the fuse, but cannot skip or restart its warning.
+        if (!IsLeaving) LightFuse();
+    }
+
+    private void LightFuse()
+    {
+        if (IsLit) return;
+        IsLit = true;
+        FuseRemaining = fuseSeconds;
+        ignitionFrame = Time.frameCount;
+    }
+
+    private void Explode()
+    {
         CombatVfx.Explosion(this, explosionRadius);
         var blastDamage = EffectiveDamage;
         // Mark dead before damaging neighbours: chain reactions must not re-enter this explosion.
@@ -79,7 +96,8 @@ public class PowderKegEnemy : EnemyBrain
             var body = c.attachedRigidbody;
             if (!body || !pushedBodies.Add(body)) continue;
             var pushable = body.GetComponent<Pushable>();
-            if (pushable && !body.GetComponent<ThrowableFurniture>().IsHeld) pushable.ReleaseToPhysics();
+            var furniture = body.GetComponent<ThrowableFurniture>();
+            if (pushable && (!furniture || !furniture.IsHeld)) pushable.ReleaseToPhysics();
             if (body.isKinematic) continue;
             if (body.GetComponentInParent<EnemyBrain>() || body.GetComponentInParent<PlayerHealth>()) continue;
             var offset = body.worldCenterOfMass - transform.position;
@@ -88,7 +106,6 @@ public class PowderKegEnemy : EnemyBrain
             var direction = offset.sqrMagnitude > 0.001f ? offset.normalized : Vector3.up;
             direction = (direction + Vector3.up * furnitureBlastLift).normalized;
             var velocityChange = direction * (furnitureBlastSpeed * falloff);
-            var furniture = body.GetComponent<ThrowableFurniture>();
             if (furniture) furniture.ApplyBlast(velocityChange);
             else { body.WakeUp(); body.AddForce(velocityChange, ForceMode.VelocityChange); }
         }
@@ -100,20 +117,20 @@ public class PowderKegEnemy : EnemyBrain
         if (PlayerParryFeedback.IsPlayerFrozen) return;
         var wasBeered = IsBeered;
         base.Update();
-        if (!IsBeered && CurrentState is FuseState)
+        if (CurrentState is FuseState or EnemyLeaveState)
         {
-            Animator?.SetBool("IsMoving", IsLit && NavigationSpeed > 0.05f);
+            Animator?.SetBool("IsMoving", NavigationSpeed > 0.05f);
             UpdateWalkSpeed(moveSpeed);
         }
         // Do not charge an entire frame against the fuse when beer expires mid-update.
-        if (wasBeered) return;
-        if (!IsLit || IsBeered || IsDead) return;
+        // Ignition can also come from another enemy's update earlier in the same frame.
+        if (wasBeered || ignitionFrame == Time.frameCount || !IsLit || IsBeered || IsDead || IsLeaving) return;
         // Stuns interrupt movement, but only beer pauses an already lit fuse.
         FuseRemaining = Mathf.Max(0f, FuseRemaining - Time.deltaTime);
         if (fuseVisual)
             fuseVisual.localScale = new Vector3(1f, Mathf.Max(0.02f, FuseRemaining / fuseSeconds), 1f);
         if (fuseLight) fuseLight.intensity = 1f + Mathf.PingPong(FuseRemaining * 12f, 3f);
-        if (FuseRemaining <= 0f) { Explode(); return; }
+        if (FuseRemaining <= 0f) Explode();
     }
 
     private sealed class FuseState : EnemyState
@@ -136,7 +153,9 @@ public class PowderKegEnemy : EnemyBrain
                 keg.LookAtTarget();
                 keg.PathfindToTarget();
                 if (Vector3.Distance(keg.transform.position, keg.target.position) > keg.fuseStartRange) return;
-                keg.IsLit = true; keg.FuseRemaining = keg.fuseSeconds;
+                if (!CombatQuery.IsClear(keg.transform.position, keg.target.position,
+                    keg.transform, keg.target)) return;
+                keg.LightFuse();
             }
             keg.LookAtTarget(); keg.PathfindToTarget();
         }

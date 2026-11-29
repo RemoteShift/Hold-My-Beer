@@ -9,7 +9,7 @@ public sealed class PowderKegFuseVfx : MonoBehaviour
 
     private void LateUpdate()
     {
-        bool burning = enemy && enemy.isActiveAndEnabled && !enemy.IsDead && enemy.IsLit;
+        bool burning = enemy && enemy.isActiveAndEnabled && !enemy.IsDead && !enemy.IsLeaving && enemy.IsLit;
         if (!burning) { if (flame) flame.gameObject.SetActive(false); return; }
         if (!flame)
         {
