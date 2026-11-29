@@ -30,7 +30,7 @@ public class AirborneState : PlayerLocomState
     {
         base.FixedUpdate();
 
-        Vector3 dir = GetCameraRelativeMoveDirection();
+        Vector3 dir = CachedCameraMoveDirection;
 
         if (dir.sqrMagnitude > 0.01f)
         {

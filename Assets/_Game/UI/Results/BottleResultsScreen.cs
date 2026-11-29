@@ -330,6 +330,7 @@ public class BottleResultsScreen : MonoBehaviour
         BuildOutput();
         sound = gameObject.AddComponent<AudioSource>(); sound.playOnAwake = false;
         sound.ignoreListenerPause = true; sound.spatialBlend = 0;
+        sound.gameObject.AddComponent<AudioVolumeChannel>().SetChannel(AudioVolumeChannel.Channel.Sfx);
         tick = Tone("Results tick", 640, .026f); land = Tone("Results row landing", 880, .085f);
         stampSound = Tone("Results stamp", 150, .18f);
     }

@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -25,6 +26,9 @@ public sealed class PianoAudioMenu : MonoBehaviour
     private CanvasGroup menuOptions;
     private bool menuWasInteractable, menuBlockedRaycasts;
     private bool restoreNavigationSelection;
+    private readonly Dictionary<AudioSource, bool> musicPauseOverrides = new Dictionary<AudioSource, bool>();
+    private AudioSource sfxPreview;
+    private float nextSfxPreviewTime;
 
 
     private void Awake()
@@ -33,7 +37,7 @@ public sealed class PianoAudioMenu : MonoBehaviour
         musicSlider.SetValueWithoutNotify(AudioVolumeChannel.MusicVolume);
         sfxSlider.SetValueWithoutNotify(AudioVolumeChannel.SfxVolume);
         musicSlider.onValueChanged.AddListener(AudioVolumeChannel.SetMusicVolume);
-        sfxSlider.onValueChanged.AddListener(AudioVolumeChannel.SetSfxVolume);
+        sfxSlider.onValueChanged.AddListener(ChangeSfxVolume);
         backButton.onClick.AddListener(Close);
     }
 
@@ -47,6 +51,8 @@ public sealed class PianoAudioMenu : MonoBehaviour
     public void Open()
     {
         if (IsOpen || IsTransitioning || !menuCamera || !audioView) return;
+        musicSlider.SetValueWithoutNotify(AudioVolumeChannel.MusicVolume);
+        sfxSlider.SetValueWithoutNotify(AudioVolumeChannel.SfxVolume);
         restoreNavigationSelection = !IsPointerActivation();
         if (EventSystem.current) EventSystem.current.SetSelectedGameObject(null);
         homePosition = menuCamera.transform.position;
@@ -65,6 +71,7 @@ public sealed class PianoAudioMenu : MonoBehaviour
             menuOptions.interactable = menuOptions.blocksRaycasts = false;
         }
         IsOpen = true;
+        BeginAudioPreview();
         BeginTravel(audioView.position, audioView.rotation, 60f, true);
     }
 
@@ -74,6 +81,7 @@ public sealed class PianoAudioMenu : MonoBehaviour
         if (IsPointerActivation()) restoreNavigationSelection = false;
         if (EventSystem.current) EventSystem.current.SetSelectedGameObject(null);
         IsOpen = false;
+        EndAudioPreview();
         PlayerPrefs.Save();
         panel.interactable = panel.blocksRaycasts = false;
         BeginTravel(homePosition, homeRotation, homeFov, false);
@@ -131,10 +139,66 @@ public sealed class PianoAudioMenu : MonoBehaviour
                  Touchscreen.current.primaryTouch.press.wasReleasedThisFrame));
     }
 
+    private void BeginAudioPreview()
+    {
+        // Keep gameplay paused while allowing the existing music to continue.
+        foreach (var channel in FindObjectsByType<AudioVolumeChannel>(FindObjectsSortMode.None))
+        {
+            if (channel.channel != AudioVolumeChannel.Channel.Music) continue;
+            var source = channel.GetComponent<AudioSource>();
+            if (!source || musicPauseOverrides.ContainsKey(source)) continue;
+            musicPauseOverrides.Add(source, source.ignoreListenerPause);
+            source.ignoreListenerPause = true;
+        }
+        nextSfxPreviewTime = 0f;
+    }
+
+    private void ChangeSfxVolume(float value)
+    {
+        AudioVolumeChannel.SetSfxVolume(value);
+        if (!IsOpen) return;
+        if (value <= 0f)
+        {
+            if (sfxPreview) sfxPreview.Stop();
+            nextSfxPreviewTime = 0f;
+            return;
+        }
+        if (!sfxPreview)
+        {
+            if (!LocomotionController.TryGetInstance(out var player) || !player.jumpSound) return;
+            var previewObject = new GameObject("Audio Settings SFX Preview");
+            previewObject.transform.SetParent(transform, false);
+            sfxPreview = previewObject.AddComponent<AudioSource>();
+            sfxPreview.playOnAwake = false;
+            sfxPreview.ignoreListenerPause = true;
+            sfxPreview.spatialBlend = 0f;
+            sfxPreview.clip = player.jumpSound;
+            // Match the sound's normal in-game level before applying the SFX setting.
+            var playerChannel = player.audioSource ? player.audioSource.GetComponent<AudioVolumeChannel>() : null;
+            sfxPreview.volume = playerChannel ? playerChannel.AuthoredVolume : 1f;
+            previewObject.AddComponent<AudioVolumeChannel>().SetChannel(AudioVolumeChannel.Channel.Sfx);
+        }
+        // Dragging updates the playing sample's volume immediately without layering sounds.
+        if (Time.unscaledTime < nextSfxPreviewTime) return;
+        sfxPreview.Play();
+        nextSfxPreviewTime = Time.unscaledTime + 0.15f;
+    }
+
+    private void EndAudioPreview()
+    {
+        foreach (var entry in musicPauseOverrides)
+            if (entry.Key) entry.Key.ignoreListenerPause = entry.Value;
+        musicPauseOverrides.Clear();
+        if (sfxPreview) sfxPreview.Stop();
+    }
+
+    private void OnDisable() { EndAudioPreview(); }
+
     private void OnDestroy()
     {
+        EndAudioPreview();
         if (musicSlider) musicSlider.onValueChanged.RemoveListener(AudioVolumeChannel.SetMusicVolume);
-        if (sfxSlider) sfxSlider.onValueChanged.RemoveListener(AudioVolumeChannel.SetSfxVolume);
+        if (sfxSlider) sfxSlider.onValueChanged.RemoveListener(ChangeSfxVolume);
         if (backButton) backButton.onClick.RemoveListener(Close);
     }
 }

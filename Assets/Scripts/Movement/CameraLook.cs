@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[DefaultExecutionOrder(-50)]
 public class CameraLook : Singleton<CameraLook>
 {
     [SerializeField] private float mouseSensitivity = 1f;
@@ -9,6 +10,10 @@ public class CameraLook : Singleton<CameraLook>
 
     public bool canLook = false;
     public float MouseSensitivity => mouseSensitivity * MouseSensitivitySettings.Multiplier;
+    // Physics and Cinemachine can lag the rendered transform. Movement uses the
+    // same authoritative yaw as look, including when looking straight up/down.
+    public Quaternion MovementRotation => (yawPivot && yawPivot.parent ? yawPivot.parent.rotation : Quaternion.identity)
+        * Quaternion.Euler(0f, yaw, 0f);
 
     private float yaw;
     private float pitch;

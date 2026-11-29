@@ -9,6 +9,7 @@ public sealed class AudioVolumeChannel : MonoBehaviour
     public Channel channel;
     private AudioSource source;
     private float authoredVolume;
+    public float AuthoredVolume => authoredVolume;
     private static readonly HashSet<AudioVolumeChannel> Sources = new HashSet<AudioVolumeChannel>();
     public static float MusicVolume => PlayerPrefs.GetFloat("Audio.MusicVolume", 1f);
     public static float SfxVolume => PlayerPrefs.GetFloat("Audio.SfxVolume", 1f);
@@ -26,6 +27,12 @@ public sealed class AudioVolumeChannel : MonoBehaviour
     }
 
     private void OnDisable() { Sources.Remove(this); }
+
+    public void SetChannel(Channel value)
+    {
+        channel = value;
+        Apply();
+    }
 
     private void Apply()
     {

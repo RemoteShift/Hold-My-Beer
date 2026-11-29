@@ -23,7 +23,7 @@ public abstract class PlayerLocomState : IState
 
     public void RefreshMovementDirection() { CachedCameraMoveDirection = GetCameraRelativeMoveDirection(); }
 
-    public virtual void FixedUpdate() {}
+    public virtual void FixedUpdate() { RefreshMovementDirection(); }
 
     protected Vector3 GetCameraRelativeMoveDirection()
     {
@@ -31,6 +31,9 @@ public abstract class PlayerLocomState : IState
 
         if (input.sqrMagnitude < 0.01f)
             return Vector3.zero;
+
+        if (CameraLook.TryGetInstance(out var look))
+            return (look.MovementRotation * new Vector3(input.x, 0f, input.y)).normalized;
 
         if (Camera.main)
         {
