@@ -516,6 +516,9 @@ MonoBehaviour:
   icon: {fileID: 8393642424774400595}
   kind: 1
   stampSize: 104
+  stampHeight: 0
+  iconOnly: 0
+  iconHeight: 92
 --- !u!1 &4088010269001945108
 GameObject:
   m_ObjectHideFlags: 0
@@ -554,7 +557,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 3.0}
+  m_AnchoredPosition: {x: 0, y: 3}
   m_SizeDelta: {x: 238, y: 52}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &6496055200254666409
@@ -637,6 +640,7 @@ MonoBehaviour:
   healthWorldScale: 0.005
   sideOffset: 0.85
   heightOffset: 0.05
+  headClearance: 0.45
 --- !u!1 &4154584380648374616
 GameObject:
   m_ObjectHideFlags: 0
@@ -768,6 +772,9 @@ MonoBehaviour:
   icon: {fileID: 3535695602817795746}
   kind: 2
   stampSize: 104
+  stampHeight: 0
+  iconOnly: 0
+  iconHeight: 92
 --- !u!1 &4446014516010973796
 GameObject:
   m_ObjectHideFlags: 0
@@ -1157,7 +1164,7 @@ MonoBehaviour:
   currentStateName: 
   agent: {fileID: 3226609710992607921}
   target: {fileID: 0}
-  maxHealth: 40
+  maxHealth: 50
   moveSpeed: 4
   turnSpeed: 10
   damage: 30
@@ -1176,6 +1183,7 @@ MonoBehaviour:
   leaveSpeedMultiplier: 2.5
   leavingColor: {r: 0.55, g: 0.85, b: 0.55, a: 1}
   repathInterval: 0.15
+  Animator: {fileID: 0}
   chairHoldPoint: {fileID: 5942887423864827053}
   startingChair: {fileID: 0}
   pickupRadius: 15
@@ -1184,8 +1192,7 @@ MonoBehaviour:
   throwRange: 14
   walkAnimSpeed: 1.4
   chargeSeconds: 1.3
-  flightSeconds: 0.8
-  Animator: {fileID: 0}
+  flightSeconds: 1.2
 --- !u!136 &7368676114869092657
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -1330,6 +1337,9 @@ MonoBehaviour:
   icon: {fileID: 5766606896015630803}
   kind: 0
   stampSize: 104
+  stampHeight: 0
+  iconOnly: 0
+  iconHeight: 92
 --- !u!1 &5806717088940622034
 GameObject:
   m_ObjectHideFlags: 0

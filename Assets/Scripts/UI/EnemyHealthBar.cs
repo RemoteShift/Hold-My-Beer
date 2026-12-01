@@ -12,6 +12,9 @@ public class EnemyHealthBar : MonoBehaviour
     [SerializeField] private float heightOffset = 0.05f;
     private EnemyUILayoutMode appliedLayout;
     private bool prepared;
+    [SerializeField, Min(0f)] private float headClearance = 0.45f;
+    private Transform head;
+    private bool searchedForHead;
 
     private EnemyUILayoutSettings Settings
     {
@@ -110,9 +113,30 @@ public class EnemyHealthBar : MonoBehaviour
         var camera = Camera.main;
         if (IsHorizontal)
         {
-            transform.position = enemy.transform.TransformPoint(Vector3.up * Settings.horizontalHealthHeight);
-            if (camera) transform.rotation = camera.transform.rotation;
-            SetWorldScale();
+            if (!searchedForHead)
+            {
+                var animator = enemy.GetComponentInChildren<Animator>();
+                if (animator && animator.isHuman) head = animator.GetBoneTransform(HumanBodyBones.Head);
+                if (!head)
+                    foreach (var bone in enemy.GetComponentsInChildren<Transform>(true))
+                        if (bone.name == "Head" || bone.name.EndsWith(":Head")) { head = bone; break; }
+                searchedForHead = true;
+            }
+            // Model origins and root scales differ; keep a consistent gap above the actual head.
+            transform.position = head ? head.position + Vector3.up * headClearance
+                : enemy.transform.TransformPoint(Vector3.up * Settings.horizontalHealthHeight);
+            float overheadScale = 1f;
+            if (camera)
+            {
+                transform.rotation = camera.transform.rotation;
+                // Keep held props from covering the bar without changing its apparent size.
+                float overheadDepth = Vector3.Dot(transform.position - camera.transform.position, camera.transform.forward);
+                float overheadForward = Mathf.Min(0.75f, Mathf.Max(0f, overheadDepth * 0.5f));
+                transform.position -= camera.transform.forward * overheadForward;
+                if (!camera.orthographic && overheadDepth > 0f)
+                    overheadScale = (overheadDepth - overheadForward) / overheadDepth;
+            }
+            SetWorldScale(overheadScale);
             return;
         }
         if (!camera) { SetWorldScale(); return; }

@@ -34,7 +34,7 @@ public class TutorialDirector : MonoBehaviour
     [Header("Handing Over to the Level")]
     [Tooltip("Switched on once the tutorial is over, e.g. the level's enemies.")]
     [SerializeField] private GameObject[] enableWhenFinished;
-    [Tooltip("The level's own Level Manager. Keep it switched off in the scene; it's switched on once the tutorial is over.")]
+    [Tooltip("The level's own Level Manager. Paused while the tutorial runs, then resumed at handover.")]
     [SerializeField] private LevelManager levelAfterTutorial;
 
     // Grace period for active practice. Reading cards always wait for the player.
@@ -85,6 +85,9 @@ public class TutorialDirector : MonoBehaviour
             StartLevel();
             return;
         }
+
+        // Gameplay-only testing can start with this manager enabled. Only an active tutorial pauses it.
+        if (levelAfterTutorial) levelAfterTutorial.enabled = false;
 
         if (playerHealth) playerHealth.OnDied += HandleTutorialDeath;
         if (playerHealth) playerHealth.CanDie = false;

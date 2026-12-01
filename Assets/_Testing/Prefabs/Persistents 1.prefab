@@ -918,6 +918,7 @@ GameObject:
   - component: {fileID: 8078740775039002030}
   - component: {fileID: 4157008514461306384}
   - component: {fileID: 7321726951947996396}
+  - component: {fileID: 4610239156543916348}
   m_Layer: 3
   m_Name: Player
   m_TagString: Untagged
@@ -1021,12 +1022,12 @@ MonoBehaviour:
   currentStateName: GroundedState
   rb: {fileID: 299704609844240214}
   GroundCheck: {fileID: 8291410732208247685}
-  audioSource: {fileID: 7753332857369540882}
+  audioSource: {fileID: 4610239156543916348}
   jumpSound: {fileID: 8300000, guid: 2c5292ba5cf254919a6b9e2b18e04f49, type: 3}
   walkSound: {fileID: 8300000, guid: b12c1e501b51c1340b16ba9a959678c5, type: 3}
   moveSpeed: 7
   jumpSpeed: 7
-  sprintMultiplier: 1.5
+  sprintMultiplier: 1.2
   AirAcc: 50
   canMove: 1
 --- !u!114 &478535384267556123
@@ -1041,7 +1042,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f55d2943fda19b340aaaca6653d5b89b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  maxHealth: 100
+  maxHealth: 160
   currentHealth: 0
 --- !u!114 &117362062214833561
 MonoBehaviour:
@@ -1071,6 +1072,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BeerHandler
   refillSound: {fileID: 8300000, guid: 7c9b49f55d62aa14f9127f8a655782b9, type: 3}
+  sfxSource: {fileID: 4610239156543916348}
 --- !u!114 &5962305334016237138
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1104,6 +1106,7 @@ MonoBehaviour:
   pushCooldown: 2
   beerPushSound: {fileID: 8300000, guid: 2c5292ba5cf254919a6b9e2b18e04f49, type: 3}
   furniturePushSound: {fileID: 8300000, guid: 29d8d2ead07bb0a43b27cd914fe92b51, type: 3}
+  sfxSource: {fileID: 4610239156543916348}
 --- !u!82 &7753332857369540882
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1389,6 +1392,103 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioVolumeChannel
   channel: 1
+--- !u!82 &4610239156543916348
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810093771547003986}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.002
+  m_Pitch: 1
+  Loop: 0
+  Mute: 1
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &830575001647577325
 GameObject:
   m_ObjectHideFlags: 0
@@ -5946,7 +6046,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 100
+  m_text: 160
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: caf3625936583d74ebb4cc117db2491e, type: 2}

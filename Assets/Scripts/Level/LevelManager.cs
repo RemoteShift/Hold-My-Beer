@@ -36,7 +36,7 @@ public class LevelManager : MonoBehaviour
 
         foreach (var enemy in EnemyBrain.All)
         {
-            if (!enemy || enemy.IsDead) continue;
+            if (!enemy || !enemy.isActiveAndEnabled || enemy.IsDead) continue;
 
             remaining++;
             last = enemy;
@@ -51,7 +51,8 @@ public class LevelManager : MonoBehaviour
         {
             CompleteLevel();
         }
-        else if (remaining == 1 && mostEnemiesSeen > 1 && exitPoint)
+        // The manager may be enabled after the fight has already left just one survivor.
+        else if (remaining == 1 && exitPoint)
         {
             last.LeaveThrough(exitPoint.position);
         }

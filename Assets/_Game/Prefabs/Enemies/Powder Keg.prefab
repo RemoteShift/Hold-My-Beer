@@ -1428,6 +1428,9 @@ MonoBehaviour:
   icon: {fileID: 8529886550114731556}
   kind: 0
   stampSize: 104
+  stampHeight: 0
+  iconOnly: 0
+  iconHeight: 92
 --- !u!1 &5264096293763294750
 GameObject:
   m_ObjectHideFlags: 0
@@ -1686,6 +1689,9 @@ MonoBehaviour:
   icon: {fileID: 8492444076579612940}
   kind: 1
   stampSize: 104
+  stampHeight: 0
+  iconOnly: 0
+  iconHeight: 92
 --- !u!1 &5992519263122991763
 GameObject:
   m_ObjectHideFlags: 0
@@ -1898,7 +1904,7 @@ MonoBehaviour:
   Animator: {fileID: 0}
   fuseStartRange: 2.5
   fuseSeconds: 4
-  explosionRadius: 5
+  explosionRadius: 4
   furnitureBlastSpeed: 14
   furnitureBlastLift: 0.6
   furnitureBlastFalloff: 1
@@ -2054,6 +2060,7 @@ MonoBehaviour:
   healthWorldScale: 0.005
   sideOffset: 0.85
   heightOffset: 0.05
+  headClearance: 0.45
 --- !u!1 &6479750958003708409
 GameObject:
   m_ObjectHideFlags: 0
@@ -2531,6 +2538,9 @@ MonoBehaviour:
   icon: {fileID: 396058814069889306}
   kind: 2
   stampSize: 104
+  stampHeight: 0
+  iconOnly: 0
+  iconHeight: 92
 --- !u!1 &9181089965540073038
 GameObject:
   m_ObjectHideFlags: 0

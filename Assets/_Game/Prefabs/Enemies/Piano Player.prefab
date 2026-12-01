@@ -1065,9 +1065,10 @@ MonoBehaviour:
   pushSlideDeceleration: 12
   pushHitRadius: 0.35
   pushHitForwardOffset: 0.5
-  leaveSpeedMultiplier: 1.5
+  leaveSpeedMultiplier: 4
   leavingColor: {r: 0.55, g: 0.85, b: 0.55, a: 1}
   repathInterval: 0.15
+  Animator: {fileID: 0}
   musicRadius: 20
   moveSpeedBuff:
     enabled: 1
@@ -1096,7 +1097,6 @@ MonoBehaviour:
   music: {fileID: 2059806223497863954}
   leftHand: {fileID: 0}
   rightHand: {fileID: 0}
-  Animator: {fileID: 0}
 --- !u!82 &2059806223497863954
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1947,6 +1947,7 @@ MonoBehaviour:
   healthWorldScale: 0.005
   sideOffset: 1.38
   heightOffset: 0.05
+  headClearance: 0.45
 --- !u!1 &7140629397187570994
 GameObject:
   m_ObjectHideFlags: 0
@@ -2385,7 +2386,7 @@ Animator:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9137266934059944953}
   m_Enabled: 1
-  m_Avatar: {fileID: 0}
+  m_Avatar: {fileID: 9000000, guid: a4eaf072c2036ad4ca896323f0c2d50c, type: 3}
   m_Controller: {fileID: 9100000, guid: d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
