@@ -1031,7 +1031,7 @@ NavMeshAgent:
   m_AutoBraking: 1
   m_AutoRepath: 1
   m_Height: 2
-  m_BaseOffset: 1
+  m_BaseOffset: 0.9166667
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
 --- !u!114 &3513110785792298454
@@ -1053,7 +1053,7 @@ MonoBehaviour:
   moveSpeed: 0
   turnSpeed: 10
   damage: 20
-  defense: 1
+  defense: 1.5
   currentHealth: 0
   detectRange: 25
   attackCooldown: 1.5
@@ -1072,7 +1072,7 @@ MonoBehaviour:
   musicRadius: 20
   moveSpeedBuff:
     enabled: 1
-    multiplier: 1.35
+    multiplier: 1.15
   turnSpeedBuff:
     enabled: 0
     multiplier: 1.5

@@ -1888,7 +1888,7 @@ MonoBehaviour:
   damage: 80
   defense: 1
   currentHealth: 0
-  detectRange: 25
+  detectRange: 18
   attackCooldown: 1.5
   stunDuration: 0.5
   stunnedColor: {r: 0.45, g: 0.6, b: 1, a: 1}

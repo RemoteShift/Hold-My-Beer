@@ -26,10 +26,11 @@ public static class EnemyIngredientDrops
         new[] { Chance(IngredientType.LifeEssence, 1f), Chance(IngredientType.Water, 0.6f) },
         new[] { Chance(IngredientType.LifeEssence, 1f), Chance(IngredientType.LifeEssence, 0.5f),
             Chance(IngredientType.LifeEssence, 0.2f), Chance(IngredientType.Water, 0.6f) },
-        new[] { Chance(IngredientType.Sugar, 1f), Chance(IngredientType.Sugar, 0.6f), Chance(IngredientType.LifeEssence, 1f) },
-        new[] { Chance(IngredientType.Gunpowder, 0.7f), Chance(IngredientType.Gunpowder, 0.5f), Chance(IngredientType.LifeEssence, 1f) },
-        new[] { Chance(IngredientType.Sugar, 0.25f), Chance(IngredientType.LifeEssence, 1f),
-            Chance(IngredientType.Gunpowder, 0.25f), Chance(IngredientType.Water, 0.25f) }
+        new[] { Chance(IngredientType.Sugar, 1f), Chance(IngredientType.Sugar, 0.75f), Chance(IngredientType.LifeEssence, 1f) },
+        new[] { Chance(IngredientType.Gunpowder, 1f), Chance(IngredientType.Gunpowder, 0.70f), Chance(IngredientType.Gunpowder, 0.5f), 
+            Chance(IngredientType.LifeEssence, 1f) },
+        new[] { Chance(IngredientType.Sugar, 0.75f), Chance(IngredientType.LifeEssence, 1f),
+            Chance(IngredientType.Gunpowder, 0.75f), Chance(IngredientType.Water, 0.75f) }
     };
 
     private static IngredientDropChance Chance(IngredientType type, float chance) => new IngredientDropChance(type, chance);
