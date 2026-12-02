@@ -1,0 +1,9 @@
+// Replace these placeholders with the narration, in Timeline order.
+// One Advance Dialogue signal shows each line. Hide Subtitle creates a silent gap.
+// Keep this node title, or update Start Node on the Timeline Dialogue Presenter.
+title: OpeningCutscene
+---
+[Opening narration line 1] #line:opening_001
+[Opening narration line 2] #line:opening_002
+[Opening narration line 3] #line:opening_003
+===
