@@ -1,0 +1,51 @@
+{
+  "frame": 2289,
+  "time": 20.7179031,
+  "paths": [
+    {
+      "name": "Charger 1",
+      "onMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Charger 2",
+      "onMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Chair Thrower 2",
+      "onMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Chair Thrower 1",
+      "onMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Haymaker 1",
+      "onMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Powder Keg 1",
+      "onMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Powder Keg 2",
+      "onMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    }
+  ],
+  "artRouteBlockers": [],
+  "gateClosed": true,
+  "active": 7
+}

@@ -1,0 +1,29 @@
+{
+  "props": 105,
+  "enemyClashes": [],
+  "postClashes": [],
+  "missingMeshes": 0,
+  "missingMaterials": 0,
+  "missingScripts": 0,
+  "decorativeBeerSources": 0,
+  "brooms": [
+    {
+      "name": "Decor - Level 1 farm broom - east cleaning kit",
+      "floor": 6.327
+    },
+    {
+      "name": "Decor - Level 1 farm broom - west service edge",
+      "floor": 6.327
+    }
+  ],
+  "refills": [
+    {
+      "name": "Beer Tap",
+      "p": "(13.606, 6.332, 12.811)"
+    },
+    {
+      "name": "Barrel Centre",
+      "p": "(-15.147, 6.542, -3.376)"
+    }
+  ]
+}

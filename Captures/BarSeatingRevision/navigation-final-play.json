@@ -1,0 +1,54 @@
+{
+  "samples": [
+    {
+      "point": [
+        12.1,
+        6.35,
+        8.0
+      ],
+      "found": true,
+      "distance": 0.0166664124
+    },
+    {
+      "point": [
+        12.1,
+        6.35,
+        12.0
+      ],
+      "found": true,
+      "distance": 0.0166664124
+    },
+    {
+      "point": [
+        -25.0,
+        6.35,
+        -23.0
+      ],
+      "found": true,
+      "distance": 0.0166664124
+    },
+    {
+      "point": [
+        -30.1,
+        6.35,
+        -22.65
+      ],
+      "found": true,
+      "distance": 0.0166664124
+    }
+  ],
+  "paths": [
+    {
+      "room": "Z1",
+      "found": true,
+      "status": "PathComplete",
+      "corners": 2
+    },
+    {
+      "room": "Z3",
+      "found": true,
+      "status": "PathComplete",
+      "corners": 13
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "current": 1,
+  "remaining": 1,
+  "originalGateActive": false,
+  "presentationActive": true,
+  "westAngle": 112.0,
+  "eastAngle": 248.0,
+  "leafRenderersInPassage": [],
+  "gateBinding": true
+}

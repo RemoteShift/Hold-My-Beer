@@ -1,0 +1,19 @@
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Materials/Z1 Indigo Lattice Sitting Rug.mat
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Materials/Z1 Olive Stripe Settle Flatweave.mat
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Materials/Z1 Rust Stepped Diamond Landing Runner.mat
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Materials/Z2 Blue Green Cross Woven Runner.mat
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Materials/Z2 Oxblood Octagonal Piano Rug.mat
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Meshes/Fitted rear bay posts Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Meshes/Roof connected partition Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Meshes/Roof connected partition Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Meshes/Z1 Indigo Lattice Sitting Rug.asset
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Meshes/Z1 Olive Stripe Settle Flatweave.asset
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Meshes/Z1 roof fitted return wall skin.asset
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Meshes/Z1 Rust Stepped Diamond Landing Runner.asset
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Meshes/Z2 Blue Green Cross Woven Runner.asset
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Meshes/Z2 Oxblood Octagonal Piano Rug.asset
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Textures/Z1 Indigo Lattice Sitting Rug.png
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Textures/Z1 Olive Stripe Settle Flatweave.png
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Textures/Z1 Rust Stepped Diamond Landing Runner.png
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Textures/Z2 Blue Green Cross Woven Runner.png
+Assets/_Testing/Art/Level 2/Wall and Woven Rug Revision/Textures/Z2 Oxblood Octagonal Piano Rug.png

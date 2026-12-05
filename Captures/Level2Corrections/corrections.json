@@ -1,0 +1,1381 @@
+{
+  "windows": [
+    {
+      "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08644962,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08644962,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08645058,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08189964,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Decor - Rear landing six-pane window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08645058,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.07583332,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.07583332,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.07583237,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.07583237,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08004761,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08004761,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08004761,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08004761,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08004761,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.08004761,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.0737266541,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    },
+    {
+      "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window",
+      "turnedInward": false,
+      "railCount": 4,
+      "panes": 6,
+      "mullionAheadOfGlass": 0.0737266541,
+      "railMaterial": "Assets/_Testing/Art/Main Menu/Saloon Warm Timber Walls.mat",
+      "mullionMaterial": "Assets/_Testing/Art/Main Menu/Counter Polished Oak.mat"
+    }
+  ],
+  "removedBoards": [],
+  "lanterns": [
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Decor - lantern-storm",
+      "support": [
+        -3.97704268,
+        10.4903841,
+        15.5199995
+      ],
+      "handle": [
+        -3.97704268,
+        10.4003839,
+        15.0999994
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Decor - lantern-storm",
+      "support": [
+        1.2129575,
+        10.4903841,
+        15.9342747
+      ],
+      "handle": [
+        1.2129575,
+        10.4003839,
+        15.5142746
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.74905 18.59835/Decor - lantern-storm",
+      "support": [
+        14.21368,
+        10.9003849,
+        19.55869
+      ],
+      "handle": [
+        13.79368,
+        10.8103848,
+        19.55869
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.72905 8.168352/Decor - lantern-storm",
+      "support": [
+        14.21368,
+        10.7503843,
+        8.448689
+      ],
+      "handle": [
+        13.79368,
+        10.6603842,
+        8.448689
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 -2.268353/Decor - lantern-storm",
+      "support": [
+        -16.21823,
+        10.570385,
+        -2.27704263
+      ],
+      "handle": [
+        -15.7982292,
+        10.4803848,
+        -2.27704263
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 8.981647/Decor - lantern-storm",
+      "support": [
+        -16.2182312,
+        10.570385,
+        10.6229572
+      ],
+      "handle": [
+        -15.7982311,
+        10.4803848,
+        10.6229572
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce 5.918353 -4.149052/Decor - lantern-storm",
+      "support": [
+        2.10869,
+        10.8003845,
+        -4.26000071
+      ],
+      "handle": [
+        2.10869,
+        10.7103844,
+        -3.84000063
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Decor - lantern-storm",
+      "support": [
+        7.66704226,
+        10.320385,
+        -4.26000071
+      ],
+      "handle": [
+        7.66704226,
+        10.2303848,
+        -3.84000063
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Decor - lantern-storm",
+      "support": [
+        11.387042,
+        10.320385,
+        -4.26000071
+      ],
+      "handle": [
+        11.387042,
+        10.2303848,
+        -3.84000063
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -15.16835 15.68905/Decor - lantern-storm",
+      "support": [
+        -2.72704244,
+        10.2503843,
+        21.21992
+      ],
+      "handle": [
+        -2.72704244,
+        10.1603842,
+        20.79992
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -9.118353 15.68905/Decor - lantern-storm",
+      "support": [
+        2.97295737,
+        10.2503843,
+        21.21992
+      ],
+      "handle": [
+        2.97295737,
+        10.1603842,
+        20.79992
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z2 - Green Well Piano Lounge/01 - Oak room shell and fitted walnut joinery/Framed recipe alcove - original board retained/Fitted lantern -6.761 -11/Decor - lantern-storm",
+      "support": [
+        -7.005232,
+        10.0579853,
+        -11.0238609
+      ],
+      "handle": [
+        -6.585232,
+        9.967985,
+        -11.0238609
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -16.02/Decor - lantern-storm",
+      "support": [
+        14.22168,
+        10.1079865,
+        -15.99614
+      ],
+      "handle": [
+        13.80168,
+        10.0179863,
+        -15.99614
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -20.08/Decor - lantern-storm",
+      "support": [
+        14.22168,
+        10.1079865,
+        -20.056139
+      ],
+      "handle": [
+        13.80168,
+        10.0179863,
+        -20.056139
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.968 -12.95/Decor - lantern-storm",
+      "support": [
+        14.22168,
+        10.1079865,
+        -12.9261389
+      ],
+      "handle": [
+        13.80168,
+        10.0179863,
+        -12.9261389
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.15 -24.422/Decor - lantern-storm",
+      "support": [
+        13.1738605,
+        10.1079865,
+        -24.6763325
+      ],
+      "handle": [
+        13.1738605,
+        10.0179863,
+        -24.2563324
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -5.4 -24.422/Decor - lantern-storm",
+      "support": [
+        -5.376139,
+        10.1079865,
+        -24.6763325
+      ],
+      "handle": [
+        -5.376139,
+        10.0179863,
+        -24.2563324
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 6.8 -4.987/Decor - lantern-storm",
+      "support": [
+        6.77613926,
+        10.1079865,
+        -4.775634
+      ],
+      "handle": [
+        6.77613926,
+        10.0179863,
+        -5.195634
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -0.8 -4.987/Decor - lantern-storm",
+      "support": [
+        -0.8238611,
+        10.1079865,
+        -4.775634
+      ],
+      "handle": [
+        -0.8238611,
+        10.0179863,
+        -5.195634
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -22.2/Decor - lantern-storm",
+      "support": [
+        -40.9523468,
+        10.1791849,
+        -22.2254524
+      ],
+      "handle": [
+        -40.53235,
+        10.0891848,
+        -22.2254524
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -16.5/Decor - lantern-storm",
+      "support": [
+        -40.9523468,
+        10.1791849,
+        -16.5254517
+      ],
+      "handle": [
+        -40.53235,
+        10.0891848,
+        -16.5254517
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -5.9/Decor - lantern-storm",
+      "support": [
+        -40.9523468,
+        10.1791849,
+        -5.925452
+      ],
+      "handle": [
+        -40.53235,
+        10.0891848,
+        -5.925452
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -38.1 -24.418/Decor - lantern-storm",
+      "support": [
+        -38.0745468,
+        10.1791849,
+        -24.6683331
+      ],
+      "handle": [
+        -38.0745468,
+        10.0891848,
+        -24.248333
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -32.6 -24.418/Decor - lantern-storm",
+      "support": [
+        -32.5745468,
+        10.1791849,
+        -24.6683331
+      ],
+      "handle": [
+        -32.5745468,
+        10.0891848,
+        -24.248333
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -19 -24.418/Decor - lantern-storm",
+      "support": [
+        -18.9745483,
+        10.1791849,
+        -24.6683331
+      ],
+      "handle": [
+        -18.9745483,
+        10.0891848,
+        -24.248333
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -9.9 -24.418/Decor - lantern-storm",
+      "support": [
+        -9.874548,
+        10.1791849,
+        -24.6683331
+      ],
+      "handle": [
+        -9.874548,
+        10.0891848,
+        -24.248333
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -39 -5.034/Decor - lantern-storm",
+      "support": [
+        -39.02545,
+        10.1791849,
+        -4.78363371
+      ],
+      "handle": [
+        -39.02545,
+        10.0891848,
+        -5.203634
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -29.4 -5.034/Decor - lantern-storm",
+      "support": [
+        -29.4254513,
+        10.1791849,
+        -4.78363371
+      ],
+      "handle": [
+        -29.4254513,
+        10.0891848,
+        -5.203634
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -20.35 -5.034/Decor - lantern-storm",
+      "support": [
+        -20.375452,
+        10.1791849,
+        -4.78363371
+      ],
+      "handle": [
+        -20.375452,
+        10.0891848,
+        -5.203634
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -10.5 -5.034/Decor - lantern-storm",
+      "support": [
+        -10.5254517,
+        10.1791849,
+        -4.78363371
+      ],
+      "handle": [
+        -10.5254517,
+        10.0891848,
+        -5.203634
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -22.5/Decor - lantern-storm",
+      "support": [
+        -7.24558163,
+        10.1791849,
+        -22.4745483
+      ],
+      "handle": [
+        -7.6655817,
+        10.0891848,
+        -22.4745483
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -10.2/Decor - lantern-storm",
+      "support": [
+        -7.245583,
+        10.1791849,
+        -10.1745481
+      ],
+      "handle": [
+        -7.665583,
+        10.0891848,
+        -10.1745481
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 -2.3/Decor - lantern-storm",
+      "support": [
+        -40.9523468,
+        10.1791849,
+        -2.32545185
+      ],
+      "handle": [
+        -40.53235,
+        10.0891848,
+        -2.32545185
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 7.5/Decor - lantern-storm",
+      "support": [
+        -40.9523468,
+        10.1791849,
+        7.474548
+      ],
+      "handle": [
+        -40.53235,
+        10.0891848,
+        7.474548
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 18.9/Decor - lantern-storm",
+      "support": [
+        -40.9523468,
+        10.1791849,
+        18.874548
+      ],
+      "handle": [
+        -40.53235,
+        10.0891848,
+        18.874548
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -38.8 -4.284/Decor - lantern-storm",
+      "support": [
+        -38.7745476,
+        10.1791849,
+        -4.53528452
+      ],
+      "handle": [
+        -38.7745476,
+        10.0891848,
+        -4.11528444
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -33.15 -4.284/Decor - lantern-storm",
+      "support": [
+        -33.12455,
+        10.1791849,
+        -4.53528452
+      ],
+      "handle": [
+        -33.12455,
+        10.0891848,
+        -4.11528444
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -24 -4.284/Decor - lantern-storm",
+      "support": [
+        -23.9745483,
+        10.1791849,
+        -4.53528452
+      ],
+      "handle": [
+        -23.9745483,
+        10.0891848,
+        -4.11528444
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.9 -4.284/Decor - lantern-storm",
+      "support": [
+        -18.874548,
+        10.1791849,
+        -4.53528452
+      ],
+      "handle": [
+        -18.874548,
+        10.0891848,
+        -4.11528444
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        -0.99999994
+      ],
+      "wallNormal": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -36.15 20.9699/Decor - lantern-storm",
+      "support": [
+        -36.1754532,
+        10.1791849,
+        21.21992
+      ],
+      "handle": [
+        -36.1754532,
+        10.0891848,
+        20.79992
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -31 20.9699/Decor - lantern-storm",
+      "support": [
+        -31.0254517,
+        10.1791849,
+        21.21992
+      ],
+      "handle": [
+        -31.0254517,
+        10.0891848,
+        20.79992
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -26.6 20.9699/Decor - lantern-storm",
+      "support": [
+        -26.625452,
+        10.1791849,
+        21.21992
+      ],
+      "handle": [
+        -26.625452,
+        10.0891848,
+        20.79992
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.1 20.9699/Decor - lantern-storm",
+      "support": [
+        -18.125452,
+        10.1791849,
+        21.21992
+      ],
+      "handle": [
+        -18.125452,
+        10.0891848,
+        20.79992
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        -1.1920929E-07,
+        0.0,
+        1.00000012
+      ],
+      "wallNormal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 0/Decor - lantern-storm",
+      "support": [
+        -16.46658,
+        10.1791849,
+        0.0254518129
+      ],
+      "handle": [
+        -16.88658,
+        10.0891848,
+        0.0254518632
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 8.5/Decor - lantern-storm",
+      "support": [
+        -16.46658,
+        10.1791849,
+        8.525452
+      ],
+      "handle": [
+        -16.88658,
+        10.0891848,
+        8.525452
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    },
+    {
+      "lantern": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 18.6/Decor - lantern-storm",
+      "support": [
+        -16.4665813,
+        10.1791849,
+        18.625452
+      ],
+      "handle": [
+        -16.8865814,
+        10.0891848,
+        18.625452
+      ],
+      "standOff": 0.42,
+      "handlePlaneNormal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "wallNormal": [
+        -0.99999994,
+        0.0,
+        1.1920929E-07
+      ],
+      "backplateContactError": 0.0
+    }
+  ],
+  "doors": [
+    {
+      "connector": 1,
+      "oldPosition": [
+        9.5,
+        6.327,
+        -5.1636343
+      ],
+      "position": [
+        9.5,
+        6.327,
+        -5.1636343
+      ],
+      "openDirection": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "wallFace": -4.783634,
+      "sweepClearance": 0.195,
+      "openAngle": 112.0,
+      "degreesPerSecond": 160.0,
+      "authoritativeGate": "Environment/Level/Doors/Door/Lock"
+    },
+    {
+      "connector": 2,
+      "oldPosition": [
+        -7.455587,
+        6.327,
+        -15.514
+      ],
+      "position": [
+        -7.455587,
+        6.327,
+        -15.514
+      ],
+      "openDirection": [
+        -1.00000012,
+        0.0,
+        1.1920929E-07
+      ],
+      "wallFace": -7.245585,
+      "sweepClearance": 0.025,
+      "openAngle": 112.0,
+      "degreesPerSecond": 160.0,
+      "authoritativeGate": "Environment/Level/Doors/Door (1)/Lock (1)"
+    },
+    {
+      "connector": 3,
+      "oldPosition": [
+        -35.6614075,
+        6.32699966,
+        -4.3326807
+      ],
+      "position": [
+        -35.6614075,
+        6.327,
+        -4.3326807
+      ],
+      "openDirection": [
+        8.742278E-08,
+        0.0,
+        1.0
+      ],
+      "wallFace": -4.535284,
+      "sweepClearance": 0.025,
+      "openAngle": 112.0,
+      "degreesPerSecond": 160.0,
+      "authoritativeGate": "Environment/Level/Doors/Door (2)/Lock (2)"
+    }
+  ]
+}

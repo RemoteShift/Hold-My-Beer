@@ -1,0 +1,82 @@
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Assemblies/Z2 Gate Driven Saloon Doors.prefab
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Materials/Z2 Aged Sheet Music.mat
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Materials/Z2 Music Ink.mat
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/03 - Piano performance corner and musician belongings Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/03 - Piano performance corner and musician belongings Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/05 - Service cupboard and refill setting Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/07 - Gate-driven saloon doors to Z3 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/08 - Local wear and candle details Z1 Drink Rings and Scuffs.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/08 - Local wear and candle details Z1 Pooled Candle Wax.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Boarded gable ends and raised west partition Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Boarded gable ends and raised west partition Z1 Roof Board Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Boarded gable ends and raised west partition Z1 Warm Horizontal Timber.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Central listening pair with an empty chair Z2 Aged Sheet Music.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Chair rails terminating at piano and recipe alcove Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Chair rails terminating at piano and recipe alcove Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Companion music stand - clear of pianist Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Companion music stand - clear of pianist Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Fitted lantern -0.8 -4.987 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Fitted lantern 13.15 -24.422 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Fitted lantern 13.968 -12.95 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Fitted lantern 13.978 -16.02 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Fitted lantern 13.978 -20.08 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Fitted lantern -5.4 -24.422 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Fitted lantern -6.761 -11 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Fitted lantern 6.8 -4.987 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Framed recipe alcove - original board retained Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Green Well live performance header Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Green Well live performance header Z1 Depth Tested World Lettering.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Green Well live performance header Z1 Specials Chalkboard.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/House-stock refill notice Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/House-stock refill notice Z1 Depth Tested World Lettering.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/House-stock refill notice Z1 Specials Chalkboard.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Musician house rules Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Musician house rules Z1 Depth Tested World Lettering.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Musician house rules Z2 Aged Sheet Music.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Next room wayfinding Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Next room wayfinding Z1 Depth Tested World Lettering.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Next room wayfinding Z1 Specials Chalkboard.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/North listening pair - clear recipe approach Z2 Aged Sheet Music.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Piano room welcome Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Piano room welcome Z1 Depth Tested World Lettering.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Piano room welcome Z1 Specials Chalkboard.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Recipe alcove header Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Recipe alcove header Z1 Depth Tested World Lettering.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Recipe alcove header Z1 Specials Chalkboard.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Score on existing piano -17.88 Z2 Aged Sheet Music.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Score on existing piano -17.88 Z2 Music Ink.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Score on existing piano -18.25 Z2 Aged Sheet Music.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Score on existing piano -18.25 Z2 Music Ink.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Seamed oak underside continuing Z1 ridge Z1 Roof Board Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Service cupboard notice Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Service cupboard notice Z1 Depth Tested World Lettering.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Service cupboard notice Z1 Specials Chalkboard.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Small piano tip notice Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Small piano tip notice Z1 Depth Tested World Lettering.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Small piano tip notice Z2 Aged Sheet Music.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/South listening pair facing the piano Z2 Aged Sheet Music.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/South wall oak settle with musician satchel Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/South wall oak settle with musician satchel Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/South wall oak settle with musician satchel Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Stand score Z2 Aged Sheet Music.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Stand score Z2 Music Ink.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Supported clean-mug shelf Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Supported clean-mug shelf Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Supported room bay posts and bearing plates Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Supported room bay posts and bearing plates Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Supported room bay posts and bearing plates Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Suspended candle chandelier -11.2 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Suspended candle chandelier -11.2 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Suspended candle chandelier -20.5 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Suspended candle chandelier -20.5 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Tonight's performance bill Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Tonight's performance bill Z1 Depth Tested World Lettering.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Tonight's performance bill Z2 Aged Sheet Music.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Walnut trusses with housed braces and iron saddles Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Walnut trusses with housed braces and iron saddles Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Walnut trusses with housed braces and iron saddles Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Z2 Ceiling Cutout Shell Remainder.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Z2 Finished Oak Deck.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Z2 Lower Oak Wall Panels.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Z2 Solid Oak Roof Backing.asset
+Assets/_Testing/Art/Level 2/Z2 Piano Lounge/Meshes/Z2 Warm Boarded Wall Faces.asset

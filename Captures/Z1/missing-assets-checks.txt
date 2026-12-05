@@ -1,0 +1,3 @@
+Missing scripts=0 meshes=0 materials=0 broken serialized refs=0
+Play mode=False scene dirty=False main camera occlusion=True
+Decorative BeerSource=0 door adapters=1

@@ -1,0 +1,25 @@
+{
+  "props": 11,
+  "joineryClashes": [],
+  "missingMeshes": 0,
+  "missingMaterials": 0,
+  "missingScripts": 0,
+  "newBeerSources": 0,
+  "broadPhaseCandidates": [
+    "Decor - cabinet-ground-wood / Counter Recessed Walnut - fitted joinery (1.650, 0.200, 0.174)",
+    "Decor - cabinet-ground-wood / Counter Golden Oak Trim - fitted joinery (1.650, 0.050, 0.184)"
+  ],
+  "slantedWallContact": {
+    "slantedWallNormal": "(0.0265, 0.0000, 0.9996)",
+    "cupboardTrimClearances": [
+      {
+        "trim": "Counter Recessed Walnut - fitted joinery",
+        "clearance": 0.00999832153
+      },
+      {
+        "trim": "Counter Golden Oak Trim - fitted joinery",
+        "clearance": 0.0
+      }
+    ]
+  }
+}

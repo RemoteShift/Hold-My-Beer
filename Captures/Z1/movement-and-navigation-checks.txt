@@ -1,0 +1,19 @@
+Liveness frame=7233 time=65.36487 active7=7
+NAV Charger 1 onMesh=True query=True status=PathComplete corners=2
+NAV Charger 2 onMesh=True query=True status=PathComplete corners=3
+NAV Chair Thrower 2 onMesh=True query=True status=PathComplete corners=2
+NAV Chair Thrower 1 onMesh=True query=True status=PathComplete corners=3
+NAV Haymaker 1 onMesh=True query=True status=PathComplete corners=3
+NAV Powder Keg 1 onMesh=True query=True status=PathComplete corners=2
+NAV Powder Keg 2 onMesh=True query=True status=PathComplete corners=2
+ROUTE 0->1 new-art blockers=
+ROUTE 1->2 new-art blockers=
+ROUTE 2->3 new-art blockers=
+ROUTE 3->4 new-art blockers=
+ROUTE 4->5 new-art blockers=
+ROUTE 5->6 new-art blockers=
+REFILL Barrel Centre p=(-15.15, 6.54, -3.38) unlimited=False refills=3
+ refill new blockers=
+REFILL Beer Tap p=(13.61, 6.33, 12.81) unlimited=True refills=0
+ refill new blockers=
+RECIPE new occluders=

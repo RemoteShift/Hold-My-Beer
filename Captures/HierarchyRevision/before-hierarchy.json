@@ -1,0 +1,468 @@
+[
+  {
+    "name": "Persistents",
+    "active": true,
+    "children": [
+      {
+        "name": "Player Stuff",
+        "active": true,
+        "children": 3
+      }
+    ]
+  },
+  {
+    "name": "NavMesh Surface",
+    "active": true,
+    "children": []
+  },
+  {
+    "name": "EventSystem",
+    "active": true,
+    "children": []
+  },
+  {
+    "name": "Audio Manager",
+    "active": false,
+    "children": []
+  },
+  {
+    "name": "Environment",
+    "active": true,
+    "children": [
+      {
+        "name": "Saloon Dressing",
+        "active": true,
+        "children": 2
+      },
+      {
+        "name": "Level",
+        "active": true,
+        "children": 3
+      },
+      {
+        "name": "Pianist Station",
+        "active": true,
+        "children": 4
+      }
+    ]
+  },
+  {
+    "name": "Environment (old)",
+    "active": true,
+    "children": [
+      {
+        "name": "Level",
+        "active": true,
+        "children": 6
+      },
+      {
+        "name": "Tables",
+        "active": true,
+        "children": 4
+      },
+      {
+        "name": "Saloon Dressing",
+        "active": true,
+        "children": 6
+      },
+      {
+        "name": "Saloon Exterior Set",
+        "active": false,
+        "children": 3
+      },
+      {
+        "name": "Scene Lighting",
+        "active": true,
+        "children": 5
+      }
+    ]
+  },
+  {
+    "name": "Gameplay",
+    "active": true,
+    "children": [
+      {
+        "name": "Enemies",
+        "active": true,
+        "children": 4
+      },
+      {
+        "name": "Beer Sources",
+        "active": true,
+        "children": 4
+      }
+    ]
+  },
+  {
+    "name": "Gameplay (old)",
+    "active": true,
+    "children": [
+      {
+        "name": "Beer Sources",
+        "active": true,
+        "children": 6
+      }
+    ]
+  },
+  {
+    "name": "Gameplay Starter",
+    "active": true,
+    "children": []
+  },
+  {
+    "name": "Game Over",
+    "active": true,
+    "children": [
+      {
+        "name": "Dead Screen",
+        "active": false,
+        "children": 2
+      },
+      {
+        "name": "Stats Screen",
+        "active": false,
+        "children": 2
+      }
+    ]
+  },
+  {
+    "name": "Level Manager",
+    "active": true,
+    "children": [
+      {
+        "name": "Exit Point",
+        "active": true,
+        "children": 0
+      },
+      {
+        "name": "Level Complete Banner",
+        "active": false,
+        "children": 1
+      },
+      {
+        "name": "Final Room Exit",
+        "active": true,
+        "children": 0
+      }
+    ]
+  },
+  {
+    "name": "Level 2 Film Look",
+    "active": true,
+    "children": []
+  },
+  {
+    "name": "Invis Walls",
+    "active": true,
+    "children": [
+      {
+        "name": "Plane",
+        "active": true,
+        "children": 0
+      },
+      {
+        "name": "Plane (1)",
+        "active": true,
+        "children": 0
+      },
+      {
+        "name": "Cube",
+        "active": true,
+        "children": 0
+      }
+    ]
+  },
+  {
+    "name": "Bottle Results Screen",
+    "active": true,
+    "children": []
+  },
+  {
+    "name": "Playing Card Pause Menu",
+    "active": true,
+    "children": [
+      {
+        "name": "Card Stage",
+        "active": false,
+        "children": 7
+      }
+    ]
+  },
+  {
+    "name": "Shared Settings Menus",
+    "active": true,
+    "children": [
+      {
+        "name": "Audio Menu Controller",
+        "active": true,
+        "children": 0
+      },
+      {
+        "name": "Controls Menu Controller",
+        "active": true,
+        "children": 0
+      },
+      {
+        "name": "Shared Settings Camera",
+        "active": true,
+        "children": 0
+      }
+    ]
+  },
+  {
+    "name": "Pushable Chair",
+    "active": true,
+    "children": []
+  },
+  {
+    "name": "Pushable Chair (1)",
+    "active": true,
+    "children": []
+  },
+  {
+    "name": "Z1 - Green Well Landing Lounge",
+    "active": true,
+    "children": [
+      {
+        "name": "01 - Fitted wall finishes and stair joinery",
+        "active": true,
+        "children": 8
+      },
+      {
+        "name": "02 - East wing gable, Z1 bay only",
+        "active": true,
+        "children": 7
+      },
+      {
+        "name": "03 - Inhabited lounge groups",
+        "active": true,
+        "children": 7
+      },
+      {
+        "name": "04 - Stocked bar and working service supplies",
+        "active": true,
+        "children": 8
+      },
+      {
+        "name": "05 - Notices, windows and personal belongings",
+        "active": true,
+        "children": 4
+      },
+      {
+        "name": "06 - Local wear, wax and unfinished meals",
+        "active": true,
+        "children": 2
+      },
+      {
+        "name": "07 - Z1 to Z2 saloon door presentation",
+        "active": true,
+        "children": 7
+      },
+      {
+        "name": "08 - Reviewed stair enclosure and inhabited details",
+        "active": true,
+        "children": 7
+      },
+      {
+        "name": "09 - Taller lounge and timber barrel service",
+        "active": true,
+        "children": 4
+      },
+      {
+        "name": "10 - Open stair landing and rear lounge bay",
+        "active": true,
+        "children": 2
+      },
+      {
+        "name": "11 - Roof-connected landing partition",
+        "active": true,
+        "children": 3
+      }
+    ]
+  },
+  {
+    "name": "Z2 - Green Well Piano Lounge",
+    "active": true,
+    "children": [
+      {
+        "name": "01 - Oak room shell and fitted walnut joinery",
+        "active": true,
+        "children": 7
+      },
+      {
+        "name": "02 - Raised east-wing gable continuation",
+        "active": true,
+        "children": 6
+      },
+      {
+        "name": "03 - Piano performance corner and musician belongings",
+        "active": true,
+        "children": 13
+      },
+      {
+        "name": "04 - Listening tables and worn woven rugs",
+        "active": true,
+        "children": 6
+      },
+      {
+        "name": "05 - Service cupboard and refill setting",
+        "active": true,
+        "children": 9
+      },
+      {
+        "name": "06 - Windows, performance notices and personal details",
+        "active": true,
+        "children": 12
+      },
+      {
+        "name": "07 - Gate-driven saloon doors to Z3",
+        "active": true,
+        "children": 4
+      },
+      {
+        "name": "08 - Local wear and candle details",
+        "active": true,
+        "children": 2
+      }
+    ]
+  },
+  {
+    "name": "Z3 - Green Well Gambling Hall",
+    "active": true,
+    "children": [
+      {
+        "name": "01 - Fitted oak shell and recipe setting",
+        "active": true,
+        "children": 6
+      },
+      {
+        "name": "02 - Supported west gable and east annex roof",
+        "active": true,
+        "children": 23
+      },
+      {
+        "name": "03 - Handcrafted roulette table and dealer station",
+        "active": true,
+        "children": 13
+      },
+      {
+        "name": "04 - Inhabited card games and pause-card keepsakes",
+        "active": true,
+        "children": 2
+      },
+      {
+        "name": "05 - Existing bar and stocked cashier service",
+        "active": true,
+        "children": 17
+      },
+      {
+        "name": "06 - Windows, personal belongings and service corners",
+        "active": true,
+        "children": 25
+      },
+      {
+        "name": "07 - Timber mounted amber practicals",
+        "active": true,
+        "children": 21
+      },
+      {
+        "name": "08 - Existing gate driven doors to office",
+        "active": true,
+        "children": 4
+      },
+      {
+        "name": "09 - Varied woven rugs and local wear",
+        "active": true,
+        "children": 7
+      }
+    ]
+  },
+  {
+    "name": "Z4 - Green Well Private Office",
+    "active": true,
+    "children": [
+      {
+        "name": "01 - Fitted timber office shell",
+        "active": true,
+        "children": 6
+      },
+      {
+        "name": "02 - Continuous supported west gable",
+        "active": true,
+        "children": 24
+      },
+      {
+        "name": "03 - Owner desk and visitor accounts",
+        "active": true,
+        "children": 1
+      },
+      {
+        "name": "04 - Safe correspondence and archive",
+        "active": true,
+        "children": 12
+      },
+      {
+        "name": "05 - Visitor lounge and personal belongings",
+        "active": true,
+        "children": 19
+      },
+      {
+        "name": "06 - Timber mounted amber practicals",
+        "active": true,
+        "children": 24
+      },
+      {
+        "name": "07 - Three distinct worn rugs and local wear",
+        "active": true,
+        "children": 6
+      }
+    ]
+  },
+  {
+    "name": "Level 2 - Seamless Finish and Fitted Hardware",
+    "active": true,
+    "children": [
+      {
+        "name": "01 - Continuous timber and deck seam finishes",
+        "active": true,
+        "children": 5
+      },
+      {
+        "name": "02 - Handle supported lantern hardware",
+        "active": true,
+        "children": 46
+      },
+      {
+        "name": "03 - Fitted prop supports",
+        "active": true,
+        "children": 1
+      },
+      {
+        "name": "04 - Door jamb returns and wall connections",
+        "active": true,
+        "children": 2
+      }
+    ]
+  },
+  {
+    "name": "Level 2 - Grounded doors, working bars and rustic seating",
+    "active": true,
+    "children": [
+      {
+        "name": "01 - Floor seated receivers and barrel-axis hinges",
+        "active": true,
+        "children": 2
+      },
+      {
+        "name": "02 - Rustic seating fitted to existing footprints",
+        "active": true,
+        "children": 17
+      },
+      {
+        "name": "03 - Moved counter navigation footprints",
+        "active": true,
+        "children": 2
+      }
+    ]
+  }
+]

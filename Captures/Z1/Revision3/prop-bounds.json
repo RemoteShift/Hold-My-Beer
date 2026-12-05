@@ -1,0 +1,1577 @@
+[
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1154166,
+    "parent": "Recipe board architectural alcove - clear approach",
+    "min": [
+      -4.12,
+      9.19,
+      14.957777
+    ],
+    "max": [
+      -3.77999973,
+      10.4003839,
+      15.2822227
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1153544,
+    "parent": "Recipe board architectural alcove - clear approach",
+    "min": [
+      1.07,
+      9.19,
+      14.957777
+    ],
+    "max": [
+      1.41,
+      10.4003839,
+      15.2822227
+    ]
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "id": 1154582,
+    "parent": "Purpose made chandelier suspension points",
+    "min": [
+      -9.084264,
+      9.28,
+      7.07500029
+    ],
+    "max": [
+      -7.115737,
+      10.96,
+      9.125
+    ]
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "id": 1154454,
+    "parent": "Purpose made chandelier suspension points",
+    "min": [
+      5.51573658,
+      9.28,
+      13.375
+    ],
+    "max": [
+      7.48426342,
+      10.96,
+      15.4249992
+    ]
+  },
+  {
+    "name": "Decor - T4",
+    "id": 1139450,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -7.775001,
+      6.327,
+      6.4643116
+    ],
+    "max": [
+      -4.025,
+      7.76185751,
+      8.979944
+    ]
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "id": 1154224,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -6.535001,
+      7.44499969,
+      7.32500029
+    ],
+    "max": [
+      -6.36500072,
+      7.75816727,
+      7.49500036
+    ]
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "id": 1154332,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -5.29000044,
+      7.445,
+      6.99000025
+    ],
+    "max": [
+      -5.13000059,
+      7.742618,
+      7.15
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-full-fantasy",
+    "id": 1153590,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -6.357455,
+      7.445,
+      6.8
+    ],
+    "max": [
+      -6.142546,
+      7.67519236,
+      7.08
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": 1154506,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -5.52500057,
+      7.44500065,
+      7.491395
+    ],
+    "max": [
+      -5.255,
+      7.63531,
+      7.72860527
+    ]
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "id": 1153710,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -6.02000046,
+      7.445,
+      7.08060455
+    ],
+    "max": [
+      -5.68000031,
+      7.604179,
+      7.41939545
+    ]
+  },
+  {
+    "name": "Decor - cashew",
+    "id": 1153960,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -5.93600035,
+      7.51,
+      7.22226143
+    ],
+    "max": [
+      -5.90400076,
+      7.51929665,
+      7.23773861
+    ]
+  },
+  {
+    "name": "Decor - chestnut-a",
+    "id": 1153630,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -5.89100027,
+      7.51,
+      7.26425457
+    ],
+    "max": [
+      -5.85900068,
+      7.52866459,
+      7.295746
+    ]
+  },
+  {
+    "name": "Decor - cashew",
+    "id": 1153698,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -5.84082556,
+      7.51,
+      7.214
+    ],
+    "max": [
+      -5.81917524,
+      7.51849365,
+      7.246
+    ]
+  },
+  {
+    "name": "Decor - chestnut-a",
+    "id": 1154052,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -5.800208,
+      7.51,
+      7.26400042
+    ],
+    "max": [
+      -5.76979351,
+      7.529889,
+      7.296
+    ]
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "id": 1154034,
+    "parent": "First pair - the pulled-out chair is an existing gameplay prop",
+    "min": [
+      -6.63000059,
+      7.445,
+      7.53250742
+    ],
+    "max": [
+      -6.430001,
+      7.908936,
+      7.727493
+    ]
+  },
+  {
+    "name": "Decor - T4",
+    "id": 1145060,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      0.729999542,
+      6.327,
+      3.964594
+    ],
+    "max": [
+      4.02999973,
+      7.58967447,
+      6.20511436
+    ]
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "id": 1153840,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      1.74499965,
+      7.30999947,
+      4.725
+    ],
+    "max": [
+      1.91499972,
+      7.623167,
+      4.895
+    ]
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "id": 1154158,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      2.98999977,
+      7.31,
+      4.39
+    ],
+    "max": [
+      3.14999962,
+      7.607618,
+      4.54999971
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-full-fantasy",
+    "id": 1153848,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      1.92254543,
+      7.31,
+      4.2
+    ],
+    "max": [
+      2.137454,
+      7.540192,
+      4.47999954
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": 1153836,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      2.75499964,
+      7.31000042,
+      4.89139462
+    ],
+    "max": [
+      3.02499962,
+      7.50031,
+      5.128605
+    ]
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "id": 1153910,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      2.25999951,
+      7.31,
+      4.480604
+    ],
+    "max": [
+      2.59999967,
+      7.46917868,
+      4.819395
+    ]
+  },
+  {
+    "name": "Decor - cashew",
+    "id": 1154470,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      2.34399962,
+      7.375,
+      4.622261
+    ],
+    "max": [
+      2.37599969,
+      7.38429642,
+      4.637738
+    ]
+  },
+  {
+    "name": "Decor - chestnut-a",
+    "id": 1153900,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      2.3889997,
+      7.375,
+      4.664254
+    ],
+    "max": [
+      2.42099977,
+      7.39366436,
+      4.69574547
+    ]
+  },
+  {
+    "name": "Decor - cashew",
+    "id": 1154044,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      2.43917441,
+      7.375,
+      4.614
+    ],
+    "max": [
+      2.46082473,
+      7.38349342,
+      4.64599943
+    ]
+  },
+  {
+    "name": "Decor - chestnut-a",
+    "id": 1154612,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      2.47979259,
+      7.375,
+      4.664
+    ],
+    "max": [
+      2.5102067,
+      7.394889,
+      4.69599962
+    ]
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "id": 1153404,
+    "parent": "Second pair - existing pushable chair retained",
+    "min": [
+      1.64999962,
+      7.31,
+      4.932507
+    ],
+    "max": [
+      1.84999967,
+      7.773936,
+      5.12749243
+    ]
+  },
+  {
+    "name": "Decor - table-round-a-fantasy",
+    "id": 1154954,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -13.25,
+      6.327,
+      12.63181
+    ],
+    "max": [
+      -11.15,
+      7.388531,
+      14.72819
+    ]
+  },
+  {
+    "name": "Decor - chair-folding-a-fantasy",
+    "id": 1154220,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -10.87258,
+      6.327,
+      13.135
+    ],
+    "max": [
+      -10.3274212,
+      6.882463,
+      13.965
+    ]
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "id": 1154674,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -12.681,
+      7.38853073,
+      13.6742
+    ],
+    "max": [
+      -12.511,
+      7.7016983,
+      13.8442
+    ]
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "id": 1154902,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -11.7831993,
+      7.388531,
+      13.4344006
+    ],
+    "max": [
+      -11.6231995,
+      7.686149,
+      13.5944
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-full-fantasy",
+    "id": 1154072,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -12.559454,
+      7.388531,
+      13.2808
+    ],
+    "max": [
+      -12.3445454,
+      7.61872339,
+      13.5608006
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": 1154080,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -11.9678,
+      7.38853168,
+      13.7845945
+    ],
+    "max": [
+      -11.6978,
+      7.578841,
+      14.0218058
+    ]
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "id": 1154028,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -12.32,
+      7.388531,
+      13.4606047
+    ],
+    "max": [
+      -11.98,
+      7.54771,
+      13.7993956
+    ]
+  },
+  {
+    "name": "Decor - cashew",
+    "id": 1153514,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -12.236,
+      7.45353127,
+      13.6022625
+    ],
+    "max": [
+      -12.204,
+      7.46282768,
+      13.6177387
+    ]
+  },
+  {
+    "name": "Decor - chestnut-a",
+    "id": 1153860,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -12.191,
+      7.45353127,
+      13.6442547
+    ],
+    "max": [
+      -12.159,
+      7.47219563,
+      13.675745
+    ]
+  },
+  {
+    "name": "Decor - cashew",
+    "id": 1154346,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -12.1408253,
+      7.45353127,
+      13.5940008
+    ],
+    "max": [
+      -12.119175,
+      7.46202469,
+      13.626
+    ]
+  },
+  {
+    "name": "Decor - chestnut-a",
+    "id": 1154128,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -12.1002073,
+      7.45353127,
+      13.644
+    ],
+    "max": [
+      -12.0697927,
+      7.47342,
+      13.676
+    ]
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "id": 1153418,
+    "parent": "West wall settle and quiet drinks table",
+    "min": [
+      -12.7536,
+      7.388531,
+      13.8201075
+    ],
+    "max": [
+      -12.5535994,
+      7.852467,
+      14.0150938
+    ]
+  },
+  {
+    "name": "Decor - table-round-b-fantasy",
+    "id": 1154690,
+    "parent": "Window-side conversation nook",
+    "min": [
+      5.14124632,
+      6.32699966,
+      18.13
+    ],
+    "max": [
+      7.01875353,
+      7.26050949,
+      20.03
+    ]
+  },
+  {
+    "name": "Decor - chair-folding-c-fantasy",
+    "id": 1154944,
+    "parent": "Window-side conversation nook",
+    "min": [
+      4.366828,
+      6.327,
+      17.34
+    ],
+    "max": [
+      5.053172,
+      7.049977,
+      18.0999985
+    ]
+  },
+  {
+    "name": "Decor - chair-folding-a-fantasy",
+    "id": 1154790,
+    "parent": "Window-side conversation nook",
+    "min": [
+      7.34087038,
+      6.327,
+      19.17
+    ],
+    "max": [
+      7.93912935,
+      6.84174776,
+      19.97
+    ]
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "id": 1153330,
+    "parent": "Window-side conversation nook",
+    "min": [
+      5.599,
+      7.25351,
+      19.0742016
+    ],
+    "max": [
+      5.769,
+      7.56667757,
+      19.2442
+    ]
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "id": 1154774,
+    "parent": "Window-side conversation nook",
+    "min": [
+      6.4968,
+      7.25351048,
+      18.8344
+    ],
+    "max": [
+      6.6568,
+      7.55112839,
+      18.9944
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-full-fantasy",
+    "id": 1153382,
+    "parent": "Window-side conversation nook",
+    "min": [
+      5.720546,
+      7.25351048,
+      18.6808014
+    ],
+    "max": [
+      5.93545437,
+      7.48370266,
+      18.9608
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": 1153672,
+    "parent": "Window-side conversation nook",
+    "min": [
+      6.31219959,
+      7.253511,
+      19.1845951
+    ],
+    "max": [
+      6.5822,
+      7.44382048,
+      19.4218044
+    ]
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "id": 1154360,
+    "parent": "Window-side conversation nook",
+    "min": [
+      5.96,
+      7.25351048,
+      18.8606052
+    ],
+    "max": [
+      6.3,
+      7.412689,
+      19.1993961
+    ]
+  },
+  {
+    "name": "Decor - cashew",
+    "id": 1154626,
+    "parent": "Window-side conversation nook",
+    "min": [
+      6.044,
+      7.31851053,
+      19.0022621
+    ],
+    "max": [
+      6.07599974,
+      7.327807,
+      19.0177383
+    ]
+  },
+  {
+    "name": "Decor - chestnut-a",
+    "id": 1153488,
+    "parent": "Window-side conversation nook",
+    "min": [
+      6.089,
+      7.31851053,
+      19.0442543
+    ],
+    "max": [
+      6.121,
+      7.337175,
+      19.0757446
+    ]
+  },
+  {
+    "name": "Decor - cashew",
+    "id": 1153416,
+    "parent": "Window-side conversation nook",
+    "min": [
+      6.139175,
+      7.31851053,
+      18.994
+    ],
+    "max": [
+      6.16082525,
+      7.327004,
+      19.026001
+    ]
+  },
+  {
+    "name": "Decor - chestnut-a",
+    "id": 1153368,
+    "parent": "Window-side conversation nook",
+    "min": [
+      6.1797924,
+      7.31851053,
+      19.0439987
+    ],
+    "max": [
+      6.210207,
+      7.33839941,
+      19.076
+    ]
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "id": 1153906,
+    "parent": "Window-side conversation nook",
+    "min": [
+      5.5264,
+      7.25351048,
+      19.220108
+    ],
+    "max": [
+      5.7264,
+      7.71744633,
+      19.4150925
+    ]
+  },
+  {
+    "name": "Decor - Saloon Woven Runner",
+    "id": 1143454,
+    "parent": "03 - Inhabited lounge groups",
+    "min": [
+      -4.72,
+      6.33,
+      8.48
+    ],
+    "max": [
+      -2.87999988,
+      6.33,
+      14.98
+    ]
+  },
+  {
+    "name": "Decor - Saloon Woven Runner",
+    "id": 1133578,
+    "parent": "03 - Inhabited lounge groups",
+    "min": [
+      4.15926647,
+      6.33,
+      -1.53140068
+    ],
+    "max": [
+      8.340734,
+      6.33,
+      2.83140087
+    ]
+  },
+  {
+    "name": "Handcrafted oak settle",
+    "id": 1137770,
+    "parent": "Panelled settle by the stairwell",
+    "min": [
+      -14.0099983,
+      6.32700062,
+      14.795
+    ],
+    "max": [
+      -10.3899994,
+      7.837001,
+      15.785
+    ]
+  },
+  {
+    "name": "Decor - Stocked Shelf 1",
+    "id": 1140448,
+    "parent": "East bar - fully stocked backbar with oak lips",
+    "min": [
+      13.4115,
+      6.32700062,
+      6.09249973
+    ],
+    "max": [
+      14.029,
+      9.631712,
+      7.70750046
+    ]
+  },
+  {
+    "name": "Decor - Stocked Shelf 1",
+    "id": 1142074,
+    "parent": "East bar - fully stocked backbar with oak lips",
+    "min": [
+      13.4115,
+      6.32699966,
+      8.6537
+    ],
+    "max": [
+      14.029,
+      9.631711,
+      10.2687
+    ]
+  },
+  {
+    "name": "Decor - Stocked Shelf 1",
+    "id": 1145130,
+    "parent": "East bar - fully stocked backbar with oak lips",
+    "min": [
+      13.4115,
+      6.32699966,
+      10.3537
+    ],
+    "max": [
+      14.029,
+      9.631711,
+      11.9686995
+    ]
+  },
+  {
+    "name": "Decor - barrel-wood-closed",
+    "id": 1154324,
+    "parent": "04 - Stocked bar and working service supplies",
+    "min": [
+      12.6084032,
+      6.327,
+      14.95
+    ],
+    "max": [
+      13.4915972,
+      7.29020548,
+      15.8499994
+    ]
+  },
+  {
+    "name": "Decor - barrel-wood-closed",
+    "id": 1154704,
+    "parent": "04 - Stocked bar and working service supplies",
+    "min": [
+      12.6790218,
+      6.327,
+      16.02
+    ],
+    "max": [
+      13.5209789,
+      7.27631044,
+      16.8800011
+    ]
+  },
+  {
+    "name": "Decor - bucket-wooden-a-fantasy",
+    "id": 1154086,
+    "parent": "04 - Stocked bar and working service supplies",
+    "min": [
+      13.3049994,
+      6.327,
+      -2.909586
+    ],
+    "max": [
+      13.755,
+      6.71059465,
+      -2.49041653
+    ]
+  },
+  {
+    "name": "Decor - bag-standing-farm",
+    "id": 1154406,
+    "parent": "04 - Stocked bar and working service supplies",
+    "min": [
+      9.025001,
+      6.327,
+      19.1450462
+    ],
+    "max": [
+      9.575,
+      7.02970648,
+      19.574955
+    ]
+  },
+  {
+    "name": "Decor - crate-wood-a-short-fantasy",
+    "id": 1153580,
+    "parent": "04 - Stocked bar and working service supplies",
+    "min": [
+      8.715,
+      6.327,
+      20.0233879
+    ],
+    "max": [
+      9.545,
+      6.572758,
+      20.6366119
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1153638,
+    "parent": "Fitted wall sconce 13.74905 18.59835",
+    "min": [
+      13.8542767,
+      9.6,
+      19.3616467
+    ],
+    "max": [
+      14.1787224,
+      10.8103848,
+      19.7016468
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1153940,
+    "parent": "Fitted wall sconce 13.72905 8.168352",
+    "min": [
+      13.8542767,
+      9.45,
+      8.251647
+    ],
+    "max": [
+      14.1787224,
+      10.6603842,
+      8.591647
+    ]
+  },
+  {
+    "name": "Decor - Freestanding Coat Tree",
+    "id": 1138140,
+    "parent": "05 - Notices, windows and personal belongings",
+    "min": [
+      -15.6156483,
+      6.32699966,
+      14.0217552
+    ],
+    "max": [
+      -14.484354,
+      8.643152,
+      15.1782455
+    ]
+  },
+  {
+    "name": "Decor - haversack-closed",
+    "id": 1154162,
+    "parent": "05 - Notices, windows and personal belongings",
+    "min": [
+      -13.35,
+      6.917,
+      15.0515051
+    ],
+    "max": [
+      -12.85,
+      6.98526955,
+      15.5284948
+    ]
+  },
+  {
+    "name": "Decor - Southwest Six-Pane Window",
+    "id": 1148978,
+    "parent": "Amber six-pane windows in the existing saloon language",
+    "min": [
+      13.9099989,
+      7.884964,
+      3.9739995
+    ],
+    "max": [
+      14.214,
+      10.8150368,
+      6.0260005
+    ]
+  },
+  {
+    "name": "Decor - Southwest Six-Pane Window",
+    "id": 1146402,
+    "parent": "Amber six-pane windows in the existing saloon language",
+    "min": [
+      13.9099989,
+      7.884964,
+      16.6239986
+    ],
+    "max": [
+      14.214,
+      10.8150368,
+      18.676
+    ]
+  },
+  {
+    "name": "Decor - Southwest Six-Pane Window",
+    "id": 1152196,
+    "parent": "Amber six-pane windows in the existing saloon language",
+    "min": [
+      5.474,
+      7.884964,
+      20.9159985
+    ],
+    "max": [
+      7.526,
+      10.8150368,
+      21.22
+    ]
+  },
+  {
+    "name": "Decor - Southwest Six-Pane Window",
+    "id": 1148348,
+    "parent": "Amber six-pane windows in the existing saloon language",
+    "min": [
+      -16.2179985,
+      7.96207047,
+      4.0279994
+    ],
+    "max": [
+      -15.9299965,
+      10.73793,
+      5.9720006
+    ]
+  },
+  {
+    "name": "Decor - Wanted notice - 1",
+    "id": 1138830,
+    "parent": "Deliberate notice and trophy clusters",
+    "min": [
+      -11.3822,
+      8.0805,
+      -4.53600025
+    ],
+    "max": [
+      -10.2178,
+      9.679501,
+      -4.42529964
+    ]
+  },
+  {
+    "name": "Decor - Wanted notice - 2",
+    "id": 1143380,
+    "parent": "Deliberate notice and trophy clusters",
+    "min": [
+      -9.4854,
+      8.14849949,
+      -4.53600025
+    ],
+    "max": [
+      -8.4346,
+      9.5915,
+      -4.436099
+    ]
+  },
+  {
+    "name": "Decor - Bison trophy - west wall",
+    "id": 1137538,
+    "parent": "Deliberate notice and trophy clusters",
+    "min": [
+      -16.218,
+      8.984189,
+      -1.34025407
+    ],
+    "max": [
+      -15.41277,
+      10.304904,
+      -0.459746033
+    ]
+  },
+  {
+    "name": "Decor - South Antlers and Shotgun",
+    "id": 1138662,
+    "parent": "Deliberate notice and trophy clusters",
+    "min": [
+      -1.25160038,
+      9.08256149,
+      -4.536
+    ],
+    "max": [
+      0.274165273,
+      10.6152115,
+      -3.74966288
+    ]
+  },
+  {
+    "name": "Decor - Wagon wheel - southeast wall",
+    "id": 1133446,
+    "parent": "Deliberate notice and trophy clusters",
+    "min": [
+      13.87996,
+      7.90964556,
+      -2.960319
+    ],
+    "max": [
+      14.214,
+      9.230284,
+      -1.63968086
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1154292,
+    "parent": "Fitted wall sconce -15.99905 -2.268353",
+    "min": [
+      -16.182724,
+      9.27,
+      -2.42
+    ],
+    "max": [
+      -15.8582764,
+      10.4803848,
+      -2.08
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1153472,
+    "parent": "Fitted wall sconce -15.99905 8.981647",
+    "min": [
+      -16.182724,
+      9.27,
+      10.48
+    ],
+    "max": [
+      -15.8582764,
+      10.4803848,
+      10.82
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1153828,
+    "parent": "Fitted wall sconce 5.918353 -4.149052",
+    "min": [
+      1.91164732,
+      9.5,
+      -4.224723
+    ],
+    "max": [
+      2.25164747,
+      10.7103844,
+      -3.90027738
+    ]
+  },
+  {
+    "name": "Decor - crate-wood-a-short-fantasy",
+    "id": 1154100,
+    "parent": "Service edge - supplies, swept dirt and personal belongings",
+    "min": [
+      -15.1100006,
+      6.327,
+      -0.5495184
+    ],
+    "max": [
+      -13.99,
+      6.667683,
+      0.249517992
+    ]
+  },
+  {
+    "name": "Decor - crate-wood-b-short-fantasy",
+    "id": 1154002,
+    "parent": "Service edge - supplies, swept dirt and personal belongings",
+    "min": [
+      -15.99,
+      6.327,
+      -0.0291455686
+    ],
+    "max": [
+      -15.1100006,
+      6.56542253,
+      0.6491455
+    ]
+  },
+  {
+    "name": "Decor - bag-standing-farm",
+    "id": 1153996,
+    "parent": "Service edge - supplies, swept dirt and personal belongings",
+    "min": [
+      -14.785,
+      6.327,
+      0.782513738
+    ],
+    "max": [
+      -14.1749992,
+      7.093929,
+      1.31748641
+    ]
+  },
+  {
+    "name": "Decor - bucket-wooden-a-fantasy",
+    "id": 1153388,
+    "parent": "Service edge - supplies, swept dirt and personal belongings",
+    "min": [
+      -14.475,
+      6.327,
+      0.230583429
+    ],
+    "max": [
+      -14.025,
+      6.71059465,
+      0.6494167
+    ]
+  },
+  {
+    "name": "Decor - boot-rain-dirty-a",
+    "id": 1154272,
+    "parent": "05 - Notices, windows and personal belongings",
+    "min": [
+      -15.63,
+      6.327,
+      13.1616
+    ],
+    "max": [
+      -15.29,
+      6.80571032,
+      13.3584
+    ]
+  },
+  {
+    "name": "Decor - boot-rain-dirty-b",
+    "id": 1153372,
+    "parent": "05 - Notices, windows and personal belongings",
+    "min": [
+      -15.185,
+      6.327,
+      13.121007
+    ],
+    "max": [
+      -14.8550005,
+      6.80087233,
+      13.2389936
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1154874,
+    "parent": "07 - Z1 to Z2 saloon door presentation",
+    "min": [
+      7.47,
+      9.02,
+      -4.25
+    ],
+    "max": [
+      7.81,
+      10.2303848,
+      -3.92555451
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1154364,
+    "parent": "07 - Z1 to Z2 saloon door presentation",
+    "min": [
+      11.19,
+      9.02,
+      -4.25
+    ],
+    "max": [
+      11.53,
+      10.2303848,
+      -3.92555451
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1153706,
+    "parent": "Fitted wall sconce -15.16835 15.68905",
+    "min": [
+      -15.32,
+      9.28,
+      15.5552769
+    ],
+    "max": [
+      -14.98,
+      10.4903841,
+      15.8797226
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1153726,
+    "parent": "Fitted wall sconce -9.118353 15.68905",
+    "min": [
+      -9.27,
+      9.28,
+      15.5552769
+    ],
+    "max": [
+      -8.93,
+      10.4903841,
+      15.8797226
+    ]
+  },
+  {
+    "name": "Oak bar stool at 6.55",
+    "id": 1147706,
+    "parent": "Proper bar-height oak stools - clear of the Powder Keg",
+    "min": [
+      10.8949995,
+      6.32700062,
+      6.295
+    ],
+    "max": [
+      11.405,
+      7.127183,
+      6.80500031
+    ]
+  },
+  {
+    "name": "Oak bar stool at 8.55",
+    "id": 1141084,
+    "parent": "Proper bar-height oak stools - clear of the Powder Keg",
+    "min": [
+      10.8949995,
+      6.32700062,
+      8.295
+    ],
+    "max": [
+      11.405,
+      7.127183,
+      8.805
+    ]
+  },
+  {
+    "name": "Oak bar stool at 13.55",
+    "id": 1144654,
+    "parent": "Proper bar-height oak stools - clear of the Powder Keg",
+    "min": [
+      10.8949995,
+      6.32700062,
+      13.295
+    ],
+    "max": [
+      11.405,
+      7.127183,
+      13.805
+    ]
+  },
+  {
+    "name": "Decor - cabinet-ground-wood",
+    "id": 1153734,
+    "parent": "West wall service cabinet and unfinished supper",
+    "min": [
+      -16.019,
+      6.327,
+      8.425
+    ],
+    "max": [
+      -15.2291279,
+      7.57092047,
+      10.2750006
+    ]
+  },
+  {
+    "name": "Decor - jug-milk-metal-a",
+    "id": 1154652,
+    "parent": "West wall service cabinet and unfinished supper",
+    "min": [
+      -15.7614155,
+      7.570921,
+      9.684999
+    ],
+    "max": [
+      -15.4867115,
+      8.045774,
+      9.975
+    ]
+  },
+  {
+    "name": "Decor - basket-bread-braided-fantasy",
+    "id": 1154426,
+    "parent": "West wall service cabinet and unfinished supper",
+    "min": [
+      -15.8070717,
+      7.57092047,
+      8.945001
+    ],
+    "max": [
+      -15.4410553,
+      7.83884573,
+      9.415
+    ]
+  },
+  {
+    "name": "Decor - can-mystery-handle-closed",
+    "id": 1153798,
+    "parent": "West wall service cabinet and unfinished supper",
+    "min": [
+      -15.729063,
+      7.57092047,
+      8.655001
+    ],
+    "max": [
+      -15.5190639,
+      7.789991,
+      8.865
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": 1153716,
+    "parent": "Clean mug service shelf",
+    "min": [
+      -16.1400013,
+      8.119999,
+      8.829415
+    ],
+    "max": [
+      -15.9000006,
+      8.31625,
+      8.970584
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": 1154534,
+    "parent": "Clean mug service shelf",
+    "min": [
+      -16.1400013,
+      8.119999,
+      9.279416
+    ],
+    "max": [
+      -15.9000006,
+      8.31625,
+      9.420585
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": 1154860,
+    "parent": "Clean mug service shelf",
+    "min": [
+      -16.1400013,
+      8.119999,
+      9.729416
+    ],
+    "max": [
+      -15.9000006,
+      8.31625,
+      9.87058449
+    ]
+  },
+  {
+    "name": "Decor - barrel-stand-3m-double",
+    "id": 1154178,
+    "parent": "North-east barrel store and working oak cupboard",
+    "min": [
+      9.950001,
+      6.327,
+      19.7090034
+    ],
+    "max": [
+      13.25,
+      8.456711,
+      21.029
+    ]
+  },
+  {
+    "name": "Decor - cabinet-ground-wood",
+    "id": 1154056,
+    "parent": "North-east barrel store and working oak cupboard",
+    "min": [
+      13.2875538,
+      6.327,
+      17.37
+    ],
+    "max": [
+      14.039,
+      7.510405,
+      19.13
+    ]
+  },
+  {
+    "name": "Decor - jug-milk-metal-a",
+    "id": 1153366,
+    "parent": "North-east barrel store and working oak cupboard",
+    "min": [
+      13.2813969,
+      7.51040459,
+      18.5500011
+    ],
+    "max": [
+      13.5651569,
+      8.005999,
+      18.85
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": 1154686,
+    "parent": "North-east barrel store and working oak cupboard",
+    "min": [
+      13.3379745,
+      7.51040459,
+      18.1099987
+    ],
+    "max": [
+      13.5085793,
+      7.668622,
+      18.33
+    ]
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "id": 1154188,
+    "parent": "North-east barrel store and working oak cupboard",
+    "min": [
+      13.3382769,
+      7.510405,
+      17.7050018
+    ],
+    "max": [
+      13.5082769,
+      7.84554625,
+      17.875
+    ]
+  },
+  {
+    "name": "Decor - Level 1 farm broom - east cleaning kit",
+    "id": 1145506,
+    "parent": "09 - Taller lounge and timber barrel service",
+    "min": [
+      13.3923016,
+      6.327,
+      -4.01166344
+    ],
+    "max": [
+      14.0833626,
+      8.033224,
+      -3.54833627
+    ]
+  },
+  {
+    "name": "Decor - Level 1 farm broom - west service edge",
+    "id": 1145180,
+    "parent": "09 - Taller lounge and timber barrel service",
+    "min": [
+      -16.07336,
+      6.327,
+      2.8683362
+    ],
+    "max": [
+      -15.3822994,
+      8.033224,
+      3.33166361
+    ]
+  }
+]

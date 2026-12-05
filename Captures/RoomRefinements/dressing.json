@@ -1,0 +1,56 @@
+{
+  "phase": "dressing",
+  "assets": [],
+  "notes": [
+    {
+      "group": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/BAR - Z1 East Counter - MOVE COMPLETE ASSEMBLY/03 - Tabletop Clutter and Service Items/Serving tray - mugs bottle and unfinished snacks",
+      "traySize": [
+        0.544714,
+        0.07982364,
+        0.86
+      ],
+      "movedExistingMug": true,
+      "movedExistingBottle": true,
+      "hatClearOfReceiptBook": true
+    },
+    {
+      "group": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Musician belongings - guitar stool and satchel",
+      "guitar": [
+        13.85004,
+        6.92079353,
+        -20.5999985
+      ],
+      "stool": [
+        12.8699989,
+        6.647,
+        -20.85
+      ],
+      "satchel": [
+        13.5499992,
+        6.35661173,
+        -21.53
+      ],
+      "pianistPreserved": true
+    },
+    {
+      "group": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Service storage - spare wheel supplies and cleaning kit",
+      "wheelFloorError": 0.0,
+      "wheelWallContact": true,
+      "existingPropsGrouped": 5
+    },
+    {
+      "group": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Iron cash safe and north archive/Archive access - folding steps and document basket",
+      "steps": [
+        -32.48,
+        6.852,
+        20.72
+      ],
+      "basket": [
+        -36.62,
+        6.44031048,
+        20.7299976
+      ]
+    }
+  ],
+  "allowedTransformCount": 23
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Companion music stand - clear of pianist",
+    "parent": "03 - Piano performance corner and musician belongings",
+    "gap": -4.76837158E-07
+  },
+  {
+    "name": "Decor - Saloon Woven Runner",
+    "parent": "03 - Piano performance corner and musician belongings",
+    "gap": 0.001999855
+  },
+  {
+    "name": "Decor - chest-wooden-round-small-fantasy",
+    "parent": "03 - Piano performance corner and musician belongings",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - table-round-a-fantasy",
+    "parent": "North listening pair - clear recipe approach",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "parent": "North listening pair - clear recipe approach",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "parent": "North listening pair - clear recipe approach",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - table-round-b-fantasy",
+    "parent": "Central listening pair with an empty chair",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "parent": "Central listening pair with an empty chair",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "parent": "Central listening pair with an empty chair",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - table-round-a-fantasy",
+    "parent": "South listening pair facing the piano",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "parent": "South listening pair facing the piano",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "parent": "South listening pair facing the piano",
+    "gap": 0.0
+  },
+  {
+    "name": "South wall oak settle with musician satchel",
+    "parent": "04 - Listening tables and worn woven rugs",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - Saloon Woven Runner",
+    "parent": "04 - Listening tables and worn woven rugs",
+    "gap": 0.001999855
+  },
+  {
+    "name": "Decor - cabinet-ground-wood",
+    "parent": "05 - Service cupboard and refill setting",
+    "gap": -4.76837158E-07
+  },
+  {
+    "name": "Decor - broom-farm",
+    "parent": "05 - Service cupboard and refill setting",
+    "gap": 0.0
+  },
+  {
+    "name": "Decor - bucket-wooden-a-fantasy",
+    "parent": "05 - Service cupboard and refill setting",
+    "gap": 4.76837158E-07
+  },
+  {
+    "name": "Decor - Freestanding Coat Tree",
+    "parent": "06 - Windows, performance notices and personal details",
+    "gap": 4.76837158E-07
+  },
+  {
+    "name": "Decor - boot-rain-dirty-a",
+    "parent": "06 - Windows, performance notices and personal details",
+    "gap": 4.76837158E-07
+  },
+  {
+    "name": "Decor - boot-rain-dirty-b",
+    "parent": "06 - Windows, performance notices and personal details",
+    "gap": 4.76837158E-07
+  }
+]

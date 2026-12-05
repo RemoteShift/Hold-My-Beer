@@ -1,0 +1,11 @@
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Materials/Rustic chair weathered oak.mat
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Materials/Rustic chair worn contact edges.mat
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Materials/Rustic chair old grey green paint remnants.mat
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Door receiver and hinge mounting Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Door receiver and hinge mounting Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Prefabs/Rustic slatted saloon bench.prefab
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Prefabs/Level 1 wooden stool - decorative.prefab
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Rustic captain chair Rustic chair weathered oak.asset
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Rustic captain chair Rustic chair worn contact edges.asset
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Rustic captain chair Rustic chair old grey green paint remnants.asset
+Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Prefabs/Rustic bow-back captain chair.prefab

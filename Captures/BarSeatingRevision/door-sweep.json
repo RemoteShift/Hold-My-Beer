@@ -1,0 +1,12 @@
+[
+  {
+    "door": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation",
+    "testedLeafPoses": 114,
+    "collisions": [
+      {
+        "target": "Level 2 - Grounded doors, working bars and rustic seating/01 - Floor seated receivers and barrel-axis hinges/Door receiver and hinge mounting Counter Recessed Walnut",
+        "maxDepth": 0.02937603
+      }
+    ]
+  }
+]

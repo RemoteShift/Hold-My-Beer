@@ -1,0 +1,103 @@
+{
+  "phase": "architecture",
+  "assets": [
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z1 Lantern Hanger 01.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z1 Lantern Hanger 02.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z1 Lantern Hanger 08.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z1 Lantern Hanger 09.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Upper West Infill - matching world-scale planks.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Trusses - clear west bearing joints.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Truss Straps - fitted west joints.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Joint Pegs - fitted west joints.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Supported West Ledger Counter Recessed Walnut.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 West Intermediate Bearing Post Counter Recessed Walnut.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 West Intermediate Bearing Post Counter Polished Oak.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Post-Seated West Braces Counter Recessed Walnut.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 West Joint Straps and Pegs Z1 Aged Iron.asset",
+    "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 West Joint Straps and Pegs Counter Golden Oak Trim.asset"
+  ],
+  "notes": [
+    {
+      "fixture": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/09 - Recipe Board Setting/Recipe board architectural alcove - clear approach/Decor - lantern-storm",
+      "bracket": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 01",
+      "handle": [
+        -3.97704268,
+        10.4003839,
+        15.0999994
+      ],
+      "support": [
+        -3.97704268,
+        10.4903841,
+        15.5199995
+      ],
+      "hookAtHandle": true
+    },
+    {
+      "fixture": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/09 - Recipe Board Setting/Recipe board architectural alcove - clear approach/Decor - lantern-storm",
+      "bracket": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 02",
+      "handle": [
+        1.21295738,
+        10.4003839,
+        15.5142746
+      ],
+      "support": [
+        1.21295738,
+        10.4903841,
+        15.9342747
+      ],
+      "hookAtHandle": true
+    },
+    {
+      "fixture": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/03 - Doorways and Stair Arrival/Doorway - Z1 to Z2/Decor - lantern-storm",
+      "bracket": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 08",
+      "handle": [
+        7.66704226,
+        10.2303848,
+        -3.84000039
+      ],
+      "support": [
+        7.66704226,
+        10.320385,
+        -4.26000071
+      ],
+      "hookAtHandle": true
+    },
+    {
+      "fixture": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/03 - Doorways and Stair Arrival/Doorway - Z1 to Z2/Decor - lantern-storm",
+      "bracket": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 09",
+      "handle": [
+        11.3870411,
+        10.2303848,
+        -3.84000039
+      ],
+      "support": [
+        11.3870411,
+        10.320385,
+        -4.26000071
+      ],
+      "hookAtHandle": true
+    },
+    {
+      "mesh": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/02 - Roof and Ceiling/Walnut trusses with housed braces and iron saddles/Counter Recessed Walnut - fitted geometry",
+      "removedWestFittings": 5
+    },
+    {
+      "mesh": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/02 - Roof and Ceiling/Walnut trusses with housed braces and iron saddles/Z1 Aged Iron - fitted geometry",
+      "removedWestFittings": 5
+    },
+    {
+      "mesh": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/02 - Roof and Ceiling/Walnut trusses with housed braces and iron saddles/Counter Golden Oak Trim - fitted geometry",
+      "removedWestFittings": 5
+    },
+    {
+      "upperWallUV": "World z / 4, y / 3.8, matching adjacent wall",
+      "newFloorPost": [
+        -6.861,
+        6.327,
+        -20.5
+      ],
+      "doorwayUnchanged": true
+    }
+  ],
+  "allowedTransformCount": 0
+}

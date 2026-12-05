@@ -1,0 +1,1284 @@
+{
+  "selected": [
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies",
+      "p": [
+        -2.29141,
+        9.11153,
+        15.82054
+      ],
+      "children": 2
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar",
+      "p": [
+        12.6055908,
+        6.33153057,
+        10.2105408
+      ],
+      "children": 7
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Cabinets and Countertops",
+      "p": [
+        12.6055908,
+        6.33153057,
+        10.2105408
+      ],
+      "children": 6
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Cabinets and Countertops/Bar - hardwood countertop",
+      "p": [
+        12.60696,
+        7.50153,
+        10.2338371
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Counter Props and Lighting",
+      "p": [
+        12.6055908,
+        6.33153057,
+        10.2105408
+      ],
+      "children": 15
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Counter Props and Lighting/Bar candle",
+      "p": [
+        12.7055912,
+        7.57253027,
+        7.815467
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Counter Props and Lighting/Bar candle glow",
+      "p": [
+        12.7055912,
+        8.09153,
+        7.81054
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Counter Props and Lighting/Bar candle",
+      "p": [
+        12.7055912,
+        7.57253027,
+        12.3154659
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Counter Props and Lighting/Bar candle glow",
+      "p": [
+        12.7055912,
+        8.09153,
+        12.31054
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Bar",
+      "p": [
+        11.9705906,
+        6.659563,
+        11.72054
+      ],
+      "children": 2
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar",
+      "p": [
+        -25.29141,
+        6.33153057,
+        -22.9794579
+      ],
+      "children": 5
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Cabinets and Countertops",
+      "p": [
+        -25.29141,
+        6.33153057,
+        -23.4994583
+      ],
+      "children": 6
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Cabinets and Countertops/Bar - hardwood countertop",
+      "p": [
+        -25.2681141,
+        7.50153065,
+        -23.5008278
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Counter Props and Lighting",
+      "p": [
+        -25.29141,
+        6.33153057,
+        -23.4994583
+      ],
+      "children": 15
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Counter Props and Lighting/Bar candle",
+      "p": [
+        -27.6864834,
+        7.57253075,
+        -23.5994568
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Counter Props and Lighting/Bar candle glow",
+      "p": [
+        -27.69141,
+        8.091531,
+        -23.5994568
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Counter Props and Lighting/Bar candle",
+      "p": [
+        -23.1864834,
+        7.57253075,
+        -23.5994568
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Counter Props and Lighting/Bar candle glow",
+      "p": [
+        -23.19141,
+        8.091531,
+        -23.5994568
+      ],
+      "children": 0
+    },
+    {
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Bar",
+      "p": [
+        -23.78141,
+        6.659563,
+        -22.8694572
+      ],
+      "children": 2
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Oak panels, chair rails and bearing plates/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Oak panels, chair rails and bearing plates/Counter Golden Oak Trim - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Load bearing wall posts/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Load bearing wall posts/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Green Well upper lounge/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.5,
+        0.03
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Counter Golden Oak Trim - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Stair opening finish - existing rails retained/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Stair opening finish - existing rails retained/Counter Golden Oak Trim - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/02 - East wing gable, Z1 bay only/Walnut principal rafters, tie beams, king posts and fitted braces/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/02 - East wing gable, Z1 bay only/Walnut principal rafters, tie beams, king posts and fitted braces/Counter Golden Oak Trim - fitted joinery",
+      "p": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/02 - East wing gable, Z1 bay only/Ridge, paired purlins and wall plates/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/02 - East wing gable, Z1 bay only/Framed gable ends above existing walls/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/02 - East wing gable, Z1 bay only/Purpose made chandelier suspension points/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/West wall settle and quiet drinks table",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 13
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/West wall settle and quiet drinks table/Decor - chair-folding-a-fantasy",
+      "p": [
+        -10.5827875,
+        6.304363,
+        13.5530357
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Window-side conversation nook/Decor - chair-folding-c-fantasy",
+      "p": [
+        4.788484,
+        6.33900356,
+        17.8123245
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Window-side conversation nook/Decor - chair-folding-a-fantasy",
+      "p": [
+        7.655315,
+        6.30602169,
+        19.5752735
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell",
+      "p": [
+        -12.2,
+        6.33400059,
+        15.2900009
+      ],
+      "children": 1
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell/Handcrafted oak settle",
+      "p": [
+        -22.2500019,
+        0.00700044632,
+        0.224999428
+      ],
+      "children": 8
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell/Handcrafted oak settle/Walnut settle back",
+      "p": [
+        -12.1999989,
+        7.15700054,
+        15.725
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell/Handcrafted oak settle/Settle arm",
+      "p": [
+        -13.9299994,
+        7.23700047,
+        15.2750006
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell/Handcrafted oak settle/Settle square foot",
+      "p": [
+        -13.9299994,
+        6.56700039,
+        15.6150007
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell/Handcrafted oak settle/Settle square foot",
+      "p": [
+        -13.9299994,
+        6.56700039,
+        14.955
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell/Handcrafted oak settle/Settle arm",
+      "p": [
+        -10.4699993,
+        7.23700047,
+        15.2750006
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell/Handcrafted oak settle/Settle square foot",
+      "p": [
+        -10.4699993,
+        6.56700039,
+        15.6150007
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell/Handcrafted oak settle/Settle square foot",
+      "p": [
+        -10.4699993,
+        6.56700039,
+        14.955
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 8
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/East bar - fully stocked backbar with oak lips",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 3
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Z1 Barrel Refill Accent - matched to Level 1",
+      "p": [
+        -14.48653,
+        9.462,
+        -3.20579
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Solid timber stairwell enclosure - existing collision retained/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Solid timber stairwell enclosure - existing collision retained/Counter Golden Oak Trim - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 3
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg/Oak bar stool at 6.55",
+      "p": [
+        0.0,
+        0.000182628632,
+        0.0
+      ],
+      "children": 3
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg/Oak bar stool at 6.55/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.000182628632,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg/Oak bar stool at 6.55/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.000182628632,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg/Oak bar stool at 8.55",
+      "p": [
+        0.0,
+        0.000182628632,
+        0.0
+      ],
+      "children": 3
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg/Oak bar stool at 8.55/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.000182628632,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg/Oak bar stool at 8.55/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.000182628632,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg/Oak bar stool at 13.55",
+      "p": [
+        0.0,
+        0.000182628632,
+        0.0
+      ],
+      "children": 3
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg/Oak bar stool at 13.55/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.000182628632,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Proper bar-height oak stools - clear of the Powder Keg/Oak bar stool at 13.55/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.000182628632,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Recipe alcove fitted bearing blocks/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Clean mug service shelf/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/08 - Reviewed stair enclosure and inhabited details/Clean mug service shelf/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/09 - Taller lounge and timber barrel service/Raised doorway spandrel and fitted cornice/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/09 - Taller lounge and timber barrel service/Raised doorway spandrel and fitted cornice/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/01 - Open stair edges and framed rear-bay portal/Mortised oak passage frame - no gate or trigger/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/01 - Open stair edges and framed rear-bay portal/Mortised oak passage frame - no gate or trigger/Counter Golden Oak Trim - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/01 - Open stair edges and framed rear-bay portal/Mortised oak passage frame - no gate or trigger/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/01 - Open stair edges and framed rear-bay portal/Open east connection - low joinery removed/Z1 Rear Bay Open Side Counter Recessed Walnut",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/01 - Open stair edges and framed rear-bay portal/Open east connection - low joinery removed/Z1 Rear Bay Open Side Counter Golden Oak Trim",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/01 - Open stair edges and framed rear-bay portal/Open east connection - low joinery removed/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Rear bay fitted wainscot and wall posts/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Rear bay fitted wainscot and wall posts/Counter Golden Oak Trim - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Rear bay fitted wainscot and wall posts/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/North wall oak settle - clear central passage",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 3
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/North wall oak settle - clear central passage/Counter Polished Oak - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/North wall oak settle - clear central passage/Counter Recessed Walnut - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/North wall oak settle - clear central passage/Counter Golden Oak Trim - fitted joinery",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Faded woven rug by the settle",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/11 - Roof-connected landing partition/Counter Recessed Walnut - fitted roof connections",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z1 - Green Well Landing Lounge/11 - Roof-connected landing partition/Counter Golden Oak Trim - fitted roof connections",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z2 - Green Well Piano Lounge/04 - Listening tables and worn woven rugs/South wall oak settle with musician satchel",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 3
+    },
+    {
+      "path": "Z2 - Green Well Piano Lounge/05 - Service cupboard and refill setting/Z2 Barrel Refill Accent - matched to Level 1",
+      "p": [
+        -5.415822,
+        9.462,
+        -21.63379
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Fitted Z2 to Z3 portal - original passage/Z2 fitted portal Counter Recessed Walnut",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Fitted Z2 to Z3 portal - original passage/Z2 fitted portal Counter Golden Oak Trim",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Fitted Z2 to Z3 portal - original passage/Z2 fitted portal Counter Polished Oak",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/03 - Handcrafted roulette table and dealer station/Braced oak bar stool -32.5 -13.7",
+      "p": [
+        -32.5,
+        6.33100033,
+        -13.7
+      ],
+      "children": 2
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/03 - Handcrafted roulette table and dealer station/Braced oak bar stool -30.6 -13.7",
+      "p": [
+        -30.6,
+        6.33100033,
+        -13.7
+      ],
+      "children": 2
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/03 - Handcrafted roulette table and dealer station/Braced oak bar stool -35.2 -11.4",
+      "p": [
+        -35.2,
+        6.327,
+        -11.4
+      ],
+      "children": 2
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/03 - Handcrafted roulette table and dealer station/Braced oak bar stool -29.8 -7.7",
+      "p": [
+        -29.8,
+        6.327,
+        -7.7
+      ],
+      "children": 2
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/Eastern card game with pause-card hand/Decor - chair-dinner-farm-a",
+      "p": [
+        -14.2994556,
+        6.33100033,
+        -8.639275
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/Eastern card game with pause-card hand/Decor - chair-dinner-farm-b",
+      "p": [
+        -11.7380466,
+        6.33100033,
+        -11.0007038
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/Eastern card game with pause-card hand/Decor - chair-dinner-farm-a",
+      "p": [
+        -13.8091984,
+        6.33100033,
+        -12.9683895
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/South-west poker game with a recently vacated seat/Decor - chair-dinner-farm-a",
+      "p": [
+        -36.8614464,
+        6.33100033,
+        -18.6020222
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/South-west poker game with a recently vacated seat/Decor - chair-dinner-farm-b",
+      "p": [
+        -34.21199,
+        6.33100033,
+        -20.5708179
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/South-west poker game with a recently vacated seat/Decor - chair-dinner-farm-a",
+      "p": [
+        -32.33296,
+        6.33100033,
+        -18.4088478
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/05 - Existing bar and stocked cashier service",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 17
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/05 - Existing bar and stocked cashier service/South wall stocked cashier backbar",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 39
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/05 - Existing bar and stocked cashier service/Braced oak bar stool -28 -21.8",
+      "p": [
+        -28.0,
+        6.327,
+        -21.8
+      ],
+      "children": 2
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/05 - Existing bar and stocked cashier service/Braced oak bar stool -23 -21.8",
+      "p": [
+        -23.0,
+        6.327,
+        -21.8
+      ],
+      "children": 2
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/West window settle and unfinished small supper",
+      "p": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "children": 3
+    },
+    {
+      "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - chair-dinner-farm-a",
+      "p": [
+        -37.0860329,
+        6.327,
+        -10.3525467
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z4 - Green Well Private Office/03 - Owner desk and visitor accounts/Owner desk and interrupted accounts/Decor - chair-office",
+      "p": [
+        -28.8007069,
+        6.33428526,
+        12.9490938
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z4 - Green Well Private Office/03 - Owner desk and visitor accounts/Owner desk and interrupted accounts/Decor - chair-dinner-farm-b",
+      "p": [
+        -29.9988136,
+        6.33100033,
+        9.507589
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z4 - Green Well Private Office/03 - Owner desk and visitor accounts/Owner desk and interrupted accounts/Decor - chair-dinner-farm-a",
+      "p": [
+        -27.59994,
+        6.33100033,
+        9.318582
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z4 - Green Well Private Office/04 - Safe correspondence and archive/Roll-top correspondence station/Decor - chair-office",
+      "p": [
+        -38.65071,
+        6.33015728,
+        12.0008469
+      ],
+      "children": 0
+    },
+    {
+      "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Visitor sofa and coffee table/Decor - chair-dinner-farm-b",
+      "p": [
+        -36.73431,
+        6.33100033,
+        4.295047
+      ],
+      "children": 0
+    }
+  ],
+  "resources": [
+    {
+      "type": "PlayerHealthBar",
+      "path": "Persistents/Player Stuff/BeerHud/PlayerHealthBar",
+      "position": [
+        -5.26841545,
+        7.982114,
+        12.7380009
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Counter Props and Lighting/Beer Tap",
+      "position": [
+        13.6055908,
+        6.33153057,
+        12.81054
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Environment/Saloon Dressing/Counter Assemblies/East Bar/Counter Props and Lighting/Beer Tap",
+      "position": [
+        13.6055908,
+        6.33153057,
+        12.81054
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Counter Props and Lighting/Beer Tap",
+      "position": [
+        -30.46141,
+        6.33153057,
+        -23.82946
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Environment/Saloon Dressing/Counter Assemblies/South Bar/Counter Props and Lighting/Beer Tap",
+      "position": [
+        -30.46141,
+        6.33153057,
+        -23.82946
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Environment (old)/Saloon Dressing/Counter Assemblies/East Bar/Counter Props and Lighting/Beer Tap",
+      "position": [
+        9.0,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Environment (old)/Saloon Dressing/Counter Assemblies/East Bar/Counter Props and Lighting/Beer Tap",
+      "position": [
+        9.0,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Environment (old)/Saloon Dressing/Counter Assemblies/North Wall Counter/Counter Props and Lighting/Barrel West (1)",
+      "position": [
+        -13.1510983,
+        2.682209E-06,
+        18.1195259
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Environment (old)/Saloon Dressing/Counter Assemblies/North Wall Counter/Counter Props and Lighting/Barrel West (1)",
+      "position": [
+        -13.1510983,
+        2.682209E-06,
+        18.1195259
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Environment (old)/Saloon Dressing/Counter Assemblies/Central U-Shaped Bar/Counter Props and Lighting/Beer Tap Circular",
+      "position": [
+        -17.0,
+        0.0,
+        6.85
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Environment (old)/Saloon Dressing/Counter Assemblies/Central U-Shaped Bar/Counter Props and Lighting/Beer Tap Circular",
+      "position": [
+        -17.0,
+        0.0,
+        6.85
+      ]
+    },
+    {
+      "type": "EnemyHealthBar",
+      "path": "Gameplay/Enemies/Z1/Charger 1/HealthBar",
+      "position": [
+        9.664365,
+        9.030001,
+        3.57563853
+      ]
+    },
+    {
+      "type": "EnemyHealthBar",
+      "path": "Gameplay/Enemies/Z1/Charger 2/HealthBar",
+      "position": [
+        -13.8468857,
+        9.030001,
+        3.70291281
+      ]
+    },
+    {
+      "type": "EnemyHealthBar",
+      "path": "Gameplay/Enemies/Z1/Chair Thrower 2/HealthBar",
+      "position": [
+        8.918288,
+        8.175,
+        18.4252548
+      ]
+    },
+    {
+      "type": "EnemyHealthBar",
+      "path": "Gameplay/Enemies/Z1/Chair Thrower 1/HealthBar",
+      "position": [
+        11.2445879,
+        8.175,
+        -0.845572948
+      ]
+    },
+    {
+      "type": "EnemyHealthBar",
+      "path": "Gameplay/Enemies/Z1/Haymaker 1/HealthBar",
+      "position": [
+        -9.606105,
+        9.254999,
+        -1.13749933
+      ]
+    },
+    {
+      "type": "EnemyHealthBar",
+      "path": "Gameplay/Enemies/Z1/Powder Keg 1/HealthBar",
+      "position": [
+        10.9899988,
+        9.25,
+        9.954584
+      ]
+    },
+    {
+      "type": "EnemyHealthBar",
+      "path": "Gameplay/Enemies/Z1/Powder Keg 2/HealthBar",
+      "position": [
+        -1.0,
+        9.25,
+        -3.35
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Gameplay/Beer Sources/Barrel Centre",
+      "position": [
+        -15.14653,
+        6.542,
+        -3.37579
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Gameplay/Beer Sources/Barrel Centre",
+      "position": [
+        -15.14653,
+        6.542,
+        -3.37579
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Gameplay/Beer Sources/Barrel Left",
+      "position": [
+        -18.25153,
+        6.542,
+        -5.76378965
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Gameplay/Beer Sources/Barrel Left",
+      "position": [
+        -18.25153,
+        6.542,
+        -5.76378965
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Gameplay/Beer Sources/Barrel Right",
+      "position": [
+        -6.075822,
+        6.542,
+        -21.80379
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Gameplay/Beer Sources/Barrel Right",
+      "position": [
+        -6.075822,
+        6.542,
+        -21.80379
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Gameplay/Beer Sources/Barrel Top",
+      "position": [
+        -39.47153,
+        6.542,
+        17.64621
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Gameplay/Beer Sources/Barrel Top",
+      "position": [
+        -39.47153,
+        6.542,
+        17.64621
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Gameplay (old)/Beer Sources/Barrel West",
+      "position": [
+        -31.0,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Gameplay (old)/Beer Sources/Barrel West",
+      "position": [
+        -31.0,
+        0.0,
+        -0.5
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Gameplay (old)/Beer Sources/Barrel Centre",
+      "position": [
+        -6.0,
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Gameplay (old)/Beer Sources/Barrel Centre",
+      "position": [
+        -6.0,
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "type": "BeerSource",
+      "path": "Gameplay (old)/Beer Sources/Barrel South",
+      "position": [
+        2.0,
+        0.0,
+        -11.5
+      ]
+    },
+    {
+      "type": "BeerSourceVfx",
+      "path": "Gameplay (old)/Beer Sources/Barrel South",
+      "position": [
+        2.0,
+        0.0,
+        -11.5
+      ]
+    }
+  ]
+}

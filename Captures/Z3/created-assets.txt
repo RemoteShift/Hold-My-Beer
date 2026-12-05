@@ -1,0 +1,241 @@
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Assemblies/Z3 Eastern card game with pause-card hand.prefab
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Assemblies/Z3 Gate Driven Louvred Doors.prefab
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Assemblies/Z3 Handcrafted Roulette Station.prefab
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Assemblies/Z3 South-west poker game with a recently vacated seat.prefab
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Aged Playing Card Stock.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Charcoal Cross Poker Rug.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Clay Red Chips and Pockets.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Deep Printed Ink.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Faded Oxblood Felt.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Faded Short Arrival Runner.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Ivory Chip Inlay.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Ochre Kilim Card Table Rug.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Printed Felt and Card Type.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Rust Diamond Roulette Carpet.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Slate Blue Gaming Chips.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 World Pause Card Audio.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 World Pause Card Controls.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 World Pause Card Main Menu.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 World Pause Card Quit.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 World Pause Card Restart.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 World Pause Card Resume.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Worn Bottle Green Felt.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Materials/Z3 Worn Ledger Leather.mat
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/01 - Fitted oak shell and recipe setting dcb1e6e1 Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/01 - Fitted oak shell and recipe setting dcb1e6e1 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/02 - Supported west gable and east annex roof a03a771e Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/02 - Supported west gable and east annex roof a03a771e Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/02 - Supported west gable and east annex roof a03a771e Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/08 - Existing gate driven doors to office 3c9177a2 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/08 - Existing gate driven doors to office 3c9177a2 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/08 - Existing gate driven doors to office 3c9177a2 Z1 Warm Horizontal Timber.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/09 - Varied woven rugs and local wear d4232449 Z1 Drink Rings and Scuffs.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/09 - Varied woven rugs and local wear d4232449 Z1 Pooled Candle Wax.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/09 - Varied woven rugs and local wear d4232449 Z3 Worn Ledger Leather.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/A smoker's brass dish and unlit cigar 34457d78 Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/A smoker's brass dish and unlit cigar 34457d78 Z3 Deep Printed Ink.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/A smoker's brass dish and unlit cigar 34457d78 Z3 Worn Ledger Leather.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -23 -21.8 5c4fd2f4 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -23 -21.8 5c4fd2f4 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -28 -21.8 90ef7d46 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -28 -21.8 90ef7d46 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -29.8 -7.7 6501a692 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -29.8 -7.7 6501a692 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -30.6 -13.7 50c09421 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -30.6 -13.7 50c09421 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -32.5 -13.7 7e3d8284 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -32.5 -13.7 7e3d8284 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -35.2 -11.4 59756bd8 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Braced oak bar stool -35.2 -11.4 59756bd8 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Candle chandelier fixed to tie beam -13.8 -11.2 5325b4a7 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Candle chandelier fixed to tie beam -13.8 -11.2 5325b4a7 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Candle chandelier fixed to tie beam -24.5 -18 3005e22e Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Candle chandelier fixed to tie beam -24.5 -18 3005e22e Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Candle chandelier fixed to tie beam -30.7 -11.2 f3cb582c Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Candle chandelier fixed to tie beam -30.7 -11.2 f3cb582c Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Candle chandelier fixed to tie beam -34.6 -18 659bd947 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Candle chandelier fixed to tie beam -34.6 -18 659bd947 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Cashier's open ledger and accounting lines 9cb7c1cc Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Cashier's open ledger and accounting lines 9cb7c1cc Z3 Deep Printed Ink.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Cashier's open ledger and accounting lines 9cb7c1cc Z3 Faded Oxblood Felt.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Cashier's open ledger and accounting lines 9cb7c1cc Z3 Worn Ledger Leather.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 053969b7 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 053969b7 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 09e6e335 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 09e6e335 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 1552b428 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 1552b428 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 2955d2c8 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 2955d2c8 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 32097849 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 32097849 Z3 Slate Blue Gaming Chips.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 32faac09 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 32faac09 Z3 Slate Blue Gaming Chips.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 39eb6cbe Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 583e375e Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 586952b2 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 586952b2 Z3 Slate Blue Gaming Chips.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 8332cf68 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 8332cf68 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 842c5f08 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 842c5f08 Z3 Slate Blue Gaming Chips.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 85e814ba Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack 85e814ba Z3 Slate Blue Gaming Chips.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack a1d2c3e9 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack a38f9798 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack a38f9798 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack c76e74b9 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack d2060c77 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack d2060c77 Z3 Slate Blue Gaming Chips.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Chip stack e0432a13 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Dealer rake resting flat on felt edge aea15883 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Dealer rake resting flat on felt edge aea15883 Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Faded felt and printed roulette betting layout fe851e7a Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Faded felt and printed roulette betting layout fe851e7a Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Faded felt and printed roulette betting layout fe851e7a Z3 Worn Bottle Green Felt.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -10.5 -5.034 fae0a859 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -19 -24.418 7fccf7eb Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -20.35 -5.034 f170324c Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -30.3 -5.034 71eb0df3 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -32.6 -24.418 76f587cb Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -38.1 -24.418 ccdf63c5 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -39 -5.034 eaf18574 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -40.702 -16.5 c65d3f78 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -40.702 -22.2 753667bd Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -40.702 -5.9 8f811926 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -7.496 -10.2 b0f72221 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -7.496 -22.5 6952de91 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted iron lantern -9.9 -24.418 4e35bd72 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Fitted low oak refill cradle support 329efb0c Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -11.5 -24.548 8cad89b1 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -11.5 -4.904 a647a90c Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -16.2 -18 2192dbac Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -16.2 -24.428 154d190e Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -16.2 -5.054 f3fd6f82 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -19.9 -24.548 9dece727 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -21.3 -4.904 9a279d3e Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -32 -24.548 b22b6372 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -32 -4.904 c612dcb8 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -34 -24.548 3338459d Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -40.792 -11.2 d746f334 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -40.792 -18 a9eab3ca Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -40.792 -24.438 f9957ad4 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -40.792 -5.054 9d9b0036 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -7.406 -11.2 1f55991f Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -7.406 -18 e57a3629 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -7.406 -24.438 09e81c89 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Floor seated bearing post -7.406 -5.054 567835a7 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Green felt eight-sided card table 97d32156 Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Green felt eight-sided card table 97d32156 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Green felt eight-sided card table 97d32156 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Green felt eight-sided card table 97d32156 Z3 Worn Bottle Green Felt.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hand-built thirty-seven-pocket roulette wheel 8de2f076 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hand-built thirty-seven-pocket roulette wheel 8de2f076 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hand-built thirty-seven-pocket roulette wheel 8de2f076 Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hand-built thirty-seven-pocket roulette wheel 8de2f076 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hand-built thirty-seven-pocket roulette wheel 8de2f076 Z3 Deep Printed Ink.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hand-built thirty-seven-pocket roulette wheel 8de2f076 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hand-built thirty-seven-pocket roulette wheel 8de2f076 Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hand-built thirty-seven-pocket roulette wheel 8de2f076 Z3 Worn Bottle Green Felt.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hidden octagonal table collision 8d8285bf Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Hidden octagonal table collision d042ec25 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak cashier money box with iron fittings 483c41a7 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak cashier money box with iron fittings 483c41a7 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak cashier money box with iron fittings 483c41a7 Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak cashier money box with iron fittings 483c41a7 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak cashier money box with iron fittings 483c41a7 Z3 Deep Printed Ink.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak chip tray with seated reserve stacks 002c4fb1 Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak chip tray with seated reserve stacks 002c4fb1 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak chip tray with seated reserve stacks abb7dcec Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak chip tray with seated reserve stacks abb7dcec Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak chip tray with seated reserve stacks f7f826f3 Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oak chip tray with seated reserve stacks f7f826f3 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oxblood felt eight-sided poker table 1df043e4 Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oxblood felt eight-sided poker table 1df043e4 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oxblood felt eight-sided poker table 1df043e4 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Oxblood felt eight-sided poker table 1df043e4 Z3 Faded Oxblood Felt.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Patron's placed blue bet 42bb07f7 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Patron's placed blue bet 42bb07f7 Z3 Slate Blue Gaming Chips.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Patron's placed red bet 44f7b8c3 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Patron's placed red bet 44f7b8c3 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 0b84c9d6 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 0b84c9d6 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 0b84c9d6 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 1c062d0f Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 1c062d0f Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 1c062d0f Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 2c1da0a1 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 2c1da0a1 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 2c1da0a1 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 313375c6 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 313375c6 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 313375c6 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 3c52751f Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 3c52751f Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 3c52751f Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 461b5d54 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 461b5d54 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 461b5d54 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 635aa7f5 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 635aa7f5 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 635aa7f5 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 88ab08dc Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 88ab08dc Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card 88ab08dc Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card d2db3404 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card d2db3404 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card d2db3404 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card f0ce3f4f Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card f0ce3f4f Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card f0ce3f4f Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card fedfefa5 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card fedfefa5 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Pattern-backed deck card fedfefa5 Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card 10 2351dbde Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card 10 2351dbde Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card 10 2351dbde Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card 7 31168676 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card 7 31168676 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card 7 31168676 Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card 9 b619b51c Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card 9 b619b51c Z3 Deep Printed Ink.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card 9 b619b51c Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card A 14ca9cf6 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card A 14ca9cf6 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card A 14ca9cf6 Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card A cae37b07 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card A cae37b07 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card A cae37b07 Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card J e61b9614 Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card J e61b9614 Z3 Clay Red Chips and Pockets.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card J e61b9614 Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card K 3576a66d Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card K 3576a66d Z3 Deep Printed Ink.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card K 3576a66d Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card Q 8332090d Z3 Aged Playing Card Stock.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card Q 8332090d Z3 Deep Printed Ink.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Printed playing card Q 8332090d Z3 Printed Felt and Card Type.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Roulette table oak case and walnut trestles f2291d95 Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Roulette table oak case and walnut trestles f2291d95 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Roulette table oak case and walnut trestles f2291d95 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Seamed oak boards - west gable and east annex 4579cb09 Z1 Roof Board Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Small ivory wager c78a425e Z3 Ivory Chip Inlay.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/South wall stocked cashier backbar a032cd8f Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/South wall stocked cashier backbar a032cd8f Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/South wall stocked cashier backbar a032cd8f Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/West window settle and unfinished small supper b10f7710 Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/West window settle and unfinished small supper b10f7710 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/West window settle and unfinished small supper b10f7710 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Z3 Ceiling Cutout Shell Remainder.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Z3 Charcoal Cross Poker Rug.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Z3 Faded Short Arrival Runner.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Z3 Finished Original Deck.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Z3 Oak Wainscot Skin.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Z3 Ochre Kilim Card Table Rug.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Z3 Roof Fitted Timber Wall Skin.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Z3 Rust Diamond Roulette Carpet.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Meshes/Z3 Solid Three Plane Roof Backing.asset
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Textures/Z3 Charcoal Cross Poker Rug.png
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Textures/Z3 Faded Short Arrival Runner.png
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Textures/Z3 Ochre Kilim Card Table Rug.png
+Assets/_Testing/Art/Level 2/Z3 Gambling Hall/Textures/Z3 Rust Diamond Roulette Carpet.png
