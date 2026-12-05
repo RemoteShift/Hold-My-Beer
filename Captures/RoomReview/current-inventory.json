@@ -1,0 +1,3526 @@
+{
+  "rooms": [
+    {
+      "name": "Z1 - Green Well Landing Lounge",
+      "objects": [
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/02 - Roof and Ceiling/Purpose made chandelier suspension points/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            -8.099987,
+            10.9482126,
+            8.07794
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/02 - Roof and Ceiling/Purpose made chandelier suspension points/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            6.500014,
+            10.9482126,
+            14.3779392
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/03 - Doorways and Stair Arrival/Doorway - Z1 to Z2/Decor - lantern-storm",
+          "position": [
+            7.666962,
+            9.02,
+            -3.848691
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/03 - Doorways and Stair Arrival/Doorway - Z1 to Z2/Decor - lantern-storm",
+          "position": [
+            11.386961,
+            9.02,
+            -3.848691
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/BAR - Z1 East Counter - MOVE COMPLETE ASSEMBLY",
+          "position": [
+            12.60696,
+            6.327,
+            10.2338371
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/BACKBAR - Fixed Wall Shelving and Stock",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - Stocked Shelf 1",
+          "position": [
+            13.7197552,
+            6.32700062,
+            6.88880062
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - Stocked Shelf 1",
+          "position": [
+            13.7197552,
+            6.327,
+            9.45
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - Stocked Shelf 1",
+          "position": [
+            13.7197552,
+            6.327,
+            11.15
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Decor - barrel-wood-closed",
+          "position": [
+            13.0469246,
+            6.3295145,
+            15.3885212
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Decor - barrel-wood-closed",
+          "position": [
+            13.1024361,
+            6.32947826,
+            16.4385452
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Decor - bucket-wooden-a-fantasy",
+          "position": [
+            13.5417328,
+            6.33858252,
+            -2.69074726
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Decor - bag-standing-farm",
+          "position": [
+            9.295851,
+            6.32154751,
+            19.36832
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Decor - crate-wood-a-short-fantasy",
+          "position": [
+            9.131887,
+            6.327,
+            20.3305111
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Decor - haversack-closed",
+          "position": [
+            -12.9603233,
+            6.929213,
+            15.3623495
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/West wall service cabinet and unfinished supper/Decor - cabinet-ground-wood",
+          "position": [
+            -15.6482983,
+            6.32700062,
+            9.354009
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/West wall service cabinet and unfinished supper/Decor - jug-milk-metal-a",
+          "position": [
+            -15.62381,
+            7.571484,
+            9.836529
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/West wall service cabinet and unfinished supper/Decor - basket-bread-braided-fantasy",
+          "position": [
+            -15.6145229,
+            7.571504,
+            9.157905
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/West wall service cabinet and unfinished supper/Decor - can-mystery-handle-closed",
+          "position": [
+            -15.62406,
+            7.57092,
+            8.760006
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Clean mug service shelf/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -16.1253643,
+            8.225419,
+            8.900345
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Clean mug service shelf/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -16.1253643,
+            8.225419,
+            9.350346
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Clean mug service shelf/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -16.1253643,
+            8.225419,
+            9.800345
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/North-east barrel store and working oak cupboard/Decor - barrel-stand-3m-double",
+          "position": [
+            13.2499943,
+            6.327,
+            20.8328552
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/North-east barrel store and working oak cupboard/Decor - cabinet-ground-wood",
+          "position": [
+            13.6863308,
+            6.327,
+            18.2461872
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/North-east barrel store and working oak cupboard/Decor - jug-milk-metal-a",
+          "position": [
+            13.4235573,
+            7.510993,
+            18.7069511
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/North-east barrel store and working oak cupboard/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            13.3953571,
+            7.595394,
+            18.1397724
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/North-east barrel store and working oak cupboard/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            13.4232731,
+            7.522537,
+            17.79
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Decor - Level 1 farm broom - east cleaning kit",
+          "position": [
+            13.7786026,
+            7.26678228,
+            -3.782506
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Decor - Level 1 farm broom - west service edge",
+          "position": [
+            -15.7686024,
+            7.26678228,
+            3.10250568
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/Decor - cabinet-ground-wood",
+          "position": [
+            2.23924971,
+            6.327,
+            16.7068024
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - T4",
+          "position": [
+            -5.9,
+            6.327,
+            7.3
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -6.450001,
+            7.456177,
+            7.410001
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -5.21000147,
+            7.455774,
+            7.07000256
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - beer-glass-wood-a-full-fantasy",
+          "position": [
+            -6.28368664,
+            7.55296326,
+            6.836894
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -5.477409,
+            7.547229,
+            7.66291142
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - bread-bowl",
+          "position": [
+            -5.851435,
+            7.45608759,
+            7.24805164
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - cashew",
+          "position": [
+            -5.919599,
+            7.513905,
+            7.228654
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - chestnut-a",
+          "position": [
+            -5.875875,
+            7.51822853,
+            7.27821064
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - cashew",
+          "position": [
+            -5.83108139,
+            7.513568,
+            7.229308
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - chestnut-a",
+          "position": [
+            -5.787091,
+            7.51876831,
+            7.28037071
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            -6.53000069,
+            7.445,
+            7.63507938
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - T4",
+          "position": [
+            2.38,
+            6.327,
+            4.7
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            1.82999945,
+            7.321177,
+            4.81000042
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            3.06999874,
+            7.3207736,
+            4.470002
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - beer-glass-wood-a-full-fantasy",
+          "position": [
+            1.99631357,
+            7.417963,
+            4.23689365
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            2.80259085,
+            7.41222858,
+            5.062911
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - bread-bowl",
+          "position": [
+            2.42856455,
+            7.32108736,
+            4.64805126
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - cashew",
+          "position": [
+            2.36040115,
+            7.378905,
+            4.62865353
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - chestnut-a",
+          "position": [
+            2.40412474,
+            7.3832283,
+            4.67821026
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - cashew",
+          "position": [
+            2.44891834,
+            7.3785677,
+            4.62930775
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - chestnut-a",
+          "position": [
+            2.49291,
+            7.383768,
+            4.68037033
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Second pair - existing pushable chair retained/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            1.74999952,
+            7.31,
+            5.035079
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - table-round-a-fantasy",
+          "position": [
+            -12.1942749,
+            6.333677,
+            13.6709909
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - chair-folding-a-fantasy",
+          "position": [
+            -10.5827885,
+            6.304363,
+            13.5530357
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -12.5960007,
+            7.39970827,
+            13.7592
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -11.7032013,
+            7.399305,
+            13.5144033
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - beer-glass-wood-a-full-fantasy",
+          "position": [
+            -12.4856853,
+            7.49649429,
+            13.3176937
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -11.92021,
+            7.49076,
+            13.9561119
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - bread-bowl",
+          "position": [
+            -12.1514359,
+            7.39961863,
+            13.6280518
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - cashew",
+          "position": [
+            -12.2195988,
+            7.457436,
+            13.608654
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - chestnut-a",
+          "position": [
+            -12.1758747,
+            7.46175957,
+            13.6582108
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - cashew",
+          "position": [
+            -12.1310825,
+            7.457099,
+            13.6093092
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - chestnut-a",
+          "position": [
+            -12.08709,
+            7.46229935,
+            13.66037
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Table - West Wall Drinks/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            -12.6536007,
+            7.388531,
+            13.92268
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Bench - Stairwell Wall/Rustic slatted bench - Handcrafted oak settle",
+          "position": [
+            -12.2000008,
+            6.32700062,
+            15.2623367
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Bench - Stairwell Wall/Rustic slatted bench - Handcrafted oak settle/Rustic slatted saloon bench",
+          "position": [
+            -12.2000008,
+            6.32700062,
+            15.2623367
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Decor - jug-milk-metal-a",
+          "position": [
+            1.81298113,
+            7.425643,
+            16.8130646
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            2.50090837,
+            7.508473,
+            16.7557
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            2.24277115,
+            7.42517662,
+            16.78274
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Decor - Freestanding Coat Tree",
+          "position": [
+            -3.22492981,
+            6.327,
+            17.11247
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Decor - boot-rain-dirty-a",
+          "position": [
+            -3.62143135,
+            6.327004,
+            17.9157619
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Decor - boot-rain-dirty-b",
+          "position": [
+            -3.279585,
+            6.32700729,
+            17.9057789
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Rustic slatted bench - North wall oak settle - clear central passage",
+          "position": [
+            -1.70000017,
+            6.327,
+            20.46125
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/Rustic slatted bench - North wall oak settle - clear central passage/Rustic slatted saloon bench",
+          "position": [
+            -1.70000017,
+            6.327,
+            20.46125
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - table-round-b-fantasy",
+          "position": [
+            6.105169,
+            6.330885,
+            19.0734463
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - chair-folding-c-fantasy",
+          "position": [
+            4.788484,
+            6.33900356,
+            17.8123245
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - chair-folding-a-fantasy",
+          "position": [
+            7.655315,
+            6.30602169,
+            19.5752735
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            5.684,
+            7.26468754,
+            19.1592
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            6.576799,
+            7.264284,
+            18.9144039
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - beer-glass-wood-a-full-fantasy",
+          "position": [
+            5.794314,
+            7.36147356,
+            18.7176952
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            6.35979128,
+            7.355739,
+            19.3561115
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - bread-bowl",
+          "position": [
+            6.12856531,
+            7.264598,
+            19.0280533
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - cashew",
+          "position": [
+            6.06040144,
+            7.32241535,
+            19.0086536
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - chestnut-a",
+          "position": [
+            6.1041255,
+            7.326739,
+            19.05821
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - cashew",
+          "position": [
+            6.14891863,
+            7.322078,
+            19.0093079
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - chestnut-a",
+          "position": [
+            6.19290972,
+            7.32727861,
+            19.06037
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Window-side conversation nook/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            5.6264,
+            7.25351048,
+            19.32268
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+          "position": [
+            14.2044983,
+            9.35,
+            5.0
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+          "position": [
+            14.2044983,
+            9.35,
+            17.65
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+          "position": [
+            6.50000048,
+            9.35,
+            21.2104988
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+          "position": [
+            -16.2089977,
+            9.35,
+            5.0
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Trophies and Frontier Memorabilia/Decor - Bison trophy - west wall",
+          "position": [
+            -16.2158012,
+            9.62,
+            -0.9000006
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Trophies and Frontier Memorabilia/Decor - South Antlers and Shotgun",
+          "position": [
+            -0.5,
+            9.24,
+            -3.81529331
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Trophies and Frontier Memorabilia/Decor - Wagon wheel - southeast wall",
+          "position": [
+            14.1012287,
+            8.57,
+            -2.30000019
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Trophies and Frontier Memorabilia/Fitted wall sconce -15.99905 -2.268353/Decor - lantern-storm",
+          "position": [
+            -15.8069191,
+            9.27,
+            -2.27696323
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Trophies and Frontier Memorabilia/Fitted wall sconce -15.99905 8.981647/Decor - lantern-storm",
+          "position": [
+            -15.806921,
+            9.27,
+            10.6230373
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Trophies and Frontier Memorabilia/Fitted wall sconce 5.918353 -4.149052/Decor - lantern-storm",
+          "position": [
+            2.10860968,
+            9.5,
+            -3.848691
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Service edge - supplies, swept dirt and personal belongings/Decor - crate-wood-a-short-fantasy",
+          "position": [
+            -14.5472927,
+            6.327,
+            -0.149897575
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Service edge - supplies, swept dirt and personal belongings/Decor - crate-wood-b-short-fantasy",
+          "position": [
+            -15.5481014,
+            6.327,
+            0.310660362
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Service edge - supplies, swept dirt and personal belongings/Decor - bag-standing-farm",
+          "position": [
+            -14.4827118,
+            6.321049,
+            1.05977726
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Service edge - supplies, swept dirt and personal belongings/Decor - bucket-wooden-a-fantasy",
+          "position": [
+            -14.2643948,
+            6.33858252,
+            0.449048042
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Decor - Rear landing six-pane window",
+          "position": [
+            1.5999999,
+            9.35,
+            21.2104988
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Fitted wall sconce 13.74905 18.59835/Decor - lantern-storm",
+          "position": [
+            13.8023682,
+            9.6,
+            19.558609
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Fitted wall sconce 13.72905 8.168352/Decor - lantern-storm",
+          "position": [
+            13.8023682,
+            9.45,
+            8.448609
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Fitted wall sconce -15.16835 15.68905/Decor - lantern-storm",
+          "position": [
+            -2.726962,
+            8.95,
+            20.808609
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Fitted wall sconce -9.118353 15.68905/Decor - lantern-storm",
+          "position": [
+            2.97303772,
+            8.95,
+            20.808609
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/08 - Rugs and Floor Details/Decor - Saloon Woven Runner",
+          "position": [
+            -1.55,
+            6.296,
+            11.88
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/08 - Rugs and Floor Details/Decor - Saloon Woven Runner",
+          "position": [
+            6.25000048,
+            6.296,
+            0.6499996
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/09 - Recipe Board Setting/Recipe board architectural alcove - clear approach/Decor - lantern-storm",
+          "position": [
+            -3.97696233,
+            9.19,
+            15.1086893
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/09 - Recipe Board Setting/Recipe board architectural alcove - clear approach/Decor - lantern-storm",
+          "position": [
+            1.213038,
+            9.19,
+            15.5229645
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z2 - Green Well Piano Lounge",
+      "objects": [
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/02 - Roof and Ceiling/Chandeliers seated on roof tie beams/Suspended candle chandelier -11.2/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            4.700012,
+            11.405035,
+            -11.2204447
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/02 - Roof and Ceiling/Chandeliers seated on roof tie beams/Suspended candle chandelier -20.5/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            7.000012,
+            11.405035,
+            -20.520443
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Decor - haversack-closed",
+          "position": [
+            -2.49157143,
+            6.927595,
+            -23.9191475
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Decor - cabinet-ground-wood",
+          "position": [
+            -6.439337,
+            6.327,
+            -18.946209
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Decor - jug-milk-metal-a",
+          "position": [
+            -6.31633425,
+            7.504153,
+            -19.3457069
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Decor - basket-bread-braided-fantasy",
+          "position": [
+            -6.314779,
+            7.50419426,
+            -18.867672
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -6.37924242,
+            7.59381437,
+            -18.439167
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Supported clean-mug shelf/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -6.780599,
+            8.140822,
+            -19.463768
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Supported clean-mug shelf/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -6.780599,
+            8.140822,
+            -18.963768
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Supported clean-mug shelf/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -6.780599,
+            8.140822,
+            -18.463768
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Decor - broom-farm",
+          "position": [
+            -6.485239,
+            7.26678228,
+            -12.4474955
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/04 - Service and Storage/Decor - bucket-wooden-a-fantasy",
+          "position": [
+            -6.226381,
+            6.33727455,
+            -11.9427843
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Fitted lantern 13.978 -16.02/Decor - lantern-storm",
+          "position": [
+            13.8093472,
+            8.95,
+            -15.9962091
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Fitted lantern 13.978 -20.08/Decor - lantern-storm",
+          "position": [
+            13.8093472,
+            8.95,
+            -20.05621
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Decor - mason-jar-4july",
+          "position": [
+            13.6919994,
+            8.323,
+            -17.312
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            13.8506126,
+            8.296,
+            -18.8450089
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Decor - Saloon Woven Runner",
+          "position": [
+            10.0,
+            6.30348,
+            -18.05
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Decor - chest-wooden-round-small-fantasy",
+          "position": [
+            13.71484,
+            6.32700062,
+            -19.7971611
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Decor - book-fantasy-a",
+          "position": [
+            13.7027855,
+            6.91096354,
+            -19.7936058
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Central listening pair with an empty chair/Decor - table-round-b-fantasy",
+          "position": [
+            6.0209384,
+            6.33044,
+            -11.7095842
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Central listening pair with an empty chair/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            5.59738541,
+            7.22330856,
+            -11.8703661
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Central listening pair with an empty chair/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            6.2473855,
+            7.224376,
+            -11.6403666
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Central listening pair with an empty chair/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            6.07999754,
+            7.13871765,
+            -11.3399973
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Central listening pair with an empty chair/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            5.89,
+            7.133523,
+            -11.6054277
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Central listening pair with an empty chair/Decor - bread-bowl",
+          "position": [
+            6.268559,
+            7.13953829,
+            -12.0009222
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Central listening pair with an empty chair/Decor - Level 1 oak listening chair",
+          "position": [
+            4.481277,
+            6.327,
+            -11.5200167
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Central listening pair with an empty chair/Decor - Level 1 oak listening chair",
+          "position": [
+            6.199989,
+            6.327,
+            -13.2187243
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/South listening pair facing the piano/Decor - table-round-a-fantasy",
+          "position": [
+            5.452245,
+            6.33196545,
+            -20.5576134
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/South listening pair facing the piano/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            5.03541,
+            7.183532,
+            -20.699852
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/South listening pair facing the piano/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            5.68541,
+            7.183532,
+            -20.4698486
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/South listening pair facing the piano/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            5.529998,
+            7.110894,
+            -20.1899948
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/South listening pair facing the piano/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            5.33999968,
+            7.10314941,
+            -20.4554253
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/South listening pair facing the piano/Decor - bread-bowl",
+          "position": [
+            5.71844339,
+            7.107922,
+            -20.8506165
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/South listening pair facing the piano/Decor - Level 1 oak listening chair",
+          "position": [
+            3.95127058,
+            6.327,
+            -20.5498657
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/South listening pair facing the piano/Decor - Level 1 oak listening chair",
+          "position": [
+            5.64998674,
+            6.327,
+            -22.0487213
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Rustic slatted bench - South wall oak settle with musician satchel",
+          "position": [
+            -2.0,
+            6.327,
+            -24.0449219
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Rustic slatted bench - South wall oak settle with musician satchel/Rustic slatted saloon bench",
+          "position": [
+            -2.0,
+            6.327,
+            -24.0449219
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/North listening pair - clear recipe approach/Decor - table-round-a-fantasy",
+          "position": [
+            -2.19551587,
+            6.33253765,
+            -10.3576326
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/North listening pair - clear recipe approach/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -2.58473825,
+            7.27223635,
+            -10.5358591
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/North listening pair - clear recipe approach/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -1.93473828,
+            7.272237,
+            -10.30586
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/North listening pair - clear recipe approach/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -2.120003,
+            7.201574,
+            -9.989999
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/North listening pair - clear recipe approach/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            -2.31,
+            7.19257736,
+            -10.2554293
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/North listening pair - clear recipe approach/Decor - bread-bowl",
+          "position": [
+            -1.93131506,
+            7.197972,
+            -10.6512537
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/North listening pair - clear recipe approach/Decor - Level 1 oak listening chair",
+          "position": [
+            -3.6487298,
+            6.327,
+            -10.3498659
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/North listening pair - clear recipe approach/Decor - Level 1 oak listening chair",
+          "position": [
+            -2.09993172,
+            6.327,
+            -11.7987261
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - Freestanding Coat Tree",
+          "position": [
+            12.986536,
+            6.32700062,
+            -22.9690971
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            14.2196655,
+            9.35,
+            -7.750001
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            14.2196655,
+            9.35,
+            -22.5999985
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            -2.79999924,
+            9.35,
+            -24.6736641
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            6.099999,
+            9.35,
+            -24.6736641
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - boot-rain-dirty-a",
+          "position": [
+            12.512001,
+            6.32700348,
+            -23.7057953
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - boot-rain-dirty-b",
+          "position": [
+            12.9144535,
+            6.32700634,
+            -24.06886
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Fitted lantern 13.968 -12.95/Decor - lantern-storm",
+          "position": [
+            13.8093472,
+            8.95,
+            -12.9262094
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Fitted lantern 13.15 -24.422/Decor - lantern-storm",
+          "position": [
+            13.17379,
+            8.95,
+            -24.264
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Fitted lantern -5.4 -24.422/Decor - lantern-storm",
+          "position": [
+            -5.37621,
+            8.95,
+            -24.264
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Fitted lantern 6.8 -4.987/Decor - lantern-storm",
+          "position": [
+            6.77621031,
+            8.95,
+            -5.18796635
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Fitted lantern -0.8 -4.987/Decor - lantern-storm",
+          "position": [
+            -0.8237902,
+            8.95,
+            -5.18796635
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/08 - Rugs and Floor Details/Decor - Saloon Woven Runner",
+          "position": [
+            3.0,
+            6.30926,
+            -6.500001
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/09 - Recipe Board Setting/Framed recipe alcove - original board retained/Fitted lantern -6.761 -11/Decor - lantern-storm",
+          "position": [
+            -6.59289932,
+            8.9,
+            -11.0237894
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z3 - Green Well Gambling Hall",
+      "objects": [
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BAR - Z3 South Counter - MOVE COMPLETE ASSEMBLY",
+          "position": [
+            -25.2681141,
+            6.327,
+            -23.079998
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BAR - Z3 South Counter - MOVE COMPLETE ASSEMBLY/03 - Tabletop Clutter and Service Items/Decor - bottle-ink-quill-a",
+          "position": [
+            -25.9642487,
+            7.571531,
+            -23.1567917
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BAR - Z3 South Counter - MOVE COMPLETE ASSEMBLY/03 - Tabletop Clutter and Service Items/Decor - pouch-money-small-standing-closed-fantasy",
+          "position": [
+            -22.1059856,
+            7.571759,
+            -23.1788063
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BAR - Z3 South Counter - MOVE COMPLETE ASSEMBLY/03 - Tabletop Clutter and Service Items/Decor - coins-columns-fantasy",
+          "position": [
+            -23.7839718,
+            7.571717,
+            -22.9327583
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -29.0002728,
+            8.443457,
+            -24.4314117
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -28.6,
+            8.370574,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -28.2,
+            8.370532,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -27.8000011,
+            8.369937,
+            -24.3479958
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -27.4,
+            8.373405,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -27.0,
+            8.371206,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -26.6740932,
+            8.43584,
+            -24.3319969
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -26.2,
+            8.370908,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -25.8,
+            8.373953,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -25.3999977,
+            8.369545,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -25.0,
+            8.369842,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -24.6,
+            8.371926,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -24.1703529,
+            8.432395,
+            -24.2819939
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -23.8,
+            8.370199,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -23.4,
+            8.370609,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -23.0000038,
+            8.370482,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -22.6,
+            8.372276,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -22.2,
+            8.370852,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -29.0,
+            9.192839,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -28.6,
+            9.190575,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -28.2000027,
+            9.190533,
+            -24.3479958
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -27.8,
+            9.189938,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -27.4,
+            9.193406,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -27.0793533,
+            9.259676,
+            -24.35468
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -26.6,
+            9.189091,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -26.2,
+            9.190908,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -25.7999954,
+            9.19395351,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -25.4,
+            9.189546,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -25.0,
+            9.189842,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -24.5901928,
+            9.25842,
+            -24.2702332
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -24.2,
+            9.191682,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -23.8,
+            9.1902,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -23.4000015,
+            9.19061,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -23.0,
+            9.190483,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -22.6,
+            9.192277,
+            -24.348
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BACKBAR - Fixed Wall Shelving and Stock/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -22.1307144,
+            9.2534,
+            -24.3721085
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Decor - cabinet-ground-wood",
+          "position": [
+            -20.2536831,
+            6.327,
+            -5.389182
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Decor - pouch-money-small-standing-opened-fantasy",
+          "position": [
+            -19.8865528,
+            7.47023869,
+            -5.386962
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Decor - chest-wooden-round-small-fantasy",
+          "position": [
+            -7.8981905,
+            6.32700062,
+            -20.0956726
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Decor - haversack-closed",
+          "position": [
+            -40.1927376,
+            6.937118,
+            -8.295571
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Decor - crate-wood-a-short-fantasy",
+          "position": [
+            -40.1691628,
+            6.327,
+            -22.79964
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Decor - bucket-wooden-a-fantasy",
+          "position": [
+            -40.0851,
+            6.33743143,
+            -18.9904633
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Decor - broom-farm",
+          "position": [
+            -40.5958824,
+            7.309068,
+            -16.9599953
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Decor - crate-wood-a-short-fantasy",
+          "position": [
+            -39.4972153,
+            6.327,
+            -5.3708334
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Roulette - Table Dealer Station and Seating/Decor - beer-glass-wood-a-full-fantasy",
+          "position": [
+            -27.99922,
+            7.51730537,
+            -12.2296953
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -13.1066132,
+            7.300305,
+            -10.3510008
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -13.300005,
+            7.227289,
+            -11.5999994
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            -14.91,
+            7.21500063,
+            -10.4154291
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Decor - bread-bowl",
+          "position": [
+            -14.9812641,
+            7.22359848,
+            -11.0813875
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Oak Chair - Z3 Seat 01",
+          "position": [
+            -14.2991543,
+            6.33100033,
+            -8.641564
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Oak Chair - Z3 Seat 02",
+          "position": [
+            -11.7409382,
+            6.33100033,
+            -11.0011377
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Oak Chair - Z3 Seat 03",
+          "position": [
+            -13.7959881,
+            6.33100033,
+            -12.9840479
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Decor - coins-pile-small-fantasy",
+          "position": [
+            -34.901,
+            7.21524572,
+            -18.6658287
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Decor - beer-glass-wood-a-full-fantasy",
+          "position": [
+            -35.4154472,
+            7.29819632,
+            -18.6956978
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -33.64,
+            7.227289,
+            -18.3499985
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            -34.65,
+            7.21500063,
+            -17.4454269
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Oak Chair - Z3 Seat 04",
+          "position": [
+            -36.8638229,
+            6.33100033,
+            -18.6011848
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Oak Chair - Z3 Seat 05",
+          "position": [
+            -34.19732,
+            6.33100033,
+            -20.5931816
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Oak Chair - Z3 Seat 06",
+          "position": [
+            -32.3181953,
+            6.33100033,
+            -18.3959961
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Decor - table-round-b-fantasy",
+          "position": [
+            -38.46021,
+            6.33004141,
+            -10.2047853
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            -38.8500023,
+            7.057793,
+            -9.795682
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Rustic slatted bench - West window settle and unfinished small supper",
+          "position": [
+            -40.2985268,
+            6.327,
+            -9.000001
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Rustic slatted bench - West window settle and unfinished small supper/Rustic slatted saloon bench",
+          "position": [
+            -40.2985268,
+            6.327,
+            -9.000001
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Oak Chair - Z3 Seat 07",
+          "position": [
+            -37.0838242,
+            6.327,
+            -10.3507547
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            -40.943203,
+            9.25,
+            -20.5
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            -40.943203,
+            9.25,
+            -8.2
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            -36.0,
+            9.25,
+            -24.6592026
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            -13.5,
+            9.25,
+            -24.6592026
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - bread-bowl",
+          "position": [
+            -38.6611824,
+            7.06820154,
+            -10.1019411
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -38.1426277,
+            7.14421558,
+            -10.433362
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - bottle-beer-empty-summer-camp",
+          "position": [
+            -38.5700035,
+            7.06773138,
+            -10.5999994
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - bag-standing-farm",
+          "position": [
+            -39.1067467,
+            6.320014,
+            -24.1973228
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - pouch-money-small-lying-fantasy",
+          "position": [
+            -40.19332,
+            6.68723631,
+            -22.8916512
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - basket-bun-wheat-fantasy",
+          "position": [
+            -39.496212,
+            6.6824894,
+            -5.365796
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Freestanding Coat Tree",
+          "position": [
+            -9.00699,
+            6.327,
+            -22.8084984
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - boot-rain-dirty-a",
+          "position": [
+            -8.620508,
+            6.327003,
+            -23.8587
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - boot-rain-dirty-b",
+          "position": [
+            -8.21079,
+            6.327006,
+            -23.7939377
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - South Antlers and Shotgun",
+          "position": [
+            -30.9899559,
+            8.637943,
+            -5.425605
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Spare wagon wheel leaning on floor and wall trim",
+          "position": [
+            -7.44932,
+            7.014533,
+            -7.40000057
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Candle chandelier fixed to tie beam -30.7 -11.2/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            -30.6999874,
+            11.2750349,
+            -11.2204447
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Candle chandelier fixed to tie beam -34.6 -18/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            -34.599987,
+            11.2750349,
+            -18.020443
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Candle chandelier fixed to tie beam -24.5 -18/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            -24.4999866,
+            11.2750349,
+            -18.020443
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Candle chandelier fixed to tie beam -13.8 -11.2/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            -13.7999878,
+            11.2750349,
+            -11.2204447
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -40.702 -22.2/Decor - lantern-storm",
+          "position": [
+            -40.5405273,
+            8.95,
+            -22.2253761
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -40.702 -16.5/Decor - lantern-storm",
+          "position": [
+            -40.5405273,
+            8.95,
+            -16.5253754
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -40.702 -5.9/Decor - lantern-storm",
+          "position": [
+            -40.5405273,
+            8.95,
+            -5.925376
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -38.1 -24.418/Decor - lantern-storm",
+          "position": [
+            -38.0746231,
+            8.95,
+            -24.2565117
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -32.6 -24.418/Decor - lantern-storm",
+          "position": [
+            -32.5746231,
+            8.95,
+            -24.2565117
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -19 -24.418/Decor - lantern-storm",
+          "position": [
+            -18.9746246,
+            8.95,
+            -24.2565117
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -9.9 -24.418/Decor - lantern-storm",
+          "position": [
+            -9.874623,
+            8.95,
+            -24.2565117
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -39 -5.034/Decor - lantern-storm",
+          "position": [
+            -39.0253754,
+            8.95,
+            -5.1954546
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -29.4 -5.034/Decor - lantern-storm",
+          "position": [
+            -29.425375,
+            8.95,
+            -5.1954546
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -20.35 -5.034/Decor - lantern-storm",
+          "position": [
+            -20.3753757,
+            8.95,
+            -5.1954546
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -10.5 -5.034/Decor - lantern-storm",
+          "position": [
+            -10.5253773,
+            8.95,
+            -5.1954546
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -7.496 -22.5/Decor - lantern-storm",
+          "position": [
+            -7.65740252,
+            8.95,
+            -22.4746246
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Fitted iron lantern -7.496 -10.2/Decor - lantern-storm",
+          "position": [
+            -7.657404,
+            8.95,
+            -10.1746225
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Z4 - Green Well Private Office",
+      "objects": [
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Roll-top correspondence station/Decor - desk-roll-top",
+          "position": [
+            -40.2651939,
+            6.327,
+            12.0
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Roll-top correspondence station/Decor - book-open",
+          "position": [
+            -39.9675179,
+            7.27771759,
+            12.0
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Roll-top correspondence station/Decor - chair-office",
+          "position": [
+            -38.65071,
+            6.33015728,
+            12.0008469
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Iron cash safe and north archive/Decor - bookcase-tall-modular-cabinet-filled-2m-a",
+          "position": [
+            -35.5,
+            6.337,
+            20.9999
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Iron cash safe and north archive/Decor - bookcase-tall-modular-cabinet-filled-2m-a",
+          "position": [
+            -24.7,
+            6.337,
+            20.9999
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - cabinet-ground-wood",
+          "position": [
+            -28.293932,
+            6.327,
+            -3.83638668
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - book-stack-b",
+          "position": [
+            -27.2461147,
+            7.357,
+            -3.88206577
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - pouch-money-small-standing-closed-fantasy",
+          "position": [
+            -29.3565426,
+            7.3573246,
+            -3.89244938
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - cabinet-ground-wood",
+          "position": [
+            -17.1234646,
+            6.327,
+            5.19393253
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - book-stack-a",
+          "position": [
+            -17.165144,
+            7.37699938,
+            4.230812
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - bottle-beer-full-summer-camp",
+          "position": [
+            -17.1519966,
+            7.39154959,
+            6.02999973
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - beer-glass-metal-a-fantasy",
+          "position": [
+            -17.1519966,
+            7.37699938,
+            6.37303829
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - cabinet-ground-wood",
+          "position": [
+            -28.78556,
+            6.32700062,
+            20.6056728
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - crate-wood-a-short-fantasy",
+          "position": [
+            -40.2043381,
+            6.327,
+            -3.59966564
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - broom-farm",
+          "position": [
+            -40.59587,
+            7.309068,
+            0.0900058746
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Decor - bucket-wooden-a-fantasy",
+          "position": [
+            -40.1846428,
+            6.33779,
+            1.00962067
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - desk-kneehole",
+          "position": [
+            -28.8,
+            6.33100033,
+            11.1701555
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - bottle-ink-quill-a",
+          "position": [
+            -28.0615578,
+            7.37100029,
+            11.521142
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - wax-stamp",
+          "position": [
+            -27.7489414,
+            7.468199,
+            11.46326
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Sorting tray with wages and reserve coins/Decor - coins-columns-fantasy",
+          "position": [
+            -30.0402012,
+            7.40323,
+            11.1755714
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Sorting tray with wages and reserve coins/Decor - coins-pile-small-fantasy",
+          "position": [
+            -29.7656136,
+            7.40337658,
+            11.1560564
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - letter-holder",
+          "position": [
+            -30.0400047,
+            7.37109137,
+            11.6892748
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -27.5185146,
+            7.44170952,
+            11.6317959
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            -29.48,
+            7.37100029,
+            11.6545706
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - chair-office",
+          "position": [
+            -28.8007069,
+            6.33428526,
+            12.9490938
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - chair-dinner-farm-b",
+          "position": [
+            -29.9988136,
+            6.33100033,
+            9.507589
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - chair-dinner-farm-a",
+          "position": [
+            -27.59994,
+            6.33100033,
+            9.318582
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Owner desk and interrupted accounts/Decor - haversack-closed",
+          "position": [
+            -30.899704,
+            6.340801,
+            11.8766356
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Visitor sofa and coffee table/Decor - sofa-steampunk",
+          "position": [
+            -40.258297,
+            6.33100033,
+            4.40000057
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Visitor sofa and coffee table/Decor - table-simple-long-steampunk",
+          "position": [
+            -38.2,
+            6.33100033,
+            4.40000057
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Visitor sofa and coffee table/Decor - book-open",
+          "position": [
+            -38.2069054,
+            6.951,
+            4.25
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Visitor sofa and coffee table/Decor - beer-glass-wood-a-fantasy",
+          "position": [
+            -38.13556,
+            7.027127,
+            4.794116
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Visitor sofa and coffee table/Decor - bread-bowl",
+          "position": [
+            -38.2203827,
+            6.9591527,
+            3.86826229
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Visitor sofa and coffee table/Decor - candle-table-a-lit-fantasy",
+          "position": [
+            -38.4,
+            6.951,
+            4.883809
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Visitor sofa and coffee table/Decor - chair-dinner-farm-b",
+          "position": [
+            -36.73431,
+            6.33100033,
+            4.295047
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Decor - Freestanding Coat Tree",
+          "position": [
+            -18.2031822,
+            6.327,
+            -2.90000057
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Decor - boot-rain-dirty-a",
+          "position": [
+            -18.6717873,
+            6.327003,
+            -3.956006
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Decor - boot-rain-dirty-b",
+          "position": [
+            -18.2464085,
+            6.327006,
+            -3.88939762
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Decor - book-stack-c",
+          "position": [
+            -29.6387424,
+            7.347001,
+            20.5715351
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Decor - bottle-ink-quill-a",
+          "position": [
+            -27.9209061,
+            7.347001,
+            20.5977745
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Decor - chest-basket-fantasy",
+          "position": [
+            -38.9016228,
+            6.327775,
+            -3.795432
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/05 - Furniture and Table Settings/Decor - pouch-money-small-standing-closed-fantasy",
+          "position": [
+            -40.20916,
+            6.66410828,
+            -3.63131428
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            -40.943203,
+            9.3,
+            4.39999962
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            -40.943203,
+            9.3,
+            12.0
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            -38.1,
+            9.3,
+            21.2118
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+          "position": [
+            -21.3499966,
+            9.3,
+            21.2118
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Candle chandelier fixed to roof tie -28.8 9.9/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            -28.7999878,
+            11.1504259,
+            9.882244
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Candle chandelier fixed to roof tie -28.8 2/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            -28.7999878,
+            11.1504259,
+            1.98224449
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Candle chandelier fixed to roof tie -38.3 2/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            -38.2999878,
+            11.1504259,
+            1.98224449
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Candle chandelier fixed to roof tie -22.1 15.55/Decor - chandelier-candle-a-fantasy",
+          "position": [
+            -22.0999889,
+            11.1504259,
+            15.5322447
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -40.702 -2.3/Decor - lantern-storm",
+          "position": [
+            -40.5405273,
+            8.95,
+            -2.32537556
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -40.702 7.5/Decor - lantern-storm",
+          "position": [
+            -40.5405273,
+            8.95,
+            7.47462368
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -40.702 18.9/Decor - lantern-storm",
+          "position": [
+            -40.5405273,
+            8.95,
+            18.8746243
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -38.8 -4.284/Decor - lantern-storm",
+          "position": [
+            -38.7746239,
+            8.95,
+            -4.12346363
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -33.15 -4.284/Decor - lantern-storm",
+          "position": [
+            -33.1246262,
+            8.95,
+            -4.12346363
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -24 -4.284/Decor - lantern-storm",
+          "position": [
+            -23.9746246,
+            8.95,
+            -4.12346363
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -18.9 -4.284/Decor - lantern-storm",
+          "position": [
+            -18.8746243,
+            8.95,
+            -4.12346363
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -36.15 20.9699/Decor - lantern-storm",
+          "position": [
+            -36.1753769,
+            8.95,
+            20.8080978
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -31 20.9699/Decor - lantern-storm",
+          "position": [
+            -31.0253754,
+            8.95,
+            20.8080978
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -26.6 20.9699/Decor - lantern-storm",
+          "position": [
+            -26.6253757,
+            8.95,
+            20.8080978
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -18.1 20.9699/Decor - lantern-storm",
+          "position": [
+            -18.1253757,
+            8.95,
+            20.8080978
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -16.717 0/Decor - lantern-storm",
+          "position": [
+            -16.8784,
+            8.95,
+            0.02537632
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -16.717 8.5/Decor - lantern-storm",
+          "position": [
+            -16.8784,
+            8.95,
+            8.525376
+          ]
+        },
+        {
+          "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Fitted iron lantern -16.717 18.6/Decor - lantern-storm",
+          "position": [
+            -16.8784027,
+            8.95,
+            18.6253757
+          ]
+        }
+      ]
+    }
+  ],
+  "brackets": [
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 01",
+      "renderers": [
+        {
+          "min": [
+            1.14295745,
+            10.320384,
+            15.475275
+          ],
+          "max": [
+            1.28295755,
+            10.6603842,
+            15.9342747
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/ae045e35 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 02",
+      "renderers": [
+        {
+          "min": [
+            1.14295745,
+            10.320384,
+            15.475275
+          ],
+          "max": [
+            1.28295755,
+            10.6603842,
+            15.9342747
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/ae045e35 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 03",
+      "renderers": [
+        {
+          "min": [
+            13.7546768,
+            10.7303848,
+            19.4886818
+          ],
+          "max": [
+            14.2136745,
+            11.070385,
+            19.6286812
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/24a36440 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 04",
+      "renderers": [
+        {
+          "min": [
+            13.7546768,
+            10.5803843,
+            8.378686
+          ],
+          "max": [
+            14.2136765,
+            10.9203844,
+            8.518685
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/8d5cc3be fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 05",
+      "renderers": [
+        {
+          "min": [
+            -16.2182236,
+            10.4003849,
+            -2.34704161
+          ],
+          "max": [
+            -15.7592258,
+            10.7403851,
+            -2.20704174
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/7cd93a6a fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 06",
+      "renderers": [
+        {
+          "min": [
+            -16.2182274,
+            10.4003849,
+            10.5529537
+          ],
+          "max": [
+            -15.7592278,
+            10.7403851,
+            10.6929531
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/6054bd54 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 07",
+      "renderers": [
+        {
+          "min": [
+            2.03869033,
+            10.6303844,
+            -4.26000071
+          ],
+          "max": [
+            2.1786902,
+            10.9703846,
+            -3.801
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/3fea3499 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 08",
+      "renderers": [
+        {
+          "min": [
+            11.3170424,
+            10.1503849,
+            -4.26
+          ],
+          "max": [
+            11.4570417,
+            10.4903851,
+            -3.80100036
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/6e24dd79 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 09",
+      "renderers": [
+        {
+          "min": [
+            11.3170424,
+            10.1503849,
+            -4.26
+          ],
+          "max": [
+            11.4570417,
+            10.4903851,
+            -3.80100036
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/6e24dd79 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 10",
+      "renderers": [
+        {
+          "min": [
+            -2.79704237,
+            10.0803843,
+            20.7609177
+          ],
+          "max": [
+            -2.6570425,
+            10.4203844,
+            21.2199173
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/f7a07d54 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 11",
+      "renderers": [
+        {
+          "min": [
+            2.90295744,
+            10.0803843,
+            20.7609177
+          ],
+          "max": [
+            3.04295731,
+            10.4203844,
+            21.2199173
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/dfb52b00 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 01",
+      "renderers": [
+        {
+          "min": [
+            -7.005229,
+            9.887985,
+            -11.0938568
+          ],
+          "max": [
+            -6.54622936,
+            10.2279854,
+            -10.9538574
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/09f5107c fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 02",
+      "renderers": [
+        {
+          "min": [
+            13.7626762,
+            9.937986,
+            -16.0661373
+          ],
+          "max": [
+            14.2216759,
+            10.2779865,
+            -15.926136
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/3e924f77 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 03",
+      "renderers": [
+        {
+          "min": [
+            13.7626753,
+            9.937986,
+            -20.1261311
+          ],
+          "max": [
+            14.2216749,
+            10.2779865,
+            -19.9861317
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/04fec8a6 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 04",
+      "renderers": [
+        {
+          "min": [
+            13.7626762,
+            9.937986,
+            -12.9961348
+          ],
+          "max": [
+            14.2216759,
+            10.2779865,
+            -12.8561354
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/8fa0684b fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 05",
+      "renderers": [
+        {
+          "min": [
+            13.1038609,
+            9.937986,
+            -24.6763344
+          ],
+          "max": [
+            13.24386,
+            10.2779865,
+            -24.21733
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/1b1d9a06 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 06",
+      "renderers": [
+        {
+          "min": [
+            -5.446139,
+            9.937986,
+            -24.67633
+          ],
+          "max": [
+            -5.30613852,
+            10.2779865,
+            -24.21733
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/479d75f4 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 07",
+      "renderers": [
+        {
+          "min": [
+            6.706139,
+            9.937986,
+            -5.23463345
+          ],
+          "max": [
+            6.84613943,
+            10.2779865,
+            -4.775634
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/94c81405 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/07 - Lights and Fixtures/Wall Lantern Bracket 08",
+      "renderers": [
+        {
+          "min": [
+            -0.8938611,
+            9.937986,
+            -5.23463345
+          ],
+          "max": [
+            -0.7538611,
+            10.2779865,
+            -4.775634
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/e7e9ed3a fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 01",
+      "renderers": [
+        {
+          "min": [
+            -40.95233,
+            10.0091848,
+            -22.2954483
+          ],
+          "max": [
+            -40.4933319,
+            10.349185,
+            -22.1554489
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/b1110120 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 02",
+      "renderers": [
+        {
+          "min": [
+            -40.95233,
+            10.0091848,
+            -16.5954475
+          ],
+          "max": [
+            -40.4933319,
+            10.349185,
+            -16.4554482
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/8e708f13 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 03",
+      "renderers": [
+        {
+          "min": [
+            -40.95233,
+            10.0091848,
+            -5.99545145
+          ],
+          "max": [
+            -40.49334,
+            10.349185,
+            -5.855451
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/67b095d0 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 04",
+      "renderers": [
+        {
+          "min": [
+            -38.1445465,
+            10.0091848,
+            -24.6683311
+          ],
+          "max": [
+            -38.0045471,
+            10.349185,
+            -24.2093315
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/59b926e3 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 05",
+      "renderers": [
+        {
+          "min": [
+            -32.6445465,
+            10.0091848,
+            -24.668335
+          ],
+          "max": [
+            -32.5045471,
+            10.349185,
+            -24.2093315
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/1c97f32f fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 06",
+      "renderers": [
+        {
+          "min": [
+            -19.044548,
+            10.0091848,
+            -24.668335
+          ],
+          "max": [
+            -18.9045486,
+            10.349185,
+            -24.2093315
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/7f5e8f4d fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 07",
+      "renderers": [
+        {
+          "min": [
+            -9.944548,
+            10.0091848,
+            -24.6683311
+          ],
+          "max": [
+            -9.804548,
+            10.349185,
+            -24.2093315
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/c875f9d6 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 08",
+      "renderers": [
+        {
+          "min": [
+            -39.09545,
+            10.0091848,
+            -5.242634
+          ],
+          "max": [
+            -38.955452,
+            10.349185,
+            -4.783634
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/91a7db1e fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 09",
+      "renderers": [
+        {
+          "min": [
+            -29.495451,
+            10.0091848,
+            -5.242634
+          ],
+          "max": [
+            -29.3554516,
+            10.349185,
+            -4.783634
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/180c1703 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 10",
+      "renderers": [
+        {
+          "min": [
+            -20.4454517,
+            10.0091848,
+            -5.242634
+          ],
+          "max": [
+            -20.3054523,
+            10.349185,
+            -4.783634
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/da001356 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 11",
+      "renderers": [
+        {
+          "min": [
+            -10.5954514,
+            10.0091848,
+            -5.242634
+          ],
+          "max": [
+            -10.455452,
+            10.349185,
+            -4.783634
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/a22e0be7 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 12",
+      "renderers": [
+        {
+          "min": [
+            -7.704581,
+            10.0091848,
+            -22.5445442
+          ],
+          "max": [
+            -7.24558,
+            10.349185,
+            -22.4045448
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/93992ec9 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/07 - Lights and Fixtures/Wall Lantern Bracket 13",
+      "renderers": [
+        {
+          "min": [
+            -7.70458126,
+            10.0091848,
+            -10.244544
+          ],
+          "max": [
+            -7.24558163,
+            10.349185,
+            -10.1045446
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/16b4e19b fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 01",
+      "renderers": [
+        {
+          "min": [
+            -40.95233,
+            10.0091848,
+            -2.39545178
+          ],
+          "max": [
+            -40.49334,
+            10.349185,
+            -2.255452
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/bed47c7a fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 02",
+      "renderers": [
+        {
+          "min": [
+            -40.95233,
+            10.0091848,
+            7.404545
+          ],
+          "max": [
+            -40.49334,
+            10.349185,
+            7.544545
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/e0ab251c fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 03",
+      "renderers": [
+        {
+          "min": [
+            -40.95234,
+            10.0091848,
+            18.8045387
+          ],
+          "max": [
+            -40.49334,
+            10.349185,
+            18.9445381
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/2b9e8b9c fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 04",
+      "renderers": [
+        {
+          "min": [
+            -38.8445473,
+            10.0091848,
+            -4.535285
+          ],
+          "max": [
+            -38.7045479,
+            10.349185,
+            -4.07628441
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/cc36813e fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 05",
+      "renderers": [
+        {
+          "min": [
+            -33.19455,
+            10.0091848,
+            -4.535284
+          ],
+          "max": [
+            -33.05455,
+            10.349185,
+            -4.07628441
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/6e319e11 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 06",
+      "renderers": [
+        {
+          "min": [
+            -24.044548,
+            10.0091848,
+            -4.535284
+          ],
+          "max": [
+            -23.9045486,
+            10.349185,
+            -4.07628441
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/827619be fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 07",
+      "renderers": [
+        {
+          "min": [
+            -18.9445477,
+            10.0091848,
+            -4.535285
+          ],
+          "max": [
+            -18.8045483,
+            10.349185,
+            -4.07628441
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/a281fb20 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 08",
+      "renderers": [
+        {
+          "min": [
+            -36.2454529,
+            10.0091848,
+            20.7609177
+          ],
+          "max": [
+            -36.1054535,
+            10.349185,
+            21.2199173
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/9b4c418e fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 09",
+      "renderers": [
+        {
+          "min": [
+            -31.0954514,
+            10.0091848,
+            20.7609177
+          ],
+          "max": [
+            -30.955452,
+            10.349185,
+            21.2199173
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/92e51e1b fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 10",
+      "renderers": [
+        {
+          "min": [
+            -26.6954517,
+            10.0091848,
+            20.7609177
+          ],
+          "max": [
+            -26.5554523,
+            10.349185,
+            21.2199173
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/29635e96 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 11",
+      "renderers": [
+        {
+          "min": [
+            -18.1954517,
+            10.0091848,
+            20.7609177
+          ],
+          "max": [
+            -18.0554523,
+            10.349185,
+            21.2199173
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/a36fcc03 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 12",
+      "renderers": [
+        {
+          "min": [
+            -16.9255753,
+            10.0091848,
+            -0.0445481241
+          ],
+          "max": [
+            -16.4665718,
+            10.349185,
+            0.09545191
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/740ddbd5 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 13",
+      "renderers": [
+        {
+          "min": [
+            -16.9255733,
+            10.0091848,
+            8.455448
+          ],
+          "max": [
+            -16.46657,
+            10.349185,
+            8.595448
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/b6ee1609 fitted hardware.asset"
+        }
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/07 - Lights and Fixtures/Wall Lantern Bracket 14",
+      "renderers": [
+        {
+          "min": [
+            -16.9255753,
+            10.0091848,
+            18.5554447
+          ],
+          "max": [
+            -16.4665756,
+            10.349185,
+            18.6954441
+          ],
+          "mesh": "Assets/_Testing/Art/Level 2/Finish Corrections/Meshes/1a0d33b0 fitted hardware.asset"
+        }
+      ]
+    }
+  ]
+}

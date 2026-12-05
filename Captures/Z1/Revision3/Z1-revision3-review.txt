@@ -1,0 +1,132 @@
+HOLD MY BEER — Z1 LANDING LOUNGE, THIRD REVIEW
+
+Scene: D:/GUC/Video Game Design/Project/Hold My Beer/Assets/_Testing/Scenes/Level 2.unity
+Branch: feature/level-2-visual-polish
+Scope: Z1 only. Room 2 has not been decorated.
+
+BOILER REPLACEMENT
+Removed the decorative copper boiler, firebox, condenser, coil, pipework,
+receiver bucket, freestanding label and separate label brackets.
+Replaced the assembly with the project's double wooden barrel rack and oak
+service cupboard. Added a small jug/mug/bottle service group and regrouped
+returned crates, grain and cleaning supplies. These are decorative instances;
+they add no BeerSource, refill logic or encounter behaviour.
+
+BROOM REPLACEMENT
+Replaced both broom-old instances with broom-farm from Level 1:
+Environment/Saloon Dressing/Corner Storage Assemblies/
+Northwest Barrels and Supplies/broom-farm.
+Retained the reference model and its .81 / 1.15 / .49 proportions.
+Aligned the original lean toward the walls, fitted the handles against the
+projecting trim, and grounded the heads at Y 6.327. No old broom remains in Z1.
+The original prefab and Level 1 reference instance are unchanged.
+
+CEILING AND WINDOW FIT
+Raised the complete Z1 gable by 0.50 m: eaves approximately Y 11.36,
+ridge Y 15.22. Rafters, ridge, purlins, king posts, braces, boarding,
+chandelier mounts and hanging fixtures move together.
+Extended Z1's visual wall tops, structural posts, bearing plates,
+stairwell enclosure and recipe-alcove headwork to meet the raised roof.
+Added a fitted timber spandrel/cornice above the first saloon connector.
+Removed thin remnants of the previous flat ceiling at Z1's wall junctions.
+Floor/deck collision, stair opening and original gameplay geometry are retained.
+
+All four windows are 8% taller, centred at Y 9.35 with sills above the chair rail.
+East windows now occupy the post bays centred at Z 5.00 and 17.65;
+west window at Z 5.00; north window at X 6.50.
+Retained Level 1 window framing, panes, amber radiance and materials.
+Refitted sconces, signage and upper architectural trim to the taller walls.
+
+CONTACT AND OVERLAP CHECK
+Moved the bison trophy, first east shelf and house-specials board away from
+bearing posts. Separated the northeast lantern and service jug from the window.
+Fitted shelf backs and storage against the projecting timber trim.
+Checked broom triangles in the height ranges occupied by the mouldings.
+Both broom heads meet the floor; cupboard and barrel-rack bases are grounded.
+
+Final static audit: 105 decorative/furniture groups checked; no intersections
+with the seven original Z1 enemy collider volumes or principal wall posts.
+The only broad prop-pair candidate is the satchel resting on the settle.
+Checking individual bench pieces confirms seat contact within 0.000001 m,
+with no penetration into its back or arms. Intended mounting joints remain.
+
+MOVEMENT AND NAVIGATION CHECK
+After the final storage/trim adjustments, all seven Z1 agents are on the
+NavMesh and return PathComplete to the lounge test point.
+A player-sized capsule sweep from the landing through the lounge to the
+first connector found zero new art colliders blocking the route.
+The original stairs, railing collision and functional layout are unchanged.
+
+RESOURCE AND RECIPE CHECK
+Beer Tap and Barrel Centre remain at their original transforms.
+The existing tap glow and Level 1-matched barrel accent remain in place.
+No new art collider intrudes into either refill's 1.4 m access check.
+The recipe-board viewing ray is clear; its object and interaction references
+were not moved. The presentation art contains zero BeerSource components.
+
+GATE AND PROGRESSION CHECK
+Play Mode test: two active Z1 enemies keeps the original gate active.
+One remaining enemy disables the authoritative gate and opens the visual leaves.
+The visual assembly remains active after the original gate is disabled.
+Leaves reach +112 / -112 degrees with no leaf renderer inside the original
+2.85 m passage. Crossing the original entrance bounds advances to Z2 while
+the Z1 survivor remains active. Runtime test state was discarded on stopping.
+Original RoomProgression source is unchanged, including final/Darlene behaviour.
+
+SCENE INTEGRITY AND CONSOLE CHECK
+Saved and reloaded Level 2. Final Edit mode scene is saved; original player
+camera pose and occlusion setting restored. Reviewed the actual player camera
+in Play Mode plus several eye-height room views.
+No missing meshes, materials or scripts. No Unity Console errors.
+Original scene blocks retained: 8331; deleted original objects/components: zero.
+Original transforms and gameplay component data have no meaningful changes.
+Original prefab property overrides match the baseline.
+Original encounter roster counts remain 7 / 7 / 9 / 7.
+
+LEVEL 1, SHARED ASSETS AND BRANCH CHECK
+Level 1 SHA256 unchanged:
+9D699F3D379A0AFB4946AA9B867D054FF5DFCC08925FE64513767E47E0CF0919
+RoomProgression.cs SHA256 unchanged:
+B323CAE0265B4A8B282E932F7F995518E88A90AFDE32E5E574947218CF21DDA8
+Development ref unchanged: f74d78d187c12120755d24f4df14f96d8246f736
+Shared assets and rendering settings have no tracked changes.
+Verified incidental Unity float/line-ending changes were restored.
+No original metadata or GUID was replaced.
+
+ASSETS CREATED IN THIS REVISION
+Under Assets/_Testing/Art/Level 2/Z1 Landing Lounge:
+Editor/Z1LandingLoungeRevision3.cs — Z1-only authoring/fitting utility.
+Meshes/Barrel store house notice Counter Recessed Walnut.asset
+Meshes/Barrel store house notice Z1 Specials Chalkboard.asset
+Meshes/Raised doorway spandrel and fitted cornice Counter Polished Oak.asset
+Meshes/Raised doorway spandrel and fitted cornice Counter Recessed Walnut.asset
+No new material variants were needed for this revision.
+Existing local wall/joinery meshes were updated in place, preserving their GUIDs.
+
+REUSED PREFABS IN THIS REVISION
+Farm/barrel-stand-3m-double.prefab
+Survival/cabinet-ground-wood.prefab
+Farm/Tools Farm/broom-farm.prefab
+Compatible metal jug, wooden tankard and bottle prefabs from the existing library.
+The broom-farm reference was inspected directly in Level 1.
+
+CURRENT Z1 ART INVENTORY
+69 local mesh assets, 10 local materials, 1 door presentation prefab,
+4 editor utilities, 2 presentation-only runtime scripts and 1 local text shader.
+Materials:
+Z1 Warm Horizontal Timber; Z1 Roof Board Oak; Z1 Worn Deck Oak;
+Z1 Aged Iron; Z1 Aged Brass; Z1 Specials Chalkboard;
+Z1 Pooled Candle Wax; Z1 Drink Rings and Scuffs;
+Z1 Depth Tested World Lettering; Z1 Hammered Still Copper (now unused).
+Previously authored copper meshes/material remain unused in the local folder
+to preserve asset metadata; no copper boiler renderer remains in the scene.
+The door adapter follows the original gate state; candle flicker is visual only.
+
+DELIVERABLES
+r3-final-raised-lounge-02.png — raised room, framing and window composition.
+r3-final-barrel-service-01.png — new barrel/cupboard service corner.
+r3-final-west-broom-01.png — Level 1 broom and refitted west wall.
+static-validation.json; play-validation.json; final-navigation.json;
+gate-validation.json; entrance-validation.json — recorded verification results.
+
+Stopped at Z1 for user feedback before Room 2.

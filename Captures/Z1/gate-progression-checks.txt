@@ -1,0 +1,7 @@
+TWO ENEMIES: gate=True room=0 west=0 east=0
+ONE ENEMY: gate=False active=1 room=0
+DOORS: visual active=True west=112 east=248 gate collider active=True gate hierarchy=False
+OPEN PASSAGE: leaf renderers intruding=Outer oak upright,Small iron hinge plate,Hinge screw,Hinge screw,Small iron hinge plate,Hinge screw,Hinge screw,Outer oak upright,Small iron hinge plate,Hinge screw,Hinge screw,Small iron hinge plate,Hinge screw,Hinge screw
+OPEN PASSAGE static hits=
+CROSSING: room=1 Z2 active=True Z2 roster=7 Z1 survivor active=True
+Full original 2.85m passage: open leaf intrusions=0 

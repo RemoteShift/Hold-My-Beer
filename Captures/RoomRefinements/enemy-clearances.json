@@ -1,0 +1,37 @@
+[
+  {
+    "prop": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Musician belongings - guitar stool and satchel/Classical guitar - resting against timber",
+    "nearestEnemy": "Gameplay/Enemies/Z2/Piano Player 1",
+    "horizontalClearance": 2.07681918
+  },
+  {
+    "prop": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Musician belongings - guitar stool and satchel/Level 1 wooden musician stool",
+    "nearestEnemy": "Gameplay/Enemies/Z2/Piano Player 1",
+    "horizontalClearance": 2.007265
+  },
+  {
+    "prop": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Musician belongings - guitar stool and satchel/Decor - haversack-closed",
+    "nearestEnemy": "Gameplay/Enemies/Z2/Piano Player 1",
+    "horizontalClearance": 2.91970468
+  },
+  {
+    "prop": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Service storage - spare wheel supplies and cleaning kit/Decor - Spare wagon wheel leaning on floor and wall trim",
+    "nearestEnemy": "Gameplay/Enemies/Z3/Chair Thrower 4",
+    "horizontalClearance": 3.268683
+  },
+  {
+    "prop": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Service storage - spare wheel supplies and cleaning kit/Decor - broom-farm",
+    "nearestEnemy": "Gameplay/Enemies/Z3/Chair Thrower 4",
+    "horizontalClearance": 2.91802788
+  },
+  {
+    "prop": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Iron cash safe and north archive/Archive access - folding steps and document basket/Folding wooden archive steps",
+    "nearestEnemy": "Gameplay/Enemies/Z4/Chair Thrower 6",
+    "horizontalClearance": 5.16035461
+  },
+  {
+    "prop": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Iron cash safe and north archive/Archive access - folding steps and document basket/Decor - chest-basket-fantasy",
+    "nearestEnemy": "Gameplay/Enemies/Z4/Chair Thrower 6",
+    "horizontalClearance": 3.89825749
+  }
+]

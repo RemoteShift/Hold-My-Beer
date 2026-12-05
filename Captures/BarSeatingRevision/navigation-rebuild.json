@@ -1,0 +1,8 @@
+{
+  "originalAsset": "Assets/_Game/Collision/Level2_NavMesh.asset",
+  "originalSha256": "AA704A70A540030BC2D383FAA8643833DD96F92D613CEE838E1F1263B1BAAE92",
+  "variant": "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Navigation/Level 2 working bar aisles NavMesh.asset",
+  "surfaceSettingsUnchanged": true,
+  "agentType": 0,
+  "geometry": "PhysicsColliders"
+}

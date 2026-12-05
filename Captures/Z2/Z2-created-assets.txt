@@ -1,0 +1,94 @@
+Assemblies/Z2 Gate Driven Saloon Doors.prefab
+Editor/Z2PianoLoungeArt.cs
+Materials/Z2 Aged Sheet Music.mat
+Materials/Z2 Music Ink.mat
+Meshes/03 - Piano performance corner and musician belongings Counter Polished Oak.asset
+Meshes/03 - Piano performance corner and musician belongings Counter Recessed Walnut.asset
+Meshes/05 - Service cupboard and refill setting Counter Polished Oak.asset
+Meshes/07 - Gate-driven saloon doors to Z3 Counter Polished Oak.asset
+Meshes/08 - Local wear and candle details Z1 Drink Rings and Scuffs.asset
+Meshes/08 - Local wear and candle details Z1 Pooled Candle Wax.asset
+Meshes/Boarded gable ends and raised west partition Counter Recessed Walnut.asset
+Meshes/Boarded gable ends and raised west partition Z1 Roof Board Oak.asset
+Meshes/Boarded gable ends and raised west partition Z1 Warm Horizontal Timber.asset
+Meshes/Central listening pair with an empty chair Z2 Aged Sheet Music.asset
+Meshes/Chair rails terminating at piano and recipe alcove Counter Golden Oak Trim.asset
+Meshes/Chair rails terminating at piano and recipe alcove Counter Recessed Walnut.asset
+Meshes/Companion music stand - clear of pianist Counter Polished Oak.asset
+Meshes/Companion music stand - clear of pianist Counter Recessed Walnut.asset
+Meshes/Fitted doorway head to raised west partition Counter Recessed Walnut.asset
+Meshes/Fitted doorway head to raised west partition Z1 Warm Horizontal Timber.asset
+Meshes/Fitted lantern -0.8 -4.987 Z1 Aged Iron.asset
+Meshes/Fitted lantern -5.4 -24.422 Z1 Aged Iron.asset
+Meshes/Fitted lantern -6.761 -11 Z1 Aged Iron.asset
+Meshes/Fitted lantern 13.15 -24.422 Z1 Aged Iron.asset
+Meshes/Fitted lantern 13.968 -12.95 Z1 Aged Iron.asset
+Meshes/Fitted lantern 13.978 -16.02 Z1 Aged Iron.asset
+Meshes/Fitted lantern 13.978 -20.08 Z1 Aged Iron.asset
+Meshes/Fitted lantern 6.8 -4.987 Z1 Aged Iron.asset
+Meshes/Framed recipe alcove - original board retained Counter Recessed Walnut.asset
+Meshes/Green Well live performance header Counter Recessed Walnut.asset
+Meshes/Green Well live performance header Z1 Depth Tested World Lettering.asset
+Meshes/Green Well live performance header Z1 Specials Chalkboard.asset
+Meshes/House-stock refill notice Counter Recessed Walnut.asset
+Meshes/House-stock refill notice Z1 Depth Tested World Lettering.asset
+Meshes/House-stock refill notice Z1 Specials Chalkboard.asset
+Meshes/Housed wall bearings - clean mugs Counter Recessed Walnut.asset
+Meshes/Musician house rules Counter Recessed Walnut.asset
+Meshes/Musician house rules Z1 Depth Tested World Lettering.asset
+Meshes/Musician house rules Z2 Aged Sheet Music.asset
+Meshes/Next room wayfinding Counter Recessed Walnut.asset
+Meshes/Next room wayfinding Z1 Depth Tested World Lettering.asset
+Meshes/Next room wayfinding Z1 Specials Chalkboard.asset
+Meshes/North listening pair - clear recipe approach Z2 Aged Sheet Music.asset
+Meshes/Piano room welcome Counter Recessed Walnut.asset
+Meshes/Piano room welcome Z1 Depth Tested World Lettering.asset
+Meshes/Piano room welcome Z1 Specials Chalkboard.asset
+Meshes/Recipe alcove header Counter Recessed Walnut.asset
+Meshes/Recipe alcove header Z1 Depth Tested World Lettering.asset
+Meshes/Recipe alcove header Z1 Specials Chalkboard.asset
+Meshes/Score on existing piano -17.88 Z2 Aged Sheet Music.asset
+Meshes/Score on existing piano -17.88 Z2 Music Ink.asset
+Meshes/Score on existing piano -18.25 Z2 Aged Sheet Music.asset
+Meshes/Score on existing piano -18.25 Z2 Music Ink.asset
+Meshes/Seamed oak underside continuing Z1 ridge Z1 Roof Board Oak.asset
+Meshes/Service cupboard notice Counter Recessed Walnut.asset
+Meshes/Service cupboard notice Z1 Depth Tested World Lettering.asset
+Meshes/Service cupboard notice Z1 Specials Chalkboard.asset
+Meshes/Small piano tip notice Counter Recessed Walnut.asset
+Meshes/Small piano tip notice Z1 Depth Tested World Lettering.asset
+Meshes/Small piano tip notice Z2 Aged Sheet Music.asset
+Meshes/South listening pair facing the piano Z2 Aged Sheet Music.asset
+Meshes/South wall oak settle with musician satchel Counter Golden Oak Trim.asset
+Meshes/South wall oak settle with musician satchel Counter Polished Oak.asset
+Meshes/South wall oak settle with musician satchel Counter Recessed Walnut.asset
+Meshes/Stand score Z2 Aged Sheet Music.asset
+Meshes/Stand score Z2 Music Ink.asset
+Meshes/Supported clean-mug shelf Counter Polished Oak.asset
+Meshes/Supported clean-mug shelf Counter Recessed Walnut.asset
+Meshes/Supported room bay posts and bearing plates Counter Polished Oak.asset
+Meshes/Supported room bay posts and bearing plates Counter Recessed Walnut.asset
+Meshes/Supported room bay posts and bearing plates Z1 Aged Iron.asset
+Meshes/Suspended candle chandelier -11.2 Counter Polished Oak.asset
+Meshes/Suspended candle chandelier -11.2 Z1 Aged Iron.asset
+Meshes/Suspended candle chandelier -20.5 Counter Polished Oak.asset
+Meshes/Suspended candle chandelier -20.5 Z1 Aged Iron.asset
+Meshes/Tonight's performance bill Counter Recessed Walnut.asset
+Meshes/Tonight's performance bill Z1 Depth Tested World Lettering.asset
+Meshes/Tonight's performance bill Z2 Aged Sheet Music.asset
+Meshes/Walnut trusses with housed braces and iron saddles Counter Golden Oak Trim.asset
+Meshes/Walnut trusses with housed braces and iron saddles Counter Recessed Walnut.asset
+Meshes/Walnut trusses with housed braces and iron saddles Z1 Aged Iron.asset
+Meshes/Z2 Arrival Woven Runner 0.asset
+Meshes/Z2 Ceiling Cutout Shell Remainder.asset
+Meshes/Z2 Chandelier Clevis Suspended candle chandelier -11.2.asset
+Meshes/Z2 Chandelier Clevis Suspended candle chandelier -20.5.asset
+Meshes/Z2 Finished Oak Deck.asset
+Meshes/Z2 Lower Oak Wall Panels.asset
+Meshes/Z2 Piano Tip Lettering.asset
+Meshes/Z2 Piano Woven Rug 0.asset
+Meshes/Z2 Shortened Chandelier Suspended candle chandelier -11.2.asset
+Meshes/Z2 Shortened Chandelier Suspended candle chandelier -20.5.asset
+Meshes/Z2 Solid Gable End Backing.asset
+Meshes/Z2 Solid Oak Roof Backing.asset
+Meshes/Z2 Warm Boarded Wall Faces.asset

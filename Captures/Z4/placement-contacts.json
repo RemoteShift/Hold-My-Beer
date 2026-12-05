@@ -1,0 +1,698 @@
+[
+  {
+    "name": "Floor seated bearing post -40.792 -4.264",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -16.627 -4.264",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -40.792 2",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -16.627 2",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -40.792 9.9",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -16.627 9.9",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -40.792 15.55",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -16.627 15.55",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -40.792 20.9499",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -16.627 20.9499",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -38 -4.414",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -32 -4.414",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -26.1 -4.414",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -20.1 -4.414",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -36.8 21.0999",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -32 21.0999",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -26.1 21.0999",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -19.65 21.0999",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - desk-kneehole",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-ink-quill-a",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.37100029,
+    "low": 7.37100029,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - wax-stamp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.37100029,
+    "low": 7.371001,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Folded sealed correspondence",
+    "role": "sealed letter on writing surface",
+    "floor": false,
+    "support": 7.37100029,
+    "low": 7.37100029,
+    "error": 0.0
+  },
+  {
+    "name": "Iron office keys on small split ring",
+    "role": "keys touching desk",
+    "floor": false,
+    "support": 7.37100029,
+    "low": 7.37100029,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - coins-columns-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.40300035,
+    "low": 7.403001,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Decor - coins-pile-small-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.40300035,
+    "low": 7.40300035,
+    "error": 0.0
+  },
+  {
+    "name": "Sorting tray with wages and reserve coins",
+    "role": "coin tray resting on desktop",
+    "floor": false,
+    "support": 7.37100029,
+    "low": 7.37100029,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - letter-holder",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.37100029,
+    "low": 7.371001,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.37100029,
+    "low": 7.37100029,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.37100029,
+    "low": 7.37100029,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-office",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-b",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - haversack-closed",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - desk-roll-top",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - book-open",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.27771759,
+    "low": 7.27771759,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-office",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Floor seated riveted iron cash safe",
+    "role": "safe plinth on deck",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Banded payroll notes",
+    "role": "paper money bundle on safe top",
+    "floor": false,
+    "support": 8.327001,
+    "low": 8.327,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Banded payroll notes",
+    "role": "paper money bundle on safe top",
+    "floor": false,
+    "support": 8.327001,
+    "low": 8.327,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - bookcase-tall-modular-cabinet-filled-2m-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - bookcase-tall-modular-cabinet-filled-2m-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - cabinet-ground-wood",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Unrolled delivery route map",
+    "role": "map paper supported by cabinet",
+    "floor": false,
+    "support": 7.357,
+    "low": 7.3569994,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - book-stack-b",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.357,
+    "low": 7.357,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - pouch-money-small-standing-closed-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.357,
+    "low": 7.35700035,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Decor - cabinet-ground-wood",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - book-stack-a",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.37699938,
+    "low": 7.37699938,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.37699938,
+    "low": 7.37699938,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-metal-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.37699938,
+    "low": 7.37699938,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - sofa-steampunk",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - table-simple-long-steampunk",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - book-open",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 6.951,
+    "low": 6.951,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 6.951,
+    "low": 6.951,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 6.951,
+    "low": 6.951,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 6.951,
+    "low": 6.951,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-b",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - Freestanding Coat Tree",
+    "role": "coat tree feet",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - boot-rain-dirty-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - boot-rain-dirty-b",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - cabinet-ground-wood",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Decor - book-stack-c",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.347001,
+    "low": 7.347001,
+    "error": 0.0
+  },
+  {
+    "name": "Folded sealed correspondence",
+    "role": "sealed letter on writing surface",
+    "floor": false,
+    "support": 7.347001,
+    "low": 7.347001,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-ink-quill-a",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.347001,
+    "low": 7.347001,
+    "error": 0.0
+  },
+  {
+    "name": "Fitted stand below unchanged refill barrel",
+    "role": "refill stand fitted under original barrel",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - crate-wood-a-short-fantasy",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - chest-basket-fantasy",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - pouch-money-small-standing-closed-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 6.663759,
+    "low": 6.66375971,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Decor - broom-farm",
+    "role": "floor seated broom leaning on wall",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bucket-wooden-a-fantasy",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.8,
+    "low": 9.800001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.8,
+    "low": 9.800001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.8,
+    "low": 9.800001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.8,
+    "low": 9.800001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  }
+]

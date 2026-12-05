@@ -1,0 +1,17 @@
+[
+  {
+    "door": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only",
+    "testedLeafPoses": 58,
+    "collisions": []
+  },
+  {
+    "door": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation",
+    "testedLeafPoses": 58,
+    "collisions": []
+  },
+  {
+    "door": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation",
+    "testedLeafPoses": 58,
+    "collisions": []
+  }
+]

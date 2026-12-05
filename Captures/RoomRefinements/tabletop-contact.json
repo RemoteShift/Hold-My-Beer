@@ -1,0 +1,31 @@
+{
+  "trayOriginalGap": 0.0151963234,
+  "trayFinalGap": 0.0009999275,
+  "contents": [
+    {
+      "name": "bottle-beer-full-summer-camp",
+      "bottomGap": 0.0009999275
+    },
+    {
+      "name": "mug-kuksa",
+      "bottomGap": 0.0009999275
+    },
+    {
+      "name": "A few cashews 1",
+      "bottomGap": 0.0009994507
+    },
+    {
+      "name": "A few cashews 2",
+      "bottomGap": 0.00100040436
+    },
+    {
+      "name": "A few cashews 3",
+      "bottomGap": 0.00104856491
+    },
+    {
+      "name": "Last chestnut",
+      "bottomGap": 0.0009980202
+    }
+  ],
+  "corrected": true
+}

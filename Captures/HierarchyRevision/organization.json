@@ -1,0 +1,288 @@
+{
+  "bars": [
+    {
+      "room": "Z1",
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/BAR - Z1 East Counter - MOVE COMPLETE ASSEMBLY",
+      "shift": [
+        2.84999847,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        12.60696,
+        6.327,
+        10.2338371
+      ],
+      "counterMin": [
+        12.18696,
+        6.33153,
+        6.13046455
+      ],
+      "counterMax": [
+        13.02696,
+        7.571531,
+        14.33721
+      ],
+      "sections": [
+        "01 - Cabinetry and Countertop",
+        "02 - Joinery and Trim",
+        "03 - Tabletop Clutter and Service Items",
+        "04 - Counter Candles and Lights",
+        "05 - Functional Beer Tap and VFX",
+        "06 - Customer Stools",
+        "07 - Collision Navigation and Interaction Camera"
+      ]
+    },
+    {
+      "room": "Z3",
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BAR - Z3 South Counter - MOVE COMPLETE ASSEMBLY",
+      "shift": [
+        0.0,
+        0.0,
+        -1.85000229
+      ],
+      "pivot": [
+        -25.2681141,
+        6.327,
+        -23.5008278
+      ],
+      "counterMin": [
+        -29.3714867,
+        6.33153,
+        -23.920826
+      ],
+      "counterMax": [
+        -21.1647415,
+        7.571531,
+        -23.08083
+      ],
+      "sections": [
+        "01 - Cabinetry and Countertop",
+        "02 - Joinery and Trim",
+        "03 - Tabletop Clutter and Service Items",
+        "04 - Counter Candles and Lights",
+        "05 - Functional Beer Tap and VFX",
+        "06 - Customer Stools",
+        "07 - Collision Navigation and Interaction Camera"
+      ]
+    }
+  ],
+  "existingTransformsChecked": 8108,
+  "poseErrors": [],
+  "activeStateChanges": [],
+  "nonTransformComponentChanges": [],
+  "refillPositionChanges": [],
+  "barMovementChecks": [
+    {
+      "bar": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/04 - Bar and Service/BAR - Z1 East Counter - MOVE COMPLETE ASSEMBLY",
+      "descendants": 127,
+      "maxMoveError": 9.536743E-07
+    },
+    {
+      "bar": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/BAR - Z3 South Counter - MOVE COMPLETE ASSEMBLY",
+      "descendants": 119,
+      "maxMoveError": 2.98023224E-07
+    }
+  ],
+  "gatePresentation": [
+    {
+      "name": "Z2 Louvred Oak Saloon Doors - gate presentation",
+      "gate": "Lock (1)",
+      "visualsAreGateSiblings": true
+    },
+    {
+      "name": "Z3 Louvred Oak Saloon Doors - authoritative gate presentation",
+      "gate": "Lock (2)",
+      "visualsAreGateSiblings": true
+    },
+    {
+      "name": "Z1 Louvred Oak Saloon Doors - presentation only",
+      "gate": "Lock",
+      "visualsAreGateSiblings": true
+    }
+  ],
+  "rooms": [
+    {
+      "room": "Z1 - Green Well Landing Lounge",
+      "groups": [
+        {
+          "name": "01 - Architecture and Joinery",
+          "count": 9
+        },
+        {
+          "name": "02 - Roof and Ceiling",
+          "count": 7
+        },
+        {
+          "name": "03 - Doorways and Stair Arrival",
+          "count": 13
+        },
+        {
+          "name": "04 - Bar and Service",
+          "count": 14
+        },
+        {
+          "name": "05 - Furniture and Table Settings",
+          "count": 13
+        },
+        {
+          "name": "06 - Windows and Wall Decor",
+          "count": 6
+        },
+        {
+          "name": "07 - Lights and Fixtures",
+          "count": 17
+        },
+        {
+          "name": "08 - Rugs and Floor Details",
+          "count": 5
+        },
+        {
+          "name": "09 - Recipe Board Setting",
+          "count": 3
+        },
+        {
+          "name": "90 - Retired Art - Inactive Alternatives",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "room": "Z2 - Green Well Piano Lounge",
+      "groups": [
+        {
+          "name": "01 - Architecture and Joinery",
+          "count": 5
+        },
+        {
+          "name": "02 - Roof and Ceiling",
+          "count": 6
+        },
+        {
+          "name": "03 - Doorways and Stair Arrival",
+          "count": 1
+        },
+        {
+          "name": "04 - Service and Storage",
+          "count": 9
+        },
+        {
+          "name": "05 - Furniture and Table Settings",
+          "count": 4
+        },
+        {
+          "name": "06 - Windows and Wall Decor",
+          "count": 7
+        },
+        {
+          "name": "07 - Lights and Fixtures",
+          "count": 14
+        },
+        {
+          "name": "08 - Rugs and Floor Details",
+          "count": 3
+        },
+        {
+          "name": "09 - Recipe Board Setting",
+          "count": 4
+        },
+        {
+          "name": "90 - Retired Art - Inactive Alternatives",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "room": "Z3 - Green Well Gambling Hall",
+      "groups": [
+        {
+          "name": "01 - Architecture and Joinery",
+          "count": 6
+        },
+        {
+          "name": "02 - Roof and Ceiling",
+          "count": 23
+        },
+        {
+          "name": "03 - Doorways and Stair Arrival",
+          "count": 1
+        },
+        {
+          "name": "04 - Bar and Cashier Service",
+          "count": 12
+        },
+        {
+          "name": "05 - Furniture and Table Settings",
+          "count": 5
+        },
+        {
+          "name": "06 - Windows and Wall Decor",
+          "count": 16
+        },
+        {
+          "name": "07 - Lights and Fixtures",
+          "count": 38
+        },
+        {
+          "name": "08 - Rugs and Floor Details",
+          "count": 7
+        },
+        {
+          "name": "09 - Recipe Board Setting",
+          "count": 1
+        },
+        {
+          "name": "90 - Retired Art - Inactive Alternatives",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "room": "Z4 - Green Well Private Office",
+      "groups": [
+        {
+          "name": "01 - Architecture and Joinery",
+          "count": 6
+        },
+        {
+          "name": "02 - Roof and Ceiling",
+          "count": 24
+        },
+        {
+          "name": "03 - Doorways and Stair Arrival",
+          "count": 0
+        },
+        {
+          "name": "04 - Service and Storage",
+          "count": 16
+        },
+        {
+          "name": "05 - Furniture and Table Settings",
+          "count": 12
+        },
+        {
+          "name": "06 - Windows and Wall Decor",
+          "count": 4
+        },
+        {
+          "name": "07 - Lights and Fixtures",
+          "count": 38
+        },
+        {
+          "name": "08 - Rugs and Floor Details",
+          "count": 6
+        },
+        {
+          "name": "09 - Recipe Board Setting",
+          "count": 1
+        },
+        {
+          "name": "90 - Retired Art - Inactive Alternatives",
+          "count": 0
+        }
+      ]
+    }
+  ],
+  "navigationAsset": "Assets/_Game/Collision/Level2_NavMesh.asset",
+  "navigationSettingsUnchanged": true
+}

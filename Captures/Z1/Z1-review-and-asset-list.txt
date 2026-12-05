@@ -1,0 +1,155 @@
+HOLD MY BEER - LEVEL 2 / Z1 LANDING LOUNGE
+Completed 2026-12-03 (Africa/Cairo). Stopped before Room 2 art.
+
+WORKING TREE
+Branch: feature/level-2-visual-polish
+Pre-pass restore point: 3bd6f48b (Level 2 done. Needs balancing).
+Changes remain uncommitted for review.
+Development remains at f74d78d187c12120755d24f4df14f96d8246f736.
+Existing tracked content changed: Assets/_Testing/Scenes/Level 2.unity only.
+New content: Assets/_Testing/Art/Level 2 and Captures/Z1.
+
+COMPOSITION
+Fitted horizontal timber walls, oak wainscoting, walnut posts and chair rails, finished stair-edge details and a framed recipe alcove.
+Two table-and-chair groups arranged around the original pushable chairs; a west-wall settle and small table; a north window conversation nook.
+Worn Green Well runners, tankards, bottles, bread, nuts, candles, wax, drink rings, local scuffs, a tabletop cowboy hat, coat tree, haversack and dirty boots.
+Stocked east backbar and north service shelves, barrel stock, crates, sacks, broom and buckets. Custom low-poly copper boiler, swan neck, connected condensing coil and drain are decorative only.
+Wanted notices, house-specials and wayfinding signs, a bison trophy, antlers/shotgun display, wagon wheel and amber six-pane windows.
+Warm practical lamps and two shortened candle chandeliers hang from purpose-made timber suspension points. Subtle independent flicker is local to new practicals.
+
+ROOF AND LAYOUT
+The implemented upper shell is about 55.2 x 45.9 metres, larger than the blueprint. Its existing layout and alignment were preserved.
+Existing deck surface is approximately Y 6.32. Z1 roof eaves are Y 10.86 and ridge Y 14.72 at X -1.04.
+The east-wing ridge is planned to continue into Z2 in its later pass. A corresponding west-wing gable can serve Z3/Z4. Only Z1 roofing and supports were built.
+Two boarded slopes, a solid weather layer and gable backing, principal rafters, ridge, purlins, tie beams, king posts, struts, knee braces, pegs and iron saddles complete this bay.
+The flat ceiling visual was opened only over Z1 using a separate visual-shell mesh. The original ProBuilder geometry, floor, stair opening, railings and MeshCollider were preserved.
+
+MOVEMENT AND STAIR ACCESS CHECK
+Upper landing-to-lounge-to-exit capsule sweeps: six segments, zero new-art blockers.
+Original scene audit: 8,331 pre-existing serialized blocks retained; zero deleted original blocks; zero meaningful transform or gameplay-component changes (float comparison tolerance 0.00001).
+Existing stair geometry and collision are unchanged.
+
+ENEMY NAVIGATION AND RESOURCE ACCESS CHECK
+All seven Z1 agents were on the NavMesh and returned PathComplete to the lounge circulation target.
+Only four new furniture colliders/obstacles were added, fitted in each furniture object's local space. The existing NavMesh asset was not rebaked or edited.
+Original Barrel Centre: (-15.15, 6.54, -3.38), three refills, no nearby new-art collision blockers.
+Original Beer Tap: (13.61, 6.33, 12.81), unlimited, no nearby new-art collision blockers.
+Decorative copies contain zero BeerSource components.
+
+RECIPE-BOARD VISIBILITY CHECK
+Original board and references retained. New alcove framing does not intersect the board. Its clear approach ray had zero new-art occluders.
+
+GATE PROGRESSION CHECK
+Live Play-mode frames advanced; gameplay time advanced.
+Two active enemies: authoritative gate stayed enabled; leaves stayed closed; CurrentRoom remained 0.
+One active enemy: original gate disabled; visual leaves remained active and swung to +112 / -112 degrees.
+After the final hinge-fit refinement, zero open-leaf renderers intrude into the original 2.85-metre doorway volume.
+Open-passage capsule sweep: no static collision hits.
+Crossing the original Z2 entrance bounds advanced CurrentRoom to 1, activated the seven-member Z2 roster and left the surviving Z1 enemy active.
+The adapter has no enemy counting, no trigger, and no gate collider. It only reads the original gate active state.
+RoomProgression.cs is byte-for-byte unchanged, including final-enemy and Darlene completion behaviour.
+Test-only enemy/player state changes were discarded on exiting Play mode. No verification hooks or logging were added to gameplay scripts.
+
+MISSING ASSETS AND CONSOLE CHECK
+Final new-art scan: zero missing scripts, meshes, materials or broken serialized object references.
+Unity Console: zero errors.
+Saved-scene reload verification: zero missing assets, 578 new-art renderers retained, gate binding intact and both leaves closed.
+Diff whitespace check passes with Unity serializer empty-field trailing spaces allowed.
+Editor left in Edit mode on the saved Level 2 scene, with the main camera's original occlusion setting restored.
+Repositioned review screenshots temporarily disabled occlusion reuse to avoid stale culling at an instantaneous camera move; that capture-only setting was restored.
+No packages, shaders, texture import settings, shared rendering assets, global rendering settings or original asset metadata were changed.
+Unity's incidental shared hat-material float rewrite and ProBuilder settings rewrite were restored to their original bytes.
+Level 1 SHA256: 9D699F3D379A0AFB4946AA9B867D054FF5DFCC08925FE64513767E47E0CF0919
+RoomProgression.cs SHA256: B323CAE0265B4A8B282E932F7F995518E88A90AFDE32E5E574947218CF21DDA8
+
+SCOPED VISUAL REVIEW
+Palette discipline: 4/5 - oak, walnut, amber, worn fabric and parchment replace the Z1 grid surfaces.
+Style uniformity: 4/5 - Level 1 assemblies and Pixelated Lit materials carry through into the upstairs room.
+Lighting depth: 4/5 - local candles, lanterns and amber windows define the lounge, bar and doorway.
+Silhouette: 4/5 - original enemy silhouettes remain clear against the timber walls and open combat lanes.
+UI intentionality and feedback: unchanged; outside this environmental pass.
+Before the pass, the exposed grid-shell room was approximately 1/5 for palette and lighting, and 2/5 for style continuity.
+No standalone player build was run; this was a scoped environment-art pass, verified in the running Editor.
+
+WORKFLOW REFERENCES READ
+using-unity; craft-game-floors; unity-cli; unity-pipeline; pdf.
+art-direction.md; scene-lighting.md; visual-scorecard.md; integration-advanced.md; common-workflows.md; playmode-verification-loop.md.
+Unity 6000.3 PrefabUtility.InstantiatePrefab and Camera.Render reference pages were consulted.
+
+NEW SCENE-SPECIFIC ASSETS
+9 local materials, 42 generated meshes, 1 door prefab, 3 C# files (two presentation scripts and one Editor-only builder).
+
+LOCAL MATERIALS
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Aged Brass.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Aged Iron.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Drink Rings and Scuffs.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Hammered Still Copper.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Pooled Candle Wax.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Roof Board Oak.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Specials Chalkboard.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Warm Horizontal Timber.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Worn Deck Oak.mat
+
+MESHES
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/06 - Local wear, wax and unfinished meals Z1 Drink Rings and Scuffs.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/06 - Local wear, wax and unfinished meals Z1 Pooled Candle Wax.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/07 - Z1 to Z2 saloon door presentation Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/07 - Z1 to Z2 saloon door presentation Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Decorative copper still - no refill or interaction behaviour Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Decorative copper still - no refill or interaction behaviour Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Decorative copper still - no refill or interaction behaviour Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Decorative copper still - no refill or interaction behaviour Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Framed gable ends above existing walls Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Framed gable ends above existing walls Z1 Roof Board Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Green Well upper lounge Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Green Well upper lounge Z1 Specials Chalkboard.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Load bearing wall posts Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Load bearing wall posts Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Load bearing wall posts Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Oak panels, chair rails and bearing plates Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Oak panels, chair rails and bearing plates Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Purpose made chandelier suspension points Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Purpose made chandelier suspension points Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Recipe board architectural alcove - clear approach Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Recipe board architectural alcove - clear approach Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Recipe board architectural alcove - clear approach Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Recipe board architectural alcove - clear approach Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Ridge, paired purlins and wall plates Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Solid roof backing behind the readable board seams Z1 Roof Board Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Stair opening finish - existing rails retained Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Stair opening finish - existing rails retained Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Stair opening finish - existing rails retained Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Two sloping oak board planes with staggered seams Z1 Roof Board Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Walnut principal rafters, tie beams, king posts and fitted braces Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Walnut principal rafters, tie beams, king posts and fitted braces Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Walnut principal rafters, tie beams, king posts and fitted braces Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Ceiling Cutout Visual Shell.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Condenser Drain.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Condenser Upper Connection.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Condensing Copper Coil.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Existing Deck Surface Finish.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Horizontal Timber Wall Skin.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Low Poly Copper Boiler.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Oak Wainscot Skin.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Solid Gable Backing.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Swan Neck Copper Pipe.asset
+
+PREFAB
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Assemblies/Z1 Gate Driven Saloon Doors.prefab
+
+SCRIPTS
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Editor/Z1LandingLoungeArt.cs
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Presentation/Z1PracticalFlicker.cs
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Presentation/Z1SaloonDoorPresentation.cs
+
+FINAL SCREENSHOTS
+z1-final-arrival.png
+z1-final-connector.png
+z1-final-lounge.png
+z1-final-player.png
+z1-final-roof.png
+z1-final-still.png
+z1-final-table-details.png
+
+LATER ROOMS
+Z2, Z3 and Z4 art passes have not started. Only Z1 and its first connector are ready for feedback.

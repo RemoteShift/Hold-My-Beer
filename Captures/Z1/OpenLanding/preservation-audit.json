@@ -1,0 +1,50 @@
+{
+  "baseline_blocks": 12676,
+  "deleted_baseline_blocks": 18,
+  "changed_transforms_outside_Z1_art": [],
+  "intentional_structural_collider_changes": [
+    [
+      617078774,
+      "Upper landing outside guard collision",
+      [
+        "1"
+      ],
+      [
+        "0"
+      ]
+    ],
+    [
+      1368470352,
+      "Cube",
+      [
+        "1"
+      ],
+      [
+        "0"
+      ]
+    ],
+    [
+      1651093908,
+      "Plane (1)",
+      [
+        "1"
+      ],
+      [
+        "0"
+      ]
+    ],
+    [
+      1895796035,
+      "Upper landing back guard collision",
+      [
+        "1"
+      ],
+      [
+        "0"
+      ]
+    ]
+  ],
+  "changed_existing_scripts_outside_Z1_art": [],
+  "prefab_overrides": [],
+  "retired_scene_records_note": "18 records concern decorative notice art only: relocated/rebaked welcome lettering and the restored barrel-stock sign. No gameplay object was removed."
+}

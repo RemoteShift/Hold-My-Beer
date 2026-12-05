@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1501046,
+    "parent": "Fitted wall sconce -15.16835 15.68905",
+    "min": [
+      -2.87,
+      8.95,
+      20.8602753
+    ],
+    "max": [
+      -2.52999973,
+      10.1603842,
+      21.1847229
+    ]
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": 1501074,
+    "parent": "Fitted wall sconce -9.118353 15.68905",
+    "min": [
+      2.83,
+      8.95,
+      20.8602753
+    ],
+    "max": [
+      3.17,
+      10.1603842,
+      21.1847229
+    ]
+  },
+  {
+    "name": "Decor - Rear landing six-pane window",
+    "id": -546780,
+    "parent": "02 - Accessible landing sitting and coat bay",
+    "min": [
+      0.573999643,
+      7.884964,
+      20.9159985
+    ],
+    "max": [
+      2.62600017,
+      10.8150368,
+      21.22
+    ]
+  },
+  {
+    "name": "North wall oak settle - clear central passage",
+    "id": -547028,
+    "parent": "02 - Accessible landing sitting and coat bay",
+    "min": [
+      -3.2,
+      6.327,
+      20.0600014
+    ],
+    "max": [
+      -0.200000048,
+      7.65,
+      20.91
+    ]
+  },
+  {
+    "name": "Decor - cabinet-ground-wood",
+    "id": -547118,
+    "parent": "02 - Accessible landing sitting and coat bay",
+    "min": [
+      1.41777134,
+      6.32699966,
+      16.357893
+    ],
+    "max": [
+      3.067771,
+      7.42517662,
+      17.09743
+    ]
+  },
+  {
+    "name": "Decor - jug-milk-metal-a",
+    "id": -547158,
+    "parent": "02 - Accessible landing sitting and coat bay",
+    "min": [
+      1.69910073,
+      7.42517662,
+      16.68766
+    ],
+    "max": [
+      1.92644143,
+      7.818159,
+      16.9276581
+    ]
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -547196,
+    "parent": "02 - Accessible landing sitting and coat bay",
+    "min": [
+      2.44706249,
+      7.42517662,
+      16.71766
+    ],
+    "max": [
+      2.63847971,
+      7.580242,
+      16.9376621
+    ]
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "id": -547208,
+    "parent": "02 - Accessible landing sitting and coat bay",
+    "min": [
+      2.14277124,
+      7.42517662,
+      16.6801682
+    ],
+    "max": [
+      2.342771,
+      7.88911247,
+      16.8751526
+    ]
+  },
+  {
+    "name": "Decor - Freestanding Coat Tree",
+    "id": 1483160,
+    "parent": "02 - Accessible landing sitting and coat bay",
+    "min": [
+      -3.7656455,
+      6.32700062,
+      16.5717545
+    ],
+    "max": [
+      -2.63435221,
+      8.643152,
+      17.7282448
+    ]
+  },
+  {
+    "name": "Decor - boot-rain-dirty-a",
+    "id": 1502030,
+    "parent": "02 - Accessible landing sitting and coat bay",
+    "min": [
+      -3.72000074,
+      6.327,
+      17.8416
+    ],
+    "max": [
+      -3.38000059,
+      6.80571032,
+      18.0384
+    ]
+  },
+  {
+    "name": "Decor - boot-rain-dirty-b",
+    "id": 1500490,
+    "parent": "02 - Accessible landing sitting and coat bay",
+    "min": [
+      -3.3550005,
+      6.327,
+      17.8510056
+    ],
+    "max": [
+      -3.02500057,
+      6.80087233,
+      17.9689941
+    ]
+  }
+]

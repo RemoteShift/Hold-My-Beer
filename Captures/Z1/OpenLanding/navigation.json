@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Charger 1",
+    "ok": true,
+    "status": "PathComplete"
+  },
+  {
+    "name": "Charger 2",
+    "ok": true,
+    "status": "PathComplete"
+  },
+  {
+    "name": "Chair Thrower 2",
+    "ok": true,
+    "status": "PathComplete"
+  },
+  {
+    "name": "Chair Thrower 1",
+    "ok": true,
+    "status": "PathComplete"
+  },
+  {
+    "name": "Haymaker 1",
+    "ok": true,
+    "status": "PathComplete"
+  },
+  {
+    "name": "Powder Keg 1",
+    "ok": true,
+    "status": "PathComplete"
+  },
+  {
+    "name": "Powder Keg 2",
+    "ok": true,
+    "status": "PathComplete"
+  }
+]

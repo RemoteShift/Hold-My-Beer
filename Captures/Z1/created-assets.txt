@@ -1,0 +1,47 @@
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Assemblies/Z1 Gate Driven Saloon Doors.prefab
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Aged Brass.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Aged Iron.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Drink Rings and Scuffs.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Hammered Still Copper.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Pooled Candle Wax.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Roof Board Oak.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Specials Chalkboard.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Warm Horizontal Timber.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Materials/Z1 Worn Deck Oak.mat
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/06 - Local wear, wax and unfinished meals Z1 Drink Rings and Scuffs.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/06 - Local wear, wax and unfinished meals Z1 Pooled Candle Wax.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/07 - Z1 to Z2 saloon door presentation Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Decorative copper still - no refill or interaction behaviour Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Decorative copper still - no refill or interaction behaviour Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Decorative copper still - no refill or interaction behaviour Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Decorative copper still - no refill or interaction behaviour Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Framed gable ends above existing walls Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Framed gable ends above existing walls Z1 Roof Board Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Green Well upper lounge Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Green Well upper lounge Z1 Specials Chalkboard.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Load bearing wall posts Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Load bearing wall posts Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Load bearing wall posts Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Oak panels, chair rails and bearing plates Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Oak panels, chair rails and bearing plates Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Purpose made chandelier suspension points Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Purpose made chandelier suspension points Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Recipe board architectural alcove - clear approach Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Recipe board architectural alcove - clear approach Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Recipe board architectural alcove - clear approach Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Recipe board architectural alcove - clear approach Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Ridge, paired purlins and wall plates Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Stair opening finish - existing rails retained Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Stair opening finish - existing rails retained Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Stair opening finish - existing rails retained Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Two sloping oak board planes with staggered seams Z1 Roof Board Oak.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Walnut principal rafters, tie beams, king posts and fitted braces Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Walnut principal rafters, tie beams, king posts and fitted braces Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Walnut principal rafters, tie beams, king posts and fitted braces Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Ceiling Cutout Visual Shell.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Condensing Copper Coil.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Existing Deck Surface Finish.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Horizontal Timber Wall Skin.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Low Poly Copper Boiler.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Oak Wainscot Skin.asset
+Assets/_Testing/Art/Level 2/Z1 Landing Lounge/Meshes/Z1 Swan Neck Copper Pipe.asset

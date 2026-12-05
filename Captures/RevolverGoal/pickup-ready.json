@@ -1,0 +1,13 @@
+{
+  "startedThrough": "Unity MCP manage_editor play",
+  "startFrame": 5842,
+  "frame": 5997,
+  "lockedBeforeClearance": true,
+  "clearedThroughOriginalRoomProgression": true,
+  "notCompletedBeforePickup": true,
+  "aimHitsOriginalPickup": true,
+  "goalTextVisible": false,
+  "revolverVisible": true,
+  "glockVisible": false,
+  "readyForNormalInteract": true
+}

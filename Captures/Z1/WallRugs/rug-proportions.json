@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Z1 Rust Stepped Diamond Landing Runner",
+    "width": 1.84000063,
+    "length": 6.5,
+    "pixels": [
+      353,
+      1248
+    ],
+    "texelAspectError": 0.000792914245,
+    "minY": 6.33,
+    "axesDot": -1.783853E-07
+  },
+  {
+    "name": "Z1 Indigo Lattice Sitting Rug",
+    "width": 1.80000162,
+    "length": 4.25000143,
+    "pixels": [
+      346,
+      816
+    ],
+    "texelAspectError": 0.00115684269,
+    "minY": 6.33,
+    "axesDot": 5.05069067E-07
+  },
+  {
+    "name": "Z1 Olive Stripe Settle Flatweave",
+    "width": 0.8299999,
+    "length": 3.39999986,
+    "pixels": [
+      159,
+      653
+    ],
+    "texelAspectError": 0.00256457319,
+    "minY": 6.329,
+    "axesDot": 0.0
+  },
+  {
+    "name": "Z2 Oxblood Octagonal Piano Rug",
+    "width": 2.70000267,
+    "length": 3.85000038,
+    "pixels": [
+      518,
+      739
+    ],
+    "texelAspectError": 0.0005020672,
+    "minY": 6.329,
+    "axesDot": 1.45010563E-06
+  },
+  {
+    "name": "Z2 Blue Green Cross Woven Runner",
+    "width": 1.60000229,
+    "length": 4.400001,
+    "pixels": [
+      307,
+      845
+    ],
+    "texelAspectError": 0.000888765,
+    "minY": 6.329,
+    "axesDot": 3.0523276E-07
+  }
+]

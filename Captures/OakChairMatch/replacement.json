@@ -1,0 +1,139 @@
+{
+  "source": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/05 - Furniture and Table Settings/First pair - the pulled-out chair is an existing gameplay prop/Decor - T4/T4 Chair 1",
+  "sourceScale": [
+    1.50000048,
+    1.5,
+    1.50000048
+  ],
+  "replaced": 7,
+  "chairs": [
+    {
+      "chair": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Oak Chair - Z3 Seat 01",
+      "position": [
+        -14.2991543,
+        6.33100033,
+        -8.641564
+      ],
+      "angle": [
+        0.0,
+        179.23436,
+        0.0
+      ],
+      "positionError": 0.0,
+      "rotationError": 0.0,
+      "floorError": 0.0,
+      "sourceMesh": "Assets/Plugins/polyperfect/Poly Universal Pack/- Meshes/Steampunk/chair-dining-simple-steampunk.fbx",
+      "material": "Assets/Plugins/polyperfect/Poly Universal Pack/- Materials/universal-a.mat"
+    },
+    {
+      "chair": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Oak Chair - Z3 Seat 02",
+      "position": [
+        -11.7409382,
+        6.33100033,
+        -11.0011377
+      ],
+      "angle": [
+        0.0,
+        268.9702,
+        0.0
+      ],
+      "positionError": 0.0,
+      "rotationError": 0.0,
+      "floorError": 0.0,
+      "sourceMesh": "Assets/Plugins/polyperfect/Poly Universal Pack/- Meshes/Steampunk/chair-dining-simple-steampunk.fbx",
+      "material": "Assets/Plugins/polyperfect/Poly Universal Pack/- Materials/universal-a.mat"
+    },
+    {
+      "chair": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/Eastern card game with pause-card hand/Oak Chair - Z3 Seat 03",
+      "position": [
+        -13.7959881,
+        6.33100033,
+        -12.9840479
+      ],
+      "angle": [
+        0.0,
+        343.8051,
+        0.0
+      ],
+      "positionError": 0.0,
+      "rotationError": 0.0,
+      "floorError": 0.0,
+      "sourceMesh": "Assets/Plugins/polyperfect/Poly Universal Pack/- Meshes/Steampunk/chair-dining-simple-steampunk.fbx",
+      "material": "Assets/Plugins/polyperfect/Poly Universal Pack/- Materials/universal-a.mat"
+    },
+    {
+      "chair": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Oak Chair - Z3 Seat 04",
+      "position": [
+        -36.8638229,
+        6.33100033,
+        -18.6011848
+      ],
+      "angle": [
+        0.0,
+        93.03071,
+        0.0
+      ],
+      "positionError": 0.0,
+      "rotationError": 0.0,
+      "floorError": 0.0,
+      "sourceMesh": "Assets/Plugins/polyperfect/Poly Universal Pack/- Meshes/Steampunk/chair-dining-simple-steampunk.fbx",
+      "material": "Assets/Plugins/polyperfect/Poly Universal Pack/- Materials/universal-a.mat"
+    },
+    {
+      "chair": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Oak Chair - Z3 Seat 05",
+      "position": [
+        -34.19732,
+        6.33100033,
+        -20.5931816
+      ],
+      "angle": [
+        0.0,
+        337.6954,
+        0.0
+      ],
+      "positionError": 0.0,
+      "rotationError": 0.0,
+      "floorError": 0.0,
+      "sourceMesh": "Assets/Plugins/polyperfect/Poly Universal Pack/- Meshes/Steampunk/chair-dining-simple-steampunk.fbx",
+      "material": "Assets/Plugins/polyperfect/Poly Universal Pack/- Materials/universal-a.mat"
+    },
+    {
+      "chair": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Card Games - Tables Seating and Pause-Card Keepsakes/South-west poker game with a recently vacated seat/Oak Chair - Z3 Seat 06",
+      "position": [
+        -32.3181953,
+        6.33100033,
+        -18.3959961
+      ],
+      "angle": [
+        0.0,
+        254.999939,
+        0.0
+      ],
+      "positionError": 0.0,
+      "rotationError": 0.0,
+      "floorError": 0.0,
+      "sourceMesh": "Assets/Plugins/polyperfect/Poly Universal Pack/- Meshes/Steampunk/chair-dining-simple-steampunk.fbx",
+      "material": "Assets/Plugins/polyperfect/Poly Universal Pack/- Materials/universal-a.mat"
+    },
+    {
+      "chair": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/05 - Furniture and Table Settings/Oak Chair - Z3 Seat 07",
+      "position": [
+        -37.0838242,
+        6.327,
+        -10.3507547
+      ],
+      "angle": [
+        0.0,
+        265.987976,
+        0.0
+      ],
+      "positionError": 0.0,
+      "rotationError": 0.0,
+      "floorError": 0.0,
+      "sourceMesh": "Assets/Plugins/polyperfect/Poly Universal Pack/- Meshes/Steampunk/chair-dining-simple-steampunk.fbx",
+      "material": "Assets/Plugins/polyperfect/Poly Universal Pack/- Materials/universal-a.mat"
+    }
+  ],
+  "unrelatedObjectChanges": [],
+  "gameplayComponentChanges": []
+}
