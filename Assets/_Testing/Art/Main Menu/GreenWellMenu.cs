@@ -39,12 +39,13 @@ public class GreenWellMenu : MonoBehaviour {
      if (chalkboardCamera != null) chalkboardCamera.Priority = 20;
      if (storyCamera != null) storyCamera.Priority = 10;
      storyStarted = false;
+     SetMenuInteraction(true);
      Cursor.lockState = CursorLockMode.None;
      Cursor.visible = true;
  }
 
  public void Audio() {
-     if (!audioMenu) return;
+     if (storyStarted || !audioMenu) return;
      if (audioMenu.sharedMenus) audioMenu.sharedMenus.OpenAudioFromMainMenu();
      else audioMenu.Open();
  }
@@ -52,7 +53,10 @@ public class GreenWellMenu : MonoBehaviour {
  public void NewGame()
  {
      if (storyStarted || (cameraBrain != null && cameraBrain.IsBlending)) return;
+     if ((audioMenu && (audioMenu.IsOpen || audioMenu.IsTransitioning)) ||
+         (receiptControls && (receiptControls.IsOpen || receiptControls.IsTransitioning))) return;
      storyStarted = true;
+     SetMenuInteraction(false);
      if (cutscenePath != null)
      {
          cutscenePath.PlayFrom(menuCamera);
@@ -66,10 +70,30 @@ public class GreenWellMenu : MonoBehaviour {
      }
  }
 
-public void Back(){if(receiptControls && receiptControls.IsOpen){receiptControls.Close();return;}controls.SetActive(false);quit.SetActive(false);options.SetActive(true);}
- public void Controls(){if(receiptControls){if(receiptControls.sharedMenus)receiptControls.sharedMenus.OpenControlsFromMainMenu();else receiptControls.Open();return;}options.SetActive(false);controls.SetActive(true);}
+ private void SetMenuInteraction(bool active)
+ {
+     SetPanelInteraction(options, active);
+     SetPanelInteraction(controls, active);
+     SetPanelInteraction(quit, active);
+ }
+
+ private static void SetPanelInteraction(GameObject panel, bool active)
+ {
+     if (!panel) return;
+     var group = panel.GetComponent<CanvasGroup>();
+     if (!group) group = panel.AddComponent<CanvasGroup>();
+     // Switching cameras alone leaves world-space UI accepting pointer and submit events.
+     group.interactable = group.blocksRaycasts = active;
+     if (!active && EventSystem.current && EventSystem.current.currentSelectedGameObject &&
+         EventSystem.current.currentSelectedGameObject.transform.IsChildOf(panel.transform))
+         EventSystem.current.SetSelectedGameObject(null);
+ }
+
+public void Back(){if(storyStarted)return;if(receiptControls && receiptControls.IsOpen){receiptControls.Close();return;}controls.SetActive(false);quit.SetActive(false);options.SetActive(true);}
+ public void Controls(){if(storyStarted)return;if(receiptControls){if(receiptControls.sharedMenus)receiptControls.sharedMenus.OpenControlsFromMainMenu();else receiptControls.Open();return;}options.SetActive(false);controls.SetActive(true);}
  public void ConfirmQuit(){Quit();}
  public void Quit(){
+ if (storyStarted) return;
  #if UNITY_EDITOR
  UnityEditor.EditorApplication.isPlaying=false;
  #else

@@ -48,6 +48,15 @@ public class CutsceneCameraPath : MonoBehaviour
 
     private bool atHome = true;
     private bool playing;
+    private static bool playedThisLaunch;
+
+    public bool IsPlaying => playing;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetPlaybackHistory()
+    {
+        playedThisLaunch = false;
+    }
 
     private void Awake()
     {
@@ -94,7 +103,7 @@ public class CutsceneCameraPath : MonoBehaviour
         }
     }
 
-    /// <summary>Starts (or restarts) the cutscene from wherever the game camera currently is.</summary>
+    /// <summary>Plays the opening once per app launch; later requests go straight to gameplay.</summary>
     public void Play()
     {
         BeginPlayback(null);
@@ -135,6 +144,13 @@ public class CutsceneCameraPath : MonoBehaviour
 
     private void BeginPlayback(Camera source)
     {
+        if (playing) return;
+        if (playedThisLaunch)
+        {
+            onFinished.Invoke();
+            return;
+        }
+
         if (director == null || director.playableAsset == null || gameCamera == null || brain == null)
         {
             Debug.LogWarning("[CutsceneCameraPath] The cutscene timeline or game camera isn't set up.", this);
@@ -163,6 +179,8 @@ public class CutsceneCameraPath : MonoBehaviour
         director.time = 0d;
         director.Play();
         playing = true;
+        // Count starting the story, even if it is skipped or the player returns to the menu.
+        playedThisLaunch = true;
     }
 
     private void PlaceStartView(Vector3 position, Quaternion rotation, float fieldOfView, float nearClip, float farClip)

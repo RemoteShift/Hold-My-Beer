@@ -12,6 +12,11 @@ public sealed class TimelineDialoguePresenter : DialoguePresenterBase
     [SerializeField] private CanvasGroup subtitlePanel;
     [SerializeField] private TMP_Text subtitleText;
     [SerializeField] private string startNode = "OpeningCutscene";
+    [SerializeField] private Vector2 subtitlePadding = new Vector2(40f, 24f);
+    [SerializeField, Min(0f)] private float minimumPanelHeight = 180f;
+
+    private float lastPanelWidth = -1f;
+    private string lastLayoutText;
 
     private int pendingAdvances;
     private int session;
@@ -93,11 +98,36 @@ public sealed class TimelineDialoguePresenter : DialoguePresenterBase
     {
         int lineSession = session;
         subtitleText.text = line.Text.Text;
+        UpdateSubtitleLayout();
         subtitlePanel.alpha = 1f;
         await YarnTask.WaitUntil(() => pendingAdvances > 0 || token.IsNextContentRequested || lineSession != session);
         if (lineSession != session || token.IsNextContentRequested) return;
         pendingAdvances--;
         HideSubtitle();
+    }
+
+    private void LateUpdate()
+    {
+        // Reflow a visible line if the window or canvas width changes during playback.
+        if (subtitlePanel && subtitlePanel.alpha > 0f) UpdateSubtitleLayout();
+    }
+
+    private void UpdateSubtitleLayout()
+    {
+        if (!subtitlePanel || !subtitleText) return;
+        var panelRect = (RectTransform)subtitlePanel.transform;
+        float width = panelRect.rect.width;
+        if (Mathf.Approximately(width, lastPanelWidth) && subtitleText.text == lastLayoutText) return;
+        lastPanelWidth = width;
+        lastLayoutText = subtitleText.text;
+
+        var textRect = subtitleText.rectTransform;
+        textRect.offsetMin = subtitlePadding;
+        textRect.offsetMax = -subtitlePadding;
+        float textWidth = Mathf.Max(1f, width - subtitlePadding.x * 2f);
+        float textHeight = subtitleText.GetPreferredValues(subtitleText.text, textWidth, Mathf.Infinity).y;
+        panelRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical,
+            Mathf.Max(minimumPanelHeight, Mathf.Ceil(textHeight) + subtitlePadding.y * 2f));
     }
 
     /// <summary>Hides the current line during a gap; the next advance still moves to the next line.</summary>

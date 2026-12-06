@@ -1,5 +1,12 @@
 # Tutorial prompts
 
+The tutorial runs until completed once per app launch. Completion is recorded after
+the player confirms the final **Tutorial Complete** card. Later retries and New Game
+starts skip the lessons and tutorial enemies, restore health and beer, and begin the
+real level. Returning to the menu before completion does not mark it complete.
+This history survives scene reloads but resets on a fresh app launch or Editor Play
+session; it is not saved to disk.
+
 Explanations, results, retry guidance and the final handover pause the game until a fresh **Enter** (or numpad Enter) press. There is no reading timeout. A held Enter cannot dismiss the next card; mouse clicks cannot dismiss explanations or spend beer while reading.
 
 The two lessons are labelled **1 / 2 — Stop the charge** and **2 / 2 — Turn the punch against them**. Short practice objectives remain visible until their condition completes. Beer/unbeer practice uses the normal PlayerAim range and obstruction checks: out of reach, gameplay slows to 35% so the player can reposition; in reach, time pauses to allow the parry. An enemy must actually be attacking before the beer exercise freezes. A footer explains which state is active.

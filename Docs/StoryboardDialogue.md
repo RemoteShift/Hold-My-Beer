@@ -6,6 +6,13 @@ The bound Audio Source uses the existing SFX setting, including mute. Its dedica
 `Assets/_Game/Audio/StoryboardVoice.mixer` adds **+2 dB** without changing the recordings.
 Music volume does not affect narration.
 
+The storyboard plays once per app launch. Starting it counts as that launch's viewing,
+including when the player skips it or returns to the menu partway through. Later
+New Game starts bypass it, including after scene reloads. A fresh app launch (or
+fresh Editor Play session) allows it again; no preference is saved to disk.
+**Press L To skip** appears in the top-right corner throughout playback and hides
+when the storyboard stops. `StoryboardSkip` controls this non-interactive hint.
+
 ## Author the subtitles
 
 1. Edit `Assets/_Game/Dialogue/OpeningCutscene.yarn`. Replace the placeholder lines
@@ -33,7 +40,7 @@ The runner does not auto-start, use keyboard advancement, pause the Timeline, or
 play another copy of the voice audio. Subtitles are visible only after the first
 signal in Play mode. Pausing/resuming retains the current line; stopping and
 replaying resets to the first line. Scrubbing backwards during playback is not a
-subtitle seek operation: restart the cutscene to replay the dialogue sequence.
+subtitle seek operation: start a fresh Play session to replay the dialogue sequence.
 Use sequential Yarn dialogue here; interactive choices need a separate options UI.
 
 ## Scene wiring
@@ -41,7 +48,8 @@ Use sequential Yarn dialogue here; interactive choices need a separate options U
 **Cutscene Timeline** contains the Playable Director, SFX Audio Source,
 Audio Volume Channel, Dialogue Runner, Timeline Dialogue Presenter, and Signal Receiver.
 Its child **Storyboard Subtitles** is a screen-space canvas with a bottom subtitle
-panel and TextMesh Pro label. Change its layout or font in the scene as needed.
+panel and TextMesh Pro label, plus the top-right **Storyboard Skip Prompt**.
+Change their layout or font in the scene as needed.
 Yarn Spinner is pinned to 3.3.2 in the package manifest and lock file.
 
 ## Verified
