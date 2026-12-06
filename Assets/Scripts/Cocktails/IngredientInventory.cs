@@ -16,6 +16,13 @@ public class IngredientInventory : MonoBehaviour
 
     public event Action OnChanged;
 
+    /// <summary>Discards practice rewards when handing the tutorial over to the real level.</summary>
+    public void Clear()
+    {
+        lifeEssence = water = sugar = gunpowder = 0;
+        OnChanged?.Invoke();
+    }
+
     public int GetCount(IngredientType type)
     {
         switch (type)

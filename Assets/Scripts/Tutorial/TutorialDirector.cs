@@ -167,6 +167,25 @@ public class TutorialDirector : MonoBehaviour
         }
 
         // The real fight starts fresh and for keeps
+        if (player)
+        {
+            // Cancel first: a reserved throw refunds ingredients, which must also be discarded.
+            var brewer = player.GetComponent<CocktailBrewer>();
+            if (brewer) brewer.Suspend();
+            var effects = player.GetComponent<PlayerCocktailEffects>();
+            if (effects) effects.Clear();
+            var ingredients = player.GetComponent<IngredientInventory>();
+            if (ingredients) ingredients.Clear();
+        }
+
+        // Uncollected tutorial drops must not refill the freshly cleared inventory.
+        foreach (var pickup in FindObjectsByType<IngredientPickup>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        {
+            if (pickup.gameObject.scene != gameObject.scene) continue;
+            pickup.gameObject.SetActive(false);
+            Destroy(pickup.gameObject);
+        }
+
         if (playerHealth)
         {
             playerHealth.CanDie = true;

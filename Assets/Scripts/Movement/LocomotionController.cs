@@ -19,6 +19,7 @@ public class LocomotionController : Singleton<LocomotionController>
     [SerializeField] public AudioClip walkSound;
 
     private bool walkLooping;
+    private AudioSource walkSource;
 
     #region Movement Settings
 
@@ -36,7 +37,28 @@ public class LocomotionController : Singleton<LocomotionController>
     
     private void Start()
     {
+        if (audioSource)
+        {
+            // Stopping footsteps must never cut off a jump, refill or push one-shot.
+            var footsteps = new GameObject("Footstep Audio");
+            footsteps.transform.SetParent(transform, false);
+            walkSource = footsteps.AddComponent<AudioSource>();
+            walkSource.playOnAwake = false;
+            walkSource.loop = true;
+            walkSource.clip = walkSound;
+            walkSource.outputAudioMixerGroup = audioSource.outputAudioMixerGroup;
+            walkSource.spatialBlend = audioSource.spatialBlend;
+            var channel = audioSource.GetComponent<AudioVolumeChannel>();
+            walkSource.volume = channel ? channel.AuthoredVolume : audioSource.volume;
+            footsteps.AddComponent<AudioVolumeChannel>().SetChannel(AudioVolumeChannel.Channel.Sfx);
+        }
         ReturnToDefaultState();
+    }
+
+    private void OnDisable()
+    {
+        if (walkSource) walkSource.Stop();
+        walkLooping = false;
     }
 
     private void Update()
@@ -92,21 +114,20 @@ public class LocomotionController : Singleton<LocomotionController>
 
     public void StartWalkAudio()
     {
-        if (walkLooping || !walkSound || !audioSource) return;
-        audioSource.clip = walkSound;
-        audioSource.loop = true;
-        audioSource.Play();
+        if (walkLooping || !walkSound || !walkSource) return;
+        walkSource.Play();
         walkLooping = true;
     }
 
     public void StopAudio(AudioClip clip = null)
     {
-        if (audioSource == null) return;
-        if (clip == null || (audioSource.clip == clip && walkLooping))
+        if (clip == null || clip == walkSound)
         {
-            audioSource.Stop();
+            if (walkSource) walkSource.Stop();
             walkLooping = false;
         }
+        if (audioSource && (clip == null || (clip != walkSound && audioSource.clip == clip)))
+            audioSource.Stop();
     }
     
     public void SwitchState(PlayerLocomState newState)

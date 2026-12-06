@@ -7,6 +7,11 @@ real level. Returning to the menu before completion does not mark it complete.
 This history survives scene reloads but resets on a fresh app launch or Editor Play
 session; it is not saved to disk.
 
+The handoff to Level 1 discards tutorial ingredients, cancels any reserved cocktail
+before clearing its refund, clears temporary drink effects, and removes uncollected
+tutorial drops. Health and ordinary beer are restored. Ingredients earned during
+the real levels still carry forward from Level 1 to Level 2.
+
 Explanations, results, retry guidance and the final handover pause the game until a fresh **Enter** (or numpad Enter) press. There is no reading timeout. A held Enter cannot dismiss the next card; mouse clicks cannot dismiss explanations or spend beer while reading.
 
 The two lessons are labelled **1 / 2 — Stop the charge** and **2 / 2 — Turn the punch against them**. Short practice objectives remain visible until their condition completes. Beer/unbeer practice uses the normal PlayerAim range and obstruction checks: out of reach, gameplay slows to 35% so the player can reposition; in reach, time pauses to allow the parry. An enemy must actually be attacking before the beer exercise freezes. A footer explains which state is active.
