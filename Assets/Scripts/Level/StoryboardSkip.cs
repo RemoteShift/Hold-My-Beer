@@ -2,31 +2,47 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 /// <summary>
-/// Testing shortcut: pressing the skip key while the opening storyboard plays jumps straight
-/// into gameplay. It isn't shown anywhere in the game.
+/// Shows the skip hint only during the opening storyboard and handles its shortcut.
 /// </summary>
 [RequireComponent(typeof(GameplayStarter))]
 public class StoryboardSkip : MonoBehaviour
 {
     [SerializeField] private Key skipKey = Key.L;
-    [Tooltip("The storyboard's camera. It's only switched on while the storyboard plays.")]
-    [SerializeField] private Camera storyboardCamera;
+    [SerializeField] private CutsceneCameraPath storyboard;
+    [SerializeField] private CanvasGroup skipPrompt;
 
     private GameplayStarter starter;
 
     private void Awake()
     {
         starter = GetComponent<GameplayStarter>();
+        SetPromptVisible(false);
     }
 
     private void Update()
     {
-        if (starter.HasStarted || !storyboardCamera || !storyboardCamera.enabled) return;
+        bool canSkip = !starter.HasStarted && storyboard && storyboard.IsPlaying;
+        SetPromptVisible(canSkip);
+        if (!canSkip) return;
 
         var keyboard = Keyboard.current;
         if (keyboard != null && keyboard[skipKey].wasPressedThisFrame)
         {
             starter.StartGameplay();
+            SetPromptVisible(false);
         }
+    }
+
+    private void OnDisable()
+    {
+        SetPromptVisible(false);
+    }
+
+    private void SetPromptVisible(bool visible)
+    {
+        if (!skipPrompt) return;
+        skipPrompt.alpha = visible ? 1f : 0f;
+        skipPrompt.interactable = false;
+        skipPrompt.blocksRaycasts = false;
     }
 }
