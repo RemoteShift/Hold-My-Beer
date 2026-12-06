@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using TMPro;
 using UnityEngine.EventSystems;
@@ -17,6 +18,8 @@ public class GreenWellMenu : MonoBehaviour {
  public CinemachineBrain cameraBrain;
  public CutsceneCameraPath cutscenePath;
  public PianoAudioMenu audioMenu;
+ [SerializeField] private AudioSource menuMusic;
+ [SerializeField] private float musicFadeDuration = 1.5f;
  private bool storyStarted;
 
  void Start()
@@ -42,6 +45,12 @@ public class GreenWellMenu : MonoBehaviour {
      SetMenuInteraction(true);
      Cursor.lockState = CursorLockMode.None;
      Cursor.visible = true;
+     if (menuMusic)
+     {
+         StopAllCoroutines();
+         menuMusic.volume = 1f;
+         if (!menuMusic.isPlaying) menuMusic.Play();
+     }
  }
 
  public void Audio() {
@@ -57,6 +66,7 @@ public class GreenWellMenu : MonoBehaviour {
          (receiptControls && (receiptControls.IsOpen || receiptControls.IsTransitioning))) return;
      storyStarted = true;
      SetMenuInteraction(false);
+     if (menuMusic && menuMusic.isPlaying) StartCoroutine(FadeOutMusic());
      if (cutscenePath != null)
      {
          cutscenePath.PlayFrom(menuCamera);
@@ -68,6 +78,19 @@ public class GreenWellMenu : MonoBehaviour {
          if (storyCamera != null) storyCamera.Priority = 20;
          if (chalkboardCamera != null) chalkboardCamera.Priority = 10;
      }
+ }
+
+ private IEnumerator FadeOutMusic()
+ {
+     float startVolume = menuMusic.volume;
+     float elapsed = 0f;
+     while (elapsed < musicFadeDuration)
+     {
+         elapsed += Time.deltaTime;
+         menuMusic.volume = Mathf.Lerp(startVolume, 0.15f, elapsed / musicFadeDuration);
+         yield return null;
+     }
+     menuMusic.volume = 0.15f;
  }
 
  private void SetMenuInteraction(bool active)
