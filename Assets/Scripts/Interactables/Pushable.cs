@@ -15,6 +15,14 @@ public class Pushable : MonoBehaviour
     private float distanceLeft;
     private float expectedStep;
     private bool restoreKinematic;
+
+    // Furniture that rests held still and weightless (tables) has no floor friction of its own.
+    // Once a blast frees it, it is braked here and put back to rest, or it would drift at a touch.
+    private const float SettleGraceSeconds = 0.25f;
+    private const float SettledSpeed = 0.05f;
+    private bool settleAfterRelease;
+    private float settleNotBefore;
+
     public float Weight => Mathf.Max(0.01f, body.mass);
     public bool IsSliding { get; private set; }
     public bool CanPush => isActiveAndEnabled && !IsSliding && furniture && !furniture.IsHeld;
@@ -45,6 +53,11 @@ public class Pushable : MonoBehaviour
     /// <summary>External throws, pickups and blasts take exclusive ownership of physics.</summary>
     public void ReleaseToPhysics()
     {
+        var heldStillAtRest = IsSliding ? restoreKinematic : body.isKinematic;
+        if (heldStillAtRest && !body.useGravity) settleAfterRelease = true;
+        // The blast's velocity only lands on the next physics step, so don't settle before it has
+        if (settleAfterRelease) settleNotBefore = Time.time + SettleGraceSeconds;
+
         IsSliding = false;
         distanceLeft = expectedStep = 0f;
         body.isKinematic = false;
@@ -52,7 +65,11 @@ public class Pushable : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (!IsSliding) return;
+        if (!IsSliding)
+        {
+            if (settleAfterRelease) SettleAfterRelease();
+            return;
+        }
         if (furniture.IsHeld) { IsSliding = false; return; }
         var displacement = body.position - lastPosition;
         displacement.y = 0f;
@@ -63,6 +80,25 @@ public class Pushable : MonoBehaviour
         var speed = SlideMotion.SpeedToStopWithin(distanceLeft, Mathf.Max(0.1f, slideDeceleration));
         furniture.SetSlideVelocity(slideDirection * speed + Vector3.up * body.linearVelocity.y);
         expectedStep = speed * Time.fixedDeltaTime;
+    }
+
+    private void SettleAfterRelease()
+    {
+        if (furniture.IsHeld) return;
+        // Something else already put it back to rest
+        if (body.isKinematic) { settleAfterRelease = false; return; }
+
+        var velocity = body.linearVelocity;
+        var flat = new Vector3(velocity.x, 0f, velocity.z);
+        var speed = flat.magnitude;
+        var braked = Mathf.Max(0f, speed - slideDeceleration * Time.fixedDeltaTime);
+        if (speed > 0f) body.linearVelocity = flat * (braked / speed) + Vector3.up * velocity.y;
+        if (braked > SettledSpeed || Time.time < settleNotBefore) return;
+
+        body.linearVelocity = Vector3.zero;
+        body.angularVelocity = Vector3.zero;
+        body.isKinematic = true;
+        settleAfterRelease = false;
     }
 
     private void OnCollisionEnter(Collision collision)
