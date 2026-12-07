@@ -5288,10 +5288,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: f31024249e91a9e4da31655f45a9e01a, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: 16b8e953289423341a6c6f39f60f0d39, type: 3}
+      objectReference: {fileID: 2800000, guid: 1a801a77f85a6ee4fa7c11ac64b22df8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8347,7 +8351,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 0.035, g: 0.025, b: 0.015, a: 0.8}
@@ -25040,10 +25044,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 2d1fe01610c7a554daad627ab6f37c4a, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: 9622421aa718d934d93871e21f0849aa, type: 3}
+      objectReference: {fileID: 2800000, guid: 6e1624dc297910a42bf9e758748c899d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -53680,10 +53688,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 32b7006e41d1bb14d8fa5017ef711681, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: fd69541472292ff43bf33fe43b85edd4, type: 3}
+      objectReference: {fileID: 2800000, guid: c2f4f0ad8e512d349aff47f44771358a, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -64420,10 +64432,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 36e85523edeed0d4a99cc55f043ed762, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: ea0417f26bb703a4c9916da5908bc5d6, type: 3}
+      objectReference: {fileID: 2800000, guid: 850139b681ca7fd499f2b163d01ed48f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -76878,10 +76894,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: d093c63bf323be34da403957b0eae527, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: 7ade292edac2ede41989d87ec6b1c1be, type: 3}
+      objectReference: {fileID: 2800000, guid: 858cc55be3c5c4d4294f5c31914b193d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -77564,7 +77584,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
-  m_AdditionalShaderChannelsFlag: 0
+  m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 100
@@ -90295,10 +90315,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: b8294f2deed7fa7449b89544c5ddbcdb, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: 84418daed3431984794a83bc5d8e6770, type: 3}
+      objectReference: {fileID: 2800000, guid: 73505860b4508c5479e35b5efc82847a, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -109071,10 +109095,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 5dd76d4a336d82c4f83461b00f887463, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: 1b1b7c58e6e2f3d4785efde648559b98, type: 3}
+      objectReference: {fileID: 2800000, guid: 51ae6ae028ed5fd42924fb37540ede32, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -122674,10 +122702,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: e77e8dd2edec6114cbd90b099d8185fc, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: 4c9800bb5933a2b4994edadec1cc026b, type: 3}
+      objectReference: {fileID: 2800000, guid: 816277024ef8b6041ae6fda6c326101b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -148138,11 +148170,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1414676989}
   m_CullTransparentMesh: 1
---- !u!1 &1414884288 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 810093771547003986, guid: a2d22332180f1d23e83167ea7a4e6c80, type: 3}
-  m_PrefabInstance: {fileID: 5408839468863862159}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1416898992
 GameObject:
   m_ObjectHideFlags: 0
@@ -155058,10 +155085,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 41fbb8fcf50f03349882168c075841f5, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: 06730a7550c3d3a4ca51b67c01a9e677, type: 3}
+      objectReference: {fileID: 2800000, guid: 8a1838c47b1a507479f6332fb90d0dca, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -170445,7 +170476,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -170464,7 +170495,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4292800757
   m_fontColor: {r: 0.96, g: 0.94, b: 0.87, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -170477,7 +170508,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -175901,10 +175932,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 076b1d6a6bf6499439e9d45dde18e071, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: e4e790e0858a8604f858a79625abafbe, type: 3}
+      objectReference: {fileID: 2800000, guid: cbc6b171e44c4314391e79901d4adef4, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -191196,10 +191231,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: ff746fdb2e846464e9226485345537dd, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: 344b2d1bb7ed2ce418611a2b0bfa7c82, type: 3}
+      objectReference: {fileID: 2800000, guid: a82334f1e61eeed4d81d5355b2537099, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -215008,10 +215047,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutsceneFrame1 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7495971366329491751, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: a6a9c7c89c8e6b04c91911f2db8c1218, type: 2}
     - target: {fileID: 8953579602876581371, guid: 67465d10fcf66ef4db33bc7f42dd69cb, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 2800000, guid: 2c4fe7f5ca09e46468fe8b5648773bc3, type: 3}
+      objectReference: {fileID: 2800000, guid: 0a75325d8d01f3f48ac30770496fd5ad, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
