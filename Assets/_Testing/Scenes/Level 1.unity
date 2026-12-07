@@ -44681,7 +44681,7 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 0.387
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -50084,6 +50084,7 @@ MonoBehaviour:
   bannerText: {fileID: 1555603781}
   hint: {fileID: 1552816453}
   hintText: {fileID: 1942999028}
+  cardSound: {fileID: 8300000, guid: 6e33ddb37488d2d4192b1d657d3ee8e6, type: 3}
   positioningTimeScale: 0.35
   speedUpSeconds: 0.2
 --- !u!4 &475594481
@@ -85328,7 +85329,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 1e1e4380045132f4c85bc014adaeaaf1, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.5
   m_Pitch: 1
   Loop: 1
   Mute: 0

@@ -69,6 +69,7 @@ public class GreenWellMenu : MonoBehaviour {
      if (menuMusic && menuMusic.isPlaying) StartCoroutine(FadeOutMusic());
      if (cutscenePath != null)
      {
+         cutscenePath.onFinished.AddListener(StopMenuMusicOnce);
          cutscenePath.PlayFrom(menuCamera);
          SetCameraActive(menuCamera, false);
      }
@@ -78,6 +79,13 @@ public class GreenWellMenu : MonoBehaviour {
          if (storyCamera != null) storyCamera.Priority = 20;
          if (chalkboardCamera != null) chalkboardCamera.Priority = 10;
      }
+ }
+
+ private void StopMenuMusicOnce()
+ {
+     cutscenePath.onFinished.RemoveListener(StopMenuMusicOnce);
+     StopAllCoroutines();
+     if (menuMusic) menuMusic.Stop();
  }
 
  private IEnumerator FadeOutMusic()

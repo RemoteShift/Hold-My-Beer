@@ -20,7 +20,15 @@
       "Bash(git restore:*)",
       "Bash(cat \"Assets/_Game/Animations/Powder Keg/\"*.fbx.meta)",
       "Bash(grep -n \"--- !u\\\\|m_Name:\\\\|AudioSource\\\\|GameOverController\" /c/Users/noore/dev/hmb/Assets/Scripts/Level/GameOverController.cs)",
-      "Bash(find:*)"
+      "Bash(find:*)",
+      "Bash(grep -E \"moveSpeed|turnSpeed|detectRange|stunDuration|fullBeerFreezeSeconds\" \"C:\\\\Users\\\\noore\\\\dev\\\\hmb/Assets/_Game/Prefabs/Enemies\"/*.prefab)",
+      "Bash(grep mass::*)",
+      "Bash(grep -i \"\\\\.cs$\")",
+      "Bash(grep -B 20 \"--- !u!82 &119078319\" \"/c/Users/noore/dev/hmb/Assets/_Testing/Scenes/Level 1.unity\")",
+      "Bash(grep -B 20 \"--- !u!82 &422187770\" \"/c/Users/noore/dev/hmb/Assets/_Testing/Scenes/Level 1.unity\")",
+      "Bash(grep -B 20 \"--- !u!82 &806231099\" \"/c/Users/noore/dev/hmb/Assets/_Testing/Scenes/Level 1.unity\")",
+      "Bash(grep:*)",
+      "Bash(git checkout:*)"
     ]
   }
 }

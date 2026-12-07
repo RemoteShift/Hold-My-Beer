@@ -12,6 +12,8 @@ public class TutorialPrompter : MonoBehaviour
     [SerializeField] private TMP_Text bannerText;
     [SerializeField] private GameObject hint;
     [SerializeField] private TMP_Text hintText;
+    [Header("Audio")]
+    [SerializeField] private AudioClip cardSound;
     [Header("Practice pacing")]
     [Tooltip("Game speed while moving into reach during a beer/unbeer exercise.")]
     [SerializeField, Range(0.1f, 1f)] private float positioningTimeScale = 0.35f;
@@ -28,6 +30,7 @@ public class TutorialPrompter : MonoBehaviour
     private InputHandler.PromptAction bannerAction;
     private InputHandler.PromptAction hintAction;
     private float hiddenAt;
+    private AudioSource cardSoundSource;
     public bool IsFrozen { get; private set; }
     public bool IsReading { get; private set; }
     public bool IsShowing => banner && banner.activeSelf;
@@ -36,6 +39,9 @@ public class TutorialPrompter : MonoBehaviour
     private void Awake()
     {
         normalFixedDeltaTime = Time.fixedDeltaTime;
+        cardSoundSource = gameObject.AddComponent<AudioSource>();
+        cardSoundSource.spatialBlend = 0f;
+        cardSoundSource.playOnAwake = false;
         ConfigureBanner();
         Hide();
         HideHint();
@@ -124,7 +130,9 @@ public class TutorialPrompter : MonoBehaviour
         }
         bannerAction = action;
         RefreshText(bannerText, bannerTemplate, bannerAction);
+        bool wasShowing = IsShowing;
         if (banner) banner.SetActive(true);
+        if (!wasShowing && cardSound) cardSoundSource.PlayOneShot(cardSound);
     }
 
     private void LateUpdate()
@@ -156,7 +164,9 @@ public class TutorialPrompter : MonoBehaviour
         hintTemplate = text;
         hintAction = action;
         RefreshText(hintText, hintTemplate, hintAction);
+        bool wasHintShowing = hint && hint.activeSelf;
         if (hint) hint.SetActive(true);
+        if (!wasHintShowing && cardSound) cardSoundSource.PlayOneShot(cardSound);
     }
     public void HideHint() { if (hint) hint.SetActive(false); }
 
