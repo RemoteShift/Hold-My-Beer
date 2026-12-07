@@ -64,12 +64,20 @@ public class CameraLook : Singleton<CameraLook>
         pitch = targetPitch;
         
         lookInput = Vector2.zero;
-        
-        if (yawPivot)
-            yawPivot.localRotation = Quaternion.Euler(0f, yaw, 0f);
-        
-        if (pitchPivot)
-            pitchPivot.localRotation = Quaternion.Euler(pitch, 0f, 0f);
+
+        ApplyRotation();
+    }
+
+    /// <summary>
+    /// Writes the current look onto the pivots straight away. The yaw pivot is the player's Rigidbody,
+    /// and physics interpolation rewinds its rotation at the start of every frame. Anything that reads
+    /// the camera before this script's Update, such as a click handled by the InputHandler, would
+    /// otherwise aim along a stale direction, so it calls this first.
+    /// </summary>
+    public void ApplyRotation()
+    {
+        if (yawPivot) yawPivot.localRotation = Quaternion.Euler(0f, yaw, 0f);
+        if (pitchPivot) pitchPivot.localRotation = Quaternion.Euler(pitch, 0f, 0f);
     }
 
     // Update your handler signature to accept a device flag (or check InputSystem directly)
@@ -105,7 +113,6 @@ public class CameraLook : Singleton<CameraLook>
 
         pitch = Mathf.Clamp(pitch, -90f, 90f);
 
-        yawPivot.localRotation = Quaternion.Euler(0f, yaw, 0f);
-        pitchPivot.localRotation = Quaternion.Euler(pitch, 0f, 0f);
+        ApplyRotation();
     }
 }

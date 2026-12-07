@@ -90,6 +90,9 @@ public class InputHandler : Singleton<InputHandler>
     private void Update()
     {
         if (PauseInput) { moveInput = Vector2.zero; JumpPressed = false; return; }
+        // Everything below aims with the camera: beers, pushes and cocktail throws. CameraLook only
+        // re-applies the look after this script has run, so put it back before any of them read it.
+        if (CameraLook.TryGetInstance(out var look) && look.canLook) look.ApplyRotation();
         moveInput = MoveInput.action.ReadValue<Vector2>();
         if (PlayerParryFeedback.IsPlayerFrozen)
         {
