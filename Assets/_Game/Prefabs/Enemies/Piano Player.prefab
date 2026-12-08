@@ -981,10 +981,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 1.36
+  m_Radius: 0.6596434
+  m_Height: 1.9339952
   m_Direction: 1
-  m_Center: {x: 0, y: 0.32, z: 0}
+  m_Center: {x: 0, y: -0.15431976, z: 0}
 --- !u!54 &7050051760916808855
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1068,6 +1068,7 @@ MonoBehaviour:
   leaveSpeedMultiplier: 1.5
   leavingColor: {r: 0.55, g: 0.85, b: 0.55, a: 1}
   repathInterval: 0.15
+  Animator: {fileID: 0}
   musicRadius: 20
   moveSpeedBuff:
     enabled: 1
@@ -1096,7 +1097,6 @@ MonoBehaviour:
   music: {fileID: 2059806223497863954}
   leftHand: {fileID: 0}
   rightHand: {fileID: 0}
-  Animator: {fileID: 0}
 --- !u!82 &2059806223497863954
 AudioSource:
   m_ObjectHideFlags: 0

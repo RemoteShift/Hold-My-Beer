@@ -357720,6 +357720,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0.31818175
       objectReference: {fileID: 0}
+    - target: {fileID: 8108618547602867008, guid: bd5f68d3f501688648bda07e988bf71c, type: 3}
+      propertyPath: explosionRadius
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 8423877057125705987, guid: bd5f68d3f501688648bda07e988bf71c, type: 3}
       propertyPath: m_SizeDelta.x
       value: 238
