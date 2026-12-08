@@ -48,7 +48,7 @@ public class GreenWellMenu : MonoBehaviour {
      if (menuMusic)
      {
          StopAllCoroutines();
-         menuMusic.volume = 1f;
+         AudioVolumeChannel.Ensure(menuMusic, AudioVolumeChannel.Channel.Music).SetPlaybackGain(1f);
          if (!menuMusic.isPlaying) menuMusic.Play();
      }
  }
@@ -90,15 +90,16 @@ public class GreenWellMenu : MonoBehaviour {
 
  private IEnumerator FadeOutMusic()
  {
-     float startVolume = menuMusic.volume;
+     var channel = AudioVolumeChannel.Ensure(menuMusic, AudioVolumeChannel.Channel.Music);
+     float startVolume = channel.PlaybackGain;
      float elapsed = 0f;
      while (elapsed < musicFadeDuration)
      {
          elapsed += Time.deltaTime;
-         menuMusic.volume = Mathf.Lerp(startVolume, 0.15f, elapsed / musicFadeDuration);
+         channel.SetPlaybackGain(Mathf.Lerp(startVolume, 0.5f, elapsed / musicFadeDuration));
          yield return null;
      }
-     menuMusic.volume = 0.15f;
+     channel.SetPlaybackGain(0.5f);
  }
 
  private void SetMenuInteraction(bool active)

@@ -82,7 +82,8 @@ public static class EnemyRosterBuilder
         pianist.music = pianist.gameObject.AddComponent<AudioSource>();
         pianist.music.clip = AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/_Game/Audio/PianoLoop.wav");
         pianist.music.loop = true; pianist.music.playOnAwake = false; pianist.music.spatialBlend = 1f;
-        pianist.music.maxDistance = pianist.musicRadius * 1.5f; pianist.music.volume = 0.5f;
+        pianist.music.maxDistance = pianist.musicRadius * 1.5f; pianist.music.volume = 1f;
+        pianist.gameObject.AddComponent<AudioVolumeChannel>().channel = AudioVolumeChannel.Channel.Music;
         Save(pianist.gameObject, Folder + "Piano Player.prefab");
         AssetDatabase.SaveAssets();
         Debug.Log("Built all four enemy prefabs and shared combat furniture.");

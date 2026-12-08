@@ -39,9 +39,12 @@ public class TutorialPrompter : MonoBehaviour
     private void Awake()
     {
         normalFixedDeltaTime = Time.fixedDeltaTime;
-        cardSoundSource = gameObject.AddComponent<AudioSource>();
+        var audioObject = new GameObject("Tutorial SFX");
+        audioObject.transform.SetParent(transform, false);
+        cardSoundSource = audioObject.AddComponent<AudioSource>();
         cardSoundSource.spatialBlend = 0f;
         cardSoundSource.playOnAwake = false;
+        AudioVolumeChannel.Ensure(cardSoundSource, AudioVolumeChannel.Channel.Sfx);
         ConfigureBanner();
         Hide();
         HideHint();

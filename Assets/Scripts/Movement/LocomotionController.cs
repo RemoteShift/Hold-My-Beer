@@ -36,6 +36,7 @@ public class LocomotionController : Singleton<LocomotionController>
     
     private void Start()
     {
+        AudioVolumeChannel.Ensure(audioSource, AudioVolumeChannel.Channel.Sfx);
         ReturnToDefaultState();
     }
 

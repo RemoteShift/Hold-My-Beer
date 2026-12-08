@@ -209,12 +209,12 @@ public class BottleResultsScreen : MonoBehaviour
                 int n = Mathf.FloorToInt(targets[row] * (1 - Mathf.Pow(1 - p, 3)));
                 SetValue(row, n);
                 if (n != previous && Time.unscaledTime - lastTick > .045f)
-                { Play(tick, .12f, .95f + row * .09f + p * .12f); lastTick = Time.unscaledTime; }
+                { Play(tick, .95f + row * .09f + p * .12f); lastTick = Time.unscaledTime; }
                 previous = n;
                 yield return null;
             }
             SetValue(row, Mathf.FloorToInt(targets[row]));
-            Play(land, .22f, 1f + row * .07f);
+            Play(land, 1f + row * .07f);
             for (float t = 0; t < .17f; t += Step)
             { values[row].rectTransform.localScale = Vector3.one * (1f + .17f * Mathf.Sin(t / .17f * Mathf.PI)); yield return null; }
             values[row].rectTransform.localScale = Vector3.one;
@@ -224,7 +224,7 @@ public class BottleResultsScreen : MonoBehaviour
         Vector2[] boxes = { new Vector2(362, 861), new Vector2(849, 861), new Vector2(362, 929), new Vector2(849, 929) };
         stamp.anchoredPosition = new Vector2(boxes[CurrentGrade].x, -boxes[CurrentGrade].y);
         stamp.gameObject.SetActive(true);
-        Play(stampSound, .4f, 1f);
+        Play(stampSound, 1f);
         for (float t = 0; t < .3f; t += Step)
         {
             float p = t / .3f;
@@ -429,9 +429,31 @@ public class BottleResultsScreen : MonoBehaviour
             float t = (float)i / rate, envelope = Mathf.Pow(1f - (float)i / samples.Length, 2);
             samples[i] = (Mathf.Sin(t * frequency * Mathf.PI * 2) + .22f * Mathf.Sin(t * frequency * Mathf.PI * 4)) * envelope * .45f;
         }
+        // Match the baked SFX reference: -24 dBFS RMS over active 50ms windows.
+        int window = Mathf.RoundToInt(rate * .05f);
+        var powers = new System.Collections.Generic.List<double>();
+        double loudest = 0;
+        for (int start = 0; start < samples.Length; start += window)
+        {
+            int end = Mathf.Min(start + window, samples.Length);
+            double power = 0;
+            for (int i = start; i < end; i++) power += samples[i] * samples[i];
+            power /= end - start;
+            powers.Add(power);
+            loudest = System.Math.Max(loudest, power);
+        }
+        double total = 0;
+        int active = 0;
+        foreach (double power in powers)
+            if (power >= loudest * .0001) { total += power; active++; }
+        if (total > 0)
+        {
+            float gain = (float)(System.Math.Pow(10, -24.0 / 20) / System.Math.Sqrt(total / active));
+            for (int i = 0; i < samples.Length; i++) samples[i] *= gain;
+        }
         var clip = AudioClip.Create(clipName, samples.Length, 1, rate, false); clip.SetData(samples, 0); return clip;
     }
-    private void Play(AudioClip clip, float volume, float pitch) { sound.pitch = pitch; sound.PlayOneShot(clip, volume); }
+    private void Play(AudioClip clip, float pitch) { sound.pitch = pitch; sound.PlayOneShot(clip); }
     private void ResizeView()
     {
         int width = Mathf.Max(1, Screen.width), height = Mathf.Max(1, Screen.height);

@@ -16,7 +16,6 @@ public class GameOverController : MonoBehaviour
 
     [Tooltip("Plays after the game freezes. Must ignore the listener pause to be heard.")]
     [SerializeField] private AudioSource gameOverMusic;
-    [SerializeField, Range(0f, 1f)] private float gameOverMusicVolume = 0.4f;
 
     public bool IsGameOver { get; private set; }
 
@@ -59,7 +58,7 @@ public class GameOverController : MonoBehaviour
 
         FreezeGame();
         onGameOver.Invoke();
-        if (gameOverMusic) { gameOverMusic.ignoreListenerPause = true; gameOverMusic.volume = gameOverMusicVolume; gameOverMusic.Play(); }
+        if (gameOverMusic) { gameOverMusic.ignoreListenerPause = true; AudioVolumeChannel.Ensure(gameOverMusic, AudioVolumeChannel.Channel.Music).SetPlaybackGain(1f); gameOverMusic.Play(); }
     }
 
     public void StopMusic()

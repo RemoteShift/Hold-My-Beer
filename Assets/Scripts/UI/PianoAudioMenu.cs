@@ -173,9 +173,6 @@ public sealed class PianoAudioMenu : MonoBehaviour
             sfxPreview.ignoreListenerPause = true;
             sfxPreview.spatialBlend = 0f;
             sfxPreview.clip = player.jumpSound;
-            // Match the sound's normal in-game level before applying the SFX setting.
-            var playerChannel = player.audioSource ? player.audioSource.GetComponent<AudioVolumeChannel>() : null;
-            sfxPreview.volume = playerChannel ? playerChannel.AuthoredVolume : 1f;
             previewObject.AddComponent<AudioVolumeChannel>().SetChannel(AudioVolumeChannel.Channel.Sfx);
         }
         // Dragging updates the playing sample's volume immediately without layering sounds.

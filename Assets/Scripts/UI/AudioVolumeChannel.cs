@@ -1,15 +1,15 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-/// <summary>Applies saved audio levels while preserving each source's authored mix.</summary>
+/// <summary>Applies saved category levels to normalized clips, independently of playback fades.</summary>
 [DisallowMultipleComponent, RequireComponent(typeof(AudioSource))]
 public sealed class AudioVolumeChannel : MonoBehaviour
 {
     public enum Channel { Music, Sfx }
     public Channel channel;
     private AudioSource source;
-    private float authoredVolume;
-    public float AuthoredVolume => authoredVolume;
+    private float playbackGain = 1f;
+    public float PlaybackGain => playbackGain;
     private static readonly HashSet<AudioVolumeChannel> Sources = new HashSet<AudioVolumeChannel>();
     public static float MusicVolume => PlayerPrefs.GetFloat("Audio.MusicVolume", 1f);
     public static float SfxVolume => PlayerPrefs.GetFloat("Audio.SfxVolume", 1f);
@@ -17,7 +17,7 @@ public sealed class AudioVolumeChannel : MonoBehaviour
     private void Awake()
     {
         source = GetComponent<AudioSource>();
-        authoredVolume = source.volume;
+        // Clip levels are baked; legacy source volumes must not undo normalization.
     }
 
     private void OnEnable()
@@ -34,9 +34,24 @@ public sealed class AudioVolumeChannel : MonoBehaviour
         Apply();
     }
 
+    public static AudioVolumeChannel Ensure(AudioSource audio, Channel category)
+    {
+        if (!audio) return null;
+        var control = audio.GetComponent<AudioVolumeChannel>();
+        if (!control) control = audio.gameObject.AddComponent<AudioVolumeChannel>();
+        control.SetChannel(category);
+        return control;
+    }
+
+    public void SetPlaybackGain(float value)
+    {
+        playbackGain = Mathf.Clamp01(value);
+        Apply();
+    }
+
     private void Apply()
     {
-        if (source) source.volume = authoredVolume * (channel == Channel.Music ? MusicVolume : SfxVolume);
+        if (source) source.volume = playbackGain * (channel == Channel.Music ? MusicVolume : SfxVolume);
     }
 
     public static void SetMusicVolume(float value) { SetVolume("Audio.MusicVolume", value); }
