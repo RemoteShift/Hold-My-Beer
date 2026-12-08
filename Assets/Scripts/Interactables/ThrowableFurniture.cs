@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.AI;
 
 /// <summary>Furniture is armed by a throw/shove/blast, and disarmed by any non-damageable collision.</summary>
 [RequireComponent(typeof(Rigidbody))]
@@ -27,6 +28,9 @@ public class ThrowableFurniture : MonoBehaviour
     private readonly HashSet<IDamageable> hitTargets = new HashSet<IDamageable>();
     private Collider[] colliders;
     private bool[] colliderEnabled;
+    // A held item must not block navigation: its obstacle would sit on top of whoever carries it.
+    private NavMeshObstacle[] obstacles;
+    private bool[] obstacleEnabled;
     private float graceUntil;
     private EnemyBrain thrower;
     private float speedBeforePhysics;
@@ -44,6 +48,8 @@ public class ThrowableFurniture : MonoBehaviour
         Body = GetComponent<Rigidbody>();
         colliders = GetComponentsInChildren<Collider>();
         colliderEnabled = new bool[colliders.Length];
+        obstacles = GetComponentsInChildren<NavMeshObstacle>();
+        obstacleEnabled = new bool[obstacles.Length];
     }
 
     /// <summary>Measure reach to the actual prop, not an arbitrary model/root pivot.</summary>
@@ -97,6 +103,8 @@ public class ThrowableFurniture : MonoBehaviour
         heldLocalRotation = transform.localRotation;
         for (var i = 0; i < colliders.Length; i++)
         { colliderEnabled[i] = colliders[i].enabled; colliders[i].enabled = false; }
+        for (var i = 0; i < obstacles.Length; i++)
+        { obstacleEnabled[i] = obstacles[i].enabled; obstacles[i].enabled = false; }
         SnapHeldPose();
         hitTargets.Clear();
         return true;
@@ -124,6 +132,7 @@ public class ThrowableFurniture : MonoBehaviour
         Body.isKinematic = false;
         Body.interpolation = freeInterpolation;
         for (var i = 0; i < colliders.Length; i++) colliders[i].enabled = colliderEnabled[i];
+        for (var i = 0; i < obstacles.Length; i++) obstacles[i].enabled = obstacleEnabled[i];
         Body.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
         pendingVelocityChange = Vector3.zero;
         Body.linearVelocity = velocity;

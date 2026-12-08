@@ -93,6 +93,16 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         invulnerableUntil = 0f;
     }
 
+    /// <summary>Restores health, never above the maximum. Does nothing for a dead player.</summary>
+    public void Heal(float amount)
+    {
+        if (IsDead || amount <= 0f || float.IsNaN(amount)) return;
+
+        RefreshMusicHealth();
+        currentHealth = Mathf.Min(MaxHealth, currentHealth + amount);
+        OnHealthChanged?.Invoke(currentHealth, MaxHealth);
+    }
+
     public void RestoreFullHealth()
     {
         currentHealth = MaxHealth;

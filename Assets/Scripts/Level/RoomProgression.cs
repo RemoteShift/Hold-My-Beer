@@ -17,6 +17,8 @@ public sealed class RoomProgression : MonoBehaviour
     public Room[] rooms;
     public LevelManager level;
     public Transform finalExit;
+    [Tooltip("Share of the player's maximum health given back each time a room is finished.")]
+    [Range(0f, 1f)] public float healthRestoredPerRoom = 0.5f;
     public int CurrentRoom { get; private set; }
     public bool EnemiesCleared { get; private set; }
 
@@ -42,6 +44,7 @@ public sealed class RoomProgression : MonoBehaviour
         {
             current.open = true;
             if (current.exitDoor) current.exitDoor.SetActive(false);
+            RestorePlayerHealth();
         }
         if (CurrentRoom < rooms.Length - 1)
         {
@@ -61,6 +64,18 @@ public sealed class RoomProgression : MonoBehaviour
         if (remaining == 1 && finalExit)
             last.LeaveThrough(finalExit.position);
         EnemiesCleared = remaining == 0;
+        if (EnemiesCleared)
+        {
+            var hud = FindFirstObjectByType<BeerHud>(FindObjectsInactive.Include);
+            if (hud) hud.ShowDarleneObjective(this);
+        }
+    }
+
+    // The reward for finishing a room: a top-up before the next one
+    private void RestorePlayerHealth()
+    {
+        if (healthRestoredPerRoom <= 0f || !LocomotionController.TryGetInstance(out var player)) return;
+        if (player.TryGetComponent(out PlayerHealth health)) health.Heal(health.MaxHealth * healthRestoredPerRoom);
     }
 
     public bool ClaimDarlene()

@@ -18,6 +18,9 @@ public class BeerHud : MonoBehaviour
     [SerializeField] private TMP_Text feedbackText;
 
     private CocktailBrewer brewer;
+    private RoomProgression darleneObjective;
+
+    public void ShowDarleneObjective(RoomProgression progression) => darleneObjective = progression;
 
     private void OnEnable()
     {
@@ -56,6 +59,12 @@ public class BeerHud : MonoBehaviour
 
     private void Update()
     {
+        if (darleneObjective && !darleneObjective.level.IsComplete)
+        {
+            promptText.text = "Pick up Darlene in the private office.";
+            return;
+        }
+
         if (!brewer && handler) brewer = handler.GetComponent<CocktailBrewer>();
         var beerPrompt = FormatActionPrompt(handler.Prompt, handler.PromptAction);
         var pushPrompt = pushHandler

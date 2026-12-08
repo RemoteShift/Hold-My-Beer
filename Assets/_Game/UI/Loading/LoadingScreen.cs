@@ -1,9 +1,8 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.InputSystem;
 
-/// <summary>A minimal loading display with an F7 preview that does not change game state.</summary>
+/// <summary>Shows the loading display during scene transitions.</summary>
 [DefaultExecutionOrder(500)]
 [RequireComponent(typeof(Canvas))]
 public sealed class LoadingScreen : MonoBehaviour
@@ -51,9 +50,6 @@ public sealed class LoadingScreen : MonoBehaviour
 
     private void Update()
     {
-        if (!loading && Keyboard.current != null && Keyboard.current.f7Key.wasPressedThisFrame)
-            TogglePreview();
-
         if (!IsShowing || !loadingCircle) return;
         foreach (var material in runtimeFilmMaterials)
             if (material) material.SetFloat(FilmTime, Time.unscaledTime);
@@ -63,7 +59,7 @@ public sealed class LoadingScreen : MonoBehaviour
 
     private void LateUpdate()
     {
-        // Keep the preview available over menus that manage other screen-space Canvases.
+        // Keep the loading display visible over menus that manage other screen-space Canvases.
         display.enabled = IsShowing;
     }
 
@@ -88,7 +84,6 @@ public sealed class LoadingScreen : MonoBehaviour
         }
     }
 
-    public void TogglePreview() => SetVisible(!IsShowing);
     public void Show() => SetVisible(true);
     public void Hide() => SetVisible(false);
 

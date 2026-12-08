@@ -37,10 +37,10 @@ public class BottleResultsScreen : MonoBehaviour
     [SerializeField] private float gradeAMaxSeconds = 120f;
     [SerializeField] private float gradeAMaxDamage = 10f;
     [SerializeField] private float gradeBMaxSeconds = 240f;
-    [SerializeField] private float gradeBMaxDamage = 40f;
+    [SerializeField] private float gradeBMaxDamage = 60f;
     [SerializeField] private float gradeCMaxSeconds = 360f;
     [SerializeField] private float gradeCMaxDamage = 80f;
-    [Header("Instant preview: F8 in Editor / Development Build")]
+    [Header("Play Mode preview data")]
     [SerializeField] private RunResults previewResults = new RunResults
         { seconds = 84f, beersHeld = 8, cocktailsMixed = 2, bruisesEarned = 3, tripsToTap = 3, damageTaken = 8f };
     [Header("Continuation â€” wire the next part here when it exists")]
@@ -94,13 +94,6 @@ public class BottleResultsScreen : MonoBehaviour
 
     private void Update()
     {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
-        if (Keyboard.current != null && Keyboard.current.f8Key.wasPressedThisFrame)
-        {
-            if (!IsShowing) Preview();
-            return;
-        }
-#endif
         if (!IsShowing || closing) return;
         ResizeView();
         clock += Time.unscaledDeltaTime;
@@ -136,7 +129,7 @@ public class BottleResultsScreen : MonoBehaviour
     {
         if (IsShowing || IsAwaitingNext || !stats) return;
         stats.End();
-        Show(RunResults.From(stats), false);
+        Show(LevelRestarter.CompletedLevelResults + RunResults.From(stats), false);
     }
 
     [ContextMenu("Preview Results (Play Mode)")]
