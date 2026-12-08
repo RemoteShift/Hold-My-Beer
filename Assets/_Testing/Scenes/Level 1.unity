@@ -13019,7 +13019,8 @@ MonoBehaviour:
   starter: {fileID: 2087125904}
   menuCamera: {fileID: 1845710242}
   resultsScreen: {fileID: 0}
-  nextLevel: 
+  firstLevelStats: {fileID: 2087125906}
+  nextLevel: Level 2
 --- !u!82 &119078319
 AudioSource:
   m_ObjectHideFlags: 0

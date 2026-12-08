@@ -53,7 +53,7 @@ public static class BottleResultsEditor
         EditorSceneManager.MarkSceneDirty(root.scene);
         EditorSceneManager.SaveScene(root.scene);
         Selection.activeGameObject=root;
-        return "Saved Bottle Results Screen prefab and wired Level 1 victory. Preview: Hold My Beer > Results > Preview Results, or F8 in Play Mode.";
+        return "Saved Bottle Results Screen prefab and wired Level 1 victory. Preview: Hold My Beer > Results > Preview Results in Play Mode.";
     }
     private static void Set(SerializedObject so,string field,Object value) { so.FindProperty(field).objectReferenceValue=value; }
 }

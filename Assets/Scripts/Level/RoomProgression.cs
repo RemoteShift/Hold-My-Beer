@@ -64,6 +64,11 @@ public sealed class RoomProgression : MonoBehaviour
         if (remaining == 1 && finalExit)
             last.LeaveThrough(finalExit.position);
         EnemiesCleared = remaining == 0;
+        if (EnemiesCleared)
+        {
+            var hud = FindFirstObjectByType<BeerHud>(FindObjectsInactive.Include);
+            if (hud) hud.ShowDarleneObjective(this);
+        }
     }
 
     // The reward for finishing a room: a top-up before the next one

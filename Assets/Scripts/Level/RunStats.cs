@@ -26,6 +26,8 @@ public class RunStats : MonoBehaviour
     /// <summary>Enemies still in the fight: the live count, or the count when the run ended.</summary>
     public int EnemiesRemaining => hasEnded ? enemiesRemainingAtEnd : CountEnemiesRemaining();
 
+    public LevelManager Level => level;
+
     public bool IsCounting => hasBegun && !hasEnded;
 
     private BeerHandler beerHandler;

@@ -67,7 +67,7 @@ MonoBehaviour:
   gradeAMaxSeconds: 120
   gradeAMaxDamage: 10
   gradeBMaxSeconds: 240
-  gradeBMaxDamage: 40
+  gradeBMaxDamage: 60
   gradeCMaxSeconds: 360
   gradeCMaxDamage: 80
   previewResults:

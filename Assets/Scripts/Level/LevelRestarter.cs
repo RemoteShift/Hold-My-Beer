@@ -13,6 +13,9 @@ public class LevelRestarter : MonoBehaviour
     [SerializeField] private Camera menuCamera;
 
     [SerializeField] private BottleResultsScreen resultsScreen;
+    [Tooltip("The first level's score to carry forward when its real encounter ends.")]
+    [SerializeField] private RunStats firstLevelStats;
+    public static RunResults CompletedLevelResults { get; private set; }
     [Tooltip("Scene to load after victory. Leave empty on the final level to return to the title.")]
     [SerializeField] private string nextLevel;
     private const string TitleScene = "Assets/_Testing/Scenes/Level 1.unity";
@@ -26,10 +29,17 @@ public class LevelRestarter : MonoBehaviour
     private static void ResetStatics()
     {
         skipIntroOnLoad = false;
+        CompletedLevelResults = default;
+    }
+
+    private void Awake()
+    {
+        if (firstLevelStats) CompletedLevelResults = default;
     }
 
     private void OnEnable()
     {
+        if (firstLevelStats) firstLevelStats.Level.onLevelComplete.AddListener(CompleteFirstLevel);
         if (resultsScreen) resultsScreen.onFinished.AddListener(ContinueAfterVictory);
         if (!statsScreen) return;
 
@@ -39,6 +49,7 @@ public class LevelRestarter : MonoBehaviour
 
     private void OnDisable()
     {
+        if (firstLevelStats && firstLevelStats.Level) firstLevelStats.Level.onLevelComplete.RemoveListener(CompleteFirstLevel);
         if (resultsScreen) resultsScreen.onFinished.RemoveListener(ContinueAfterVictory);
         if (!statsScreen) return;
 
@@ -71,6 +82,14 @@ public class LevelRestarter : MonoBehaviour
     }
 
     public void GoToMainMenu() => LoadLevel(TitleScene, true, false);
+
+    private void CompleteFirstLevel()
+    {
+        if (transitioning) return;
+        firstLevelStats.End();
+        CompletedLevelResults = RunResults.From(firstLevelStats);
+        ContinueAfterVictory();
+    }
 
     private void ContinueAfterVictory()
     {
