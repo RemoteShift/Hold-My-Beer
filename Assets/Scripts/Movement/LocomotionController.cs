@@ -39,6 +39,7 @@ public class LocomotionController : Singleton<LocomotionController>
     {
         if (audioSource)
         {
+            AudioVolumeChannel.Ensure(audioSource, AudioVolumeChannel.Channel.Sfx);
             // Stopping footsteps must never cut off a jump, refill or push one-shot.
             var footsteps = new GameObject("Footstep Audio");
             footsteps.transform.SetParent(transform, false);
@@ -48,9 +49,7 @@ public class LocomotionController : Singleton<LocomotionController>
             walkSource.clip = walkSound;
             walkSource.outputAudioMixerGroup = audioSource.outputAudioMixerGroup;
             walkSource.spatialBlend = audioSource.spatialBlend;
-            var channel = audioSource.GetComponent<AudioVolumeChannel>();
-            walkSource.volume = channel ? channel.AuthoredVolume : audioSource.volume;
-            footsteps.AddComponent<AudioVolumeChannel>().SetChannel(AudioVolumeChannel.Channel.Sfx);
+            AudioVolumeChannel.Ensure(walkSource, AudioVolumeChannel.Channel.Sfx);
         }
         ReturnToDefaultState();
     }

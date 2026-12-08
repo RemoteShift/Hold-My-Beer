@@ -25,6 +25,7 @@ public class PushHandler : MonoBehaviour
     {
         aim = GetComponent<PlayerAim>();
         if (!sfxSource) sfxSource = GetComponent<AudioSource>();
+        AudioVolumeChannel.Ensure(sfxSource, AudioVolumeChannel.Channel.Sfx);
     }
     private void OnEnable()
     {

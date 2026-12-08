@@ -27,6 +27,8 @@ public sealed class PauseCardMenu : MonoBehaviour
     [Range(.05f, .25f)] public float browseDeadZoneHeight = .14f;
     [Range(.25f, .45f)] public float continuousBrowseStartHeight = .34f;
     [Range(.45f, .65f)] public float fullSpeedDistanceHeight = .50f;
+    [Header("Audio")]
+    [SerializeField] private AudioClip cardSound;
     [Header("Card Appearance")]
     [Range(0f, .65f)] public float backdropOpacity = .52f;
     [Range(2f, 16f)] public float fanDegrees = 10f;
@@ -62,6 +64,7 @@ public sealed class PauseCardMenu : MonoBehaviour
     private bool edgeFeedbackLatched, wheelOwnsBrowsing;
     private Vector2 wheelPointerAnchor;
     private int liftedCardIndex = -1;
+    private AudioSource cardSoundSource;
     private float previousTimeScale;
     private bool previousAudioPause, previousCanLook, previousActionsBlocked, previousPauseInput;
     private bool previousOptionsInteractable, previousOptionsRaycasts;
@@ -112,6 +115,11 @@ public sealed class PauseCardMenu : MonoBehaviour
 
     private void Awake()
     {
+        cardSoundSource = gameObject.AddComponent<AudioSource>();
+        cardSoundSource.spatialBlend = 0f;
+        cardSoundSource.playOnAwake = false;
+        cardSoundSource.ignoreListenerPause = true;
+        AudioVolumeChannel.Ensure(cardSoundSource, AudioVolumeChannel.Channel.Sfx);
         if (settingsMenus) settingsMenus.receiptControls.ClosedFromPause += ControlsClosedFromPause;
         for (int i = 0; i < FirstCard; i++) cards[i].gameObject.SetActive(false);
         stage.gameObject.SetActive(false);
@@ -306,6 +314,7 @@ public sealed class PauseCardMenu : MonoBehaviour
         settleArmed = true;
         settleElapsed = -1;
         targetBrowse = next;
+        if (cardSound) cardSoundSource.PlayOneShot(cardSound);
     }
 
     private void CommitActivation(int index)
@@ -373,6 +382,7 @@ public sealed class PauseCardMenu : MonoBehaviour
         }
         finally { FilmCursor.SetCaptureHidden(false); }
         overlayRoot.SetActive(true); stage.gameObject.SetActive(true); cardCamera.enabled = true;
+        if (cardSound) cardSoundSource.PlayOneShot(cardSound);
         yield return AnimateVisibility(true);
         view = View.Cards; openedFrame = Time.frameCount;
     }

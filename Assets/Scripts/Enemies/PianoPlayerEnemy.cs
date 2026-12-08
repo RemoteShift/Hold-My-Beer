@@ -31,6 +31,7 @@ public class PianoPlayerEnemy : EnemyBrain
     protected override void Awake()
     {
         base.Awake();
+        AudioVolumeChannel.Ensure(music, AudioVolumeChannel.Channel.Music);
         if (leftHand) leftHandRest = leftHand.localPosition;
         if (rightHand) rightHandRest = rightHand.localPosition;
     }

@@ -28,7 +28,7 @@ public class StoryboardSkip : MonoBehaviour
         var keyboard = Keyboard.current;
         if (keyboard != null && keyboard[skipKey].wasPressedThisFrame)
         {
-            starter.StartGameplay();
+            storyboard.onFinished.Invoke();
             SetPromptVisible(false);
         }
     }

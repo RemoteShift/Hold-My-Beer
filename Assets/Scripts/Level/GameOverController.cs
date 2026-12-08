@@ -36,6 +36,7 @@ public class GameOverController : MonoBehaviour
         PlayerParryFeedback.CancelActiveFreeze();
         Time.timeScale = 1f;
         AudioListener.pause = false;
+        StopMusic();
     }
 
     private void HookUpPlayer()
@@ -57,7 +58,12 @@ public class GameOverController : MonoBehaviour
 
         FreezeGame();
         onGameOver.Invoke();
-        if (gameOverMusic) { gameOverMusic.ignoreListenerPause = true; gameOverMusic.Play(); }
+        if (gameOverMusic) { gameOverMusic.ignoreListenerPause = true; AudioVolumeChannel.Ensure(gameOverMusic, AudioVolumeChannel.Channel.Music).SetPlaybackGain(1f); gameOverMusic.Play(); }
+    }
+
+    public void StopMusic()
+    {
+        if (gameOverMusic) gameOverMusic.Stop();
     }
 
     private void FreezeGame()
