@@ -11,6 +11,10 @@ public sealed class LoadingScreen : MonoBehaviour
     [SerializeField] private RectTransform loadingCircle;
     [SerializeField, Min(0f)] private float clockwiseDegreesPerSecond = 60f;
     [SerializeField] private UnityEngine.UI.Graphic[] filmGraphics;
+    [Tooltip("Optional line shown while loading, such as a level-cleared message. Hidden when no message is given.")]
+    [SerializeField] private TMPro.TMP_Text messageLabel;
+    [Tooltip("Shortest time the screen stays up when a message is shown, so the text can be read.")]
+    [SerializeField, Min(0f)] private float minimumMessageSeconds = 2.5f;
 
     public static LoadingScreen Instance { get; private set; }
     public bool IsShowing { get; private set; }
@@ -67,22 +71,37 @@ public sealed class LoadingScreen : MonoBehaviour
         display.enabled = IsShowing;
     }
 
-    public void LoadScene(string scene)
+    public void LoadScene(string scene, string message = null)
     {
-        if (!loading) StartCoroutine(Load(scene));
+        if (loading) return;
+        var hasMessage = !string.IsNullOrEmpty(message);
+        if (messageLabel)
+        {
+            messageLabel.text = hasMessage ? message : "";
+            messageLabel.gameObject.SetActive(hasMessage);
+        }
+        StartCoroutine(Load(scene, hasMessage ? minimumMessageSeconds : 0f));
     }
 
-    private IEnumerator Load(string scene)
+    private IEnumerator Load(string scene, float minimumSeconds)
     {
         loading = true;
         try
         {
             Show();
             yield return null;
-            yield return SceneManager.LoadSceneAsync(scene);
+            var startedAt = Time.unscaledTime;
+            var operation = SceneManager.LoadSceneAsync(scene);
+            // Hold the new scene back until the message has had time to be read
+            operation.allowSceneActivation = false;
+            while (operation.progress < 0.9f) yield return null;
+            while (Time.unscaledTime - startedAt < minimumSeconds) yield return null;
+            operation.allowSceneActivation = true;
+            yield return operation;
         }
         finally
         {
+            if (messageLabel) messageLabel.gameObject.SetActive(false);
             Hide();
             loading = false;
         }

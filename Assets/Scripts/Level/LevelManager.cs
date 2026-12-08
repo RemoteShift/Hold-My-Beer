@@ -15,6 +15,14 @@ public class LevelManager : MonoBehaviour
     [Tooltip("Hook for whatever comes after the level, such as loading the next scene.")]
     public UnityEvent onLevelComplete;
 
+    [Header("Reward pickup")]
+    [Tooltip("If on, clearing the enemies doesn't end the level. The player must claim the reward first, via ClaimReward().")]
+    [SerializeField] private bool requireRewardPickup;
+
+    [Tooltip("Raised once, when every enemy is out of the fight and the reward is waiting to be claimed.")]
+    public UnityEvent onEnemiesCleared;
+
+    public bool EnemiesCleared { get; private set; }
     public bool IsComplete { get; private set; }
 
     [Tooltip("Room progression owns enemy counting and reward completion in this level.")]
@@ -49,12 +57,30 @@ public class LevelManager : MonoBehaviour
 
         if (remaining == 0)
         {
-            CompleteLevel();
+            if (!requireRewardPickup)
+            {
+                CompleteLevel();
+                return;
+            }
+
+            if (!EnemiesCleared)
+            {
+                EnemiesCleared = true;
+                onEnemiesCleared?.Invoke();
+            }
         }
         else if (remaining == 1 && mostEnemiesSeen > 1 && exitPoint)
         {
             last.LeaveThrough(exitPoint.position);
         }
+    }
+
+    /// <summary>Called by the reward pickup. Ends the level, but only once every enemy is out of the fight.</summary>
+    public bool ClaimReward()
+    {
+        if (!EnemiesCleared || IsComplete) return false;
+        CompleteLevel();
+        return true;
     }
 
     public void CompleteLevel()
