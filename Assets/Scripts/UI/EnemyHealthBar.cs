@@ -12,6 +12,8 @@ public class EnemyHealthBar : MonoBehaviour
     [SerializeField] private float heightOffset = 0.05f;
     private EnemyUILayoutMode appliedLayout;
     private bool prepared;
+    private Vector3 overheadAnchor;
+    private bool anchorCaptured;
 
     private EnemyUILayoutSettings Settings
     {
@@ -28,9 +30,16 @@ public class EnemyHealthBar : MonoBehaviour
 
     public void RefreshLayout()
     {
+        // Capture the authored placement before billboarding or switching layouts moves the bar.
+        // Keep it across disable/enable cycles, rather than capturing the last camera-facing pose.
+        if (Application.isPlaying && enemy && !anchorCaptured)
+        {
+            overheadAnchor = enemy.transform.InverseTransformPoint(transform.position);
+            anchorCaptured = true;
+        }
         PrepareHealthBar();
         UpdateFill();
-        PositionBar();
+        if (Application.isPlaying) PositionBar();
     }
 
     private void PrepareHealthBar()
@@ -110,7 +119,7 @@ public class EnemyHealthBar : MonoBehaviour
         var camera = Camera.main;
         if (IsHorizontal)
         {
-            transform.position = enemy.transform.TransformPoint(Vector3.up * Settings.horizontalHealthHeight);
+            transform.position = enemy.transform.TransformPoint(overheadAnchor);
             if (camera) transform.rotation = camera.transform.rotation;
             SetWorldScale();
             return;

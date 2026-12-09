@@ -21,8 +21,7 @@ public sealed class EnemyUILayoutSettings : ScriptableObject
     [Min(0.0001f)] public float overheadStampPixelScale = 0.008f;
     [Min(0.0001f)] public float sideStampPixelScale = 0.0055f;
     public float overheadHeight = 1.85f;
-    [Tooltip("Height above the enemy origin for the horizontal health bar only.")]
-    public float horizontalHealthHeight = 1.5f;
+    // Horizontal health bars use their authored prefab position, captured on first enable.
 
     [ContextMenu("Apply Layout to Loaded Enemies")]
     public void ApplyToLoadedEnemies()
