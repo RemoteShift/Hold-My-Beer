@@ -1031,7 +1031,7 @@ NavMeshAgent:
   m_AutoBraking: 1
   m_AutoRepath: 1
   m_Height: 2
-  m_BaseOffset: 1
+  m_BaseOffset: 0.9166667
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
 --- !u!114 &3513110785792298454
@@ -1053,7 +1053,7 @@ MonoBehaviour:
   moveSpeed: 0
   turnSpeed: 10
   damage: 20
-  defense: 1
+  defense: 1.5
   currentHealth: 0
   detectRange: 25
   attackCooldown: 1.5
@@ -1065,14 +1065,14 @@ MonoBehaviour:
   pushSlideDeceleration: 12
   pushHitRadius: 0.35
   pushHitForwardOffset: 0.5
-  leaveSpeedMultiplier: 1.5
+  leaveSpeedMultiplier: 4
   leavingColor: {r: 0.55, g: 0.85, b: 0.55, a: 1}
   repathInterval: 0.15
   Animator: {fileID: 0}
   musicRadius: 20
   moveSpeedBuff:
     enabled: 1
-    multiplier: 1.35
+    multiplier: 1.15
   turnSpeedBuff:
     enabled: 0
     multiplier: 1.5
@@ -2385,7 +2385,7 @@ Animator:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9137266934059944953}
   m_Enabled: 1
-  m_Avatar: {fileID: 0}
+  m_Avatar: {fileID: 9000000, guid: a4eaf072c2036ad4ca896323f0c2d50c, type: 3}
   m_Controller: {fileID: 9100000, guid: d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0

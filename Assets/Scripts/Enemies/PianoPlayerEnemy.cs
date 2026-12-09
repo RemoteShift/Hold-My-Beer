@@ -41,6 +41,11 @@ public class PianoPlayerEnemy : EnemyBrain
         // Seated animation owns the pose; navigation only takes over for pushes or leaving.
         if (agent) agent.updatePosition = IsBeingPushed || IsLeaving;
         base.Update();
+        if (Animator && !IsDead)
+        {
+            if (CurrentState is EnemyLeaveState) Animator.SetBool("IsLeaving", true);
+            UpdateWalkSpeed(1.5f * transform.lossyScale.z);
+        }
     }
 
     public bool IsPlayingMusic => isActiveAndEnabled && !IsDead && !IsImpactStunned && CurrentState is PlayingState;

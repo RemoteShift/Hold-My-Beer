@@ -6,29 +6,22 @@ public class HaymakerEnemy : EnemyBrain
 {
 
     [Header("Weapon")]
-    public GameObject weaponPrefab;
     [Tooltip("Mount point under the hand bone — adjust position/rotation here to tune the grip.")]
     public Transform handHoldPoint;
-    [Tooltip("Swing pivot — weapon re-parents here during the attack arc.")]
-    public Transform weaponHoldPoint;
 
-    private GameObject _weaponInstance;
-    // Set by HaymakerState: true only during the swing arc (phase 2), not windup.
-    internal bool IsSwingActive;
+    [Header("Attack Facing")]
+    [Tooltip("Head bone whose forward axis defines the swing animation's visual facing.")]
+    [SerializeField] private Transform attackFacingReference;
+    private Quaternion modelRestRotation = Quaternion.identity;
 
     protected override void Awake()
     {
         base.Awake();
-        if (weaponPrefab)
-        {
-            var spawnParent = handHoldPoint != null ? handHoldPoint : weaponHoldPoint;
-            if (spawnParent)
-            {
-                _weaponInstance = Instantiate(weaponPrefab, spawnParent);
-                _weaponInstance.transform.SetLocalPositionAndRotation(Vector3.zero, Quaternion.identity);
-            }
-        }
+        if (Animator) modelRestRotation = Animator.transform.localRotation;
     }
+
+    // Set by HaymakerState: true only during the swing arc (phase 2), not windup.
+    internal bool IsSwingActive;
 
     protected override void Update()
     {
@@ -38,21 +31,20 @@ public class HaymakerEnemy : EnemyBrain
 
     private void LateUpdate()
     {
-        if (_weaponInstance == null || handHoldPoint == null) return;
-        if (_weaponInstance.transform.parent == handHoldPoint) return;
-        _weaponInstance.transform.SetParent(handHoldPoint, false);
-        _weaponInstance.transform.SetLocalPositionAndRotation(Vector3.zero, Quaternion.identity);
-    }
-
-    private static Transform FindDeep(Transform root, string name)
-    {
-        if (root.name == name) return root;
-        foreach (Transform c in root)
+        if (!Animator || Animator.transform == transform || !attackFacingReference || IsDead) return;
+        if (!Animator.GetCurrentAnimatorStateInfo(0).IsName("Swing"))
         {
-            var found = FindDeep(c, name);
-            if (found) return found;
+            Animator.transform.localRotation = modelRestRotation;
+            return;
         }
-        return null;
+
+        // The imported swing looks off to the right. Correct only the visual model's yaw;
+        // the gameplay root retains its aim, including the direction locked by a beer parry.
+        var facing = Vector3.ProjectOnPlane(attackFacingReference.forward, Vector3.up);
+        var aim = Vector3.ProjectOnPlane(transform.forward, Vector3.up);
+        if (facing.sqrMagnitude > 0.0001f && aim.sqrMagnitude > 0.0001f)
+            Animator.transform.rotation = Quaternion.AngleAxis(
+                Vector3.SignedAngle(facing, aim, Vector3.up), Vector3.up) * Animator.transform.rotation;
     }
 
     public float attackRange = 2.8f;
