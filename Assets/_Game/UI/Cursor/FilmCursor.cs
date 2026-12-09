@@ -81,7 +81,8 @@ public sealed class FilmCursor : MonoBehaviour
         var renderer = model.GetComponent<MeshRenderer>(); renderer.sharedMaterial = artworkMaterial;
         renderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off; renderer.receiveShadows = false;
 
-        transparentCursor = new Texture2D(32, 32, TextureFormat.RGBA32, false) { alphaIsTransparency = true };
+        // Pixel alpha provides transparency at runtime; alphaIsTransparency is editor-only.
+        transparentCursor = new Texture2D(32, 32, TextureFormat.RGBA32, false);
         transparentCursor.SetPixels32(new Color32[32 * 32]); transparentCursor.Apply(false, false);
         Cursor.SetCursor(transparentCursor, Vector2.zero, CursorMode.Auto);
         SceneManager.sceneLoaded += SceneLoaded;
