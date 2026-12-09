@@ -1982,7 +1982,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9090881851689514965, guid: b067c64f867b42b47ad1edbf3cea20a9, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.9090909
+      value: -0.90909094
       objectReference: {fileID: 0}
     - target: {fileID: 9090881851689514965, guid: b067c64f867b42b47ad1edbf3cea20a9, type: 3}
       propertyPath: m_LocalRotation.w
@@ -14472,7 +14472,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6446954743475732510, guid: bd5f68d3f501688648bda07e988bf71c, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.9090909
+      value: 0.90909094
       objectReference: {fileID: 0}
     - target: {fileID: 6446954743475732510, guid: bd5f68d3f501688648bda07e988bf71c, type: 3}
       propertyPath: m_LocalRotation.w
@@ -24345,7 +24345,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9090881851689514965, guid: b067c64f867b42b47ad1edbf3cea20a9, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.9090909
+      value: -0.90909094
       objectReference: {fileID: 0}
     - target: {fileID: 9090881851689514965, guid: b067c64f867b42b47ad1edbf3cea20a9, type: 3}
       propertyPath: m_LocalRotation.w
@@ -30434,7 +30434,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9090881851689514965, guid: b067c64f867b42b47ad1edbf3cea20a9, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.9090909
+      value: -0.90909094
       objectReference: {fileID: 0}
     - target: {fileID: 9090881851689514965, guid: b067c64f867b42b47ad1edbf3cea20a9, type: 3}
       propertyPath: m_LocalRotation.w
@@ -116416,7 +116416,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1107606513
 Transform:
   m_ObjectHideFlags: 0
@@ -116426,7 +116426,7 @@ Transform:
   m_GameObject: {fileID: 1107606512}
   serializedVersion: 2
   m_LocalRotation: {x: 0.13704014, y: 0.5892671, z: -0.30378154, w: -0.7360036}
-  m_LocalPosition: {x: 1.492, y: 0.408, z: -0.478}
+  m_LocalPosition: {x: 1.53, y: 0.12, z: -0.58}
   m_LocalScale: {x: 1.2048191, y: 1.2048191, z: 1.2048192}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -116445,8 +116445,8 @@ Light:
   m_Color: {r: 1, g: 0.86, b: 0.45, a: 1}
   m_Intensity: 30
   m_Range: 3.5
-  m_SpotAngle: 20.06818
-  m_InnerSpotAngle: 0
+  m_SpotAngle: 65.528465
+  m_InnerSpotAngle: 45.46032
   m_CookieSize2D: {x: 0.5, y: 0.5}
   m_Shadows:
     m_Type: 0
@@ -130720,7 +130720,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9090881851689514965, guid: b067c64f867b42b47ad1edbf3cea20a9, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.9090909
+      value: -0.90909094
       objectReference: {fileID: 0}
     - target: {fileID: 9090881851689514965, guid: b067c64f867b42b47ad1edbf3cea20a9, type: 3}
       propertyPath: m_LocalRotation.w
@@ -179278,6 +179278,8 @@ MonoBehaviour:
   spotlight: {fileID: 1107606514}
   pulseAmount: 0.25
   pulseSpeed: 2.5
+  roomLightMultiplier: 0.15
+  roomLightFadeDuration: 1
   objectivePanel: {fileID: 1549602832}
   objectiveText: {fileID: 1947130573}
   objectiveLabel: Pick up the hat
