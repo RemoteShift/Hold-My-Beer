@@ -31,6 +31,14 @@ public class GameplayStarter : MonoBehaviour
         if (storyboard) storyboard.onFinished.RemoveListener(StartGameplay);
     }
 
+    public void PrepareForMainMenu()
+    {
+        HasStarted = false;
+        if (PersistentGameObjects.Instance) PersistentGameObjects.Instance.SetPlayerActive(false);
+        foreach (var target in enableOnStart)
+            if (target) target.SetActive(false);
+    }
+
     public void StartGameplay()
     {
         if (HasStarted) return;

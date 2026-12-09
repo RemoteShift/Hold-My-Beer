@@ -23,3 +23,9 @@ The lower-screen card has a lesson heading, short body, highlighted control labe
 Inspector: TutorialPrompter **Practice Pacing** controls positioning speed and the return to normal speed. TutorialDirector **Pacing** controls the quiet gaps between lessons and before completion. Obsolete automatic reading-time settings have been removed.
 
 Validation: **Hold My Beer → Run Tutorial Prompt Checks (Play Mode)** checks fresh-press confirmation, indefinite reading, combat-input blocking/restoration, reach-state pacing, completion/disable cleanup and text fit. It captures `/tmp/hmb-tutorial-reading.png` and `/tmp/hmb-tutorial-practice.png`. These are prompt integration checks; they do not automate a full enemy-combat tutorial playthrough.
+
+## Level 2 cocktail hints
+
+Cocktails cannot be selected, aimed, crafted or used in Level 1; ingredients still accumulate and carry forward. The cocktail stamp is hidden until Level 2.
+
+Level 2 introduces cocktails with a small lower-screen hint without pausing or blocking gameplay. Hints appear only when the current ingredients and carried beer can fund at least one recipe. Hold Q to aim; while Q is held, an unaffordable selection shows “Scroll to a cocktail you can brew” until the player reaches an affordable recipe. An affordable selection instead shows the left-click hint. Scrolling is unnecessary if the current selection is already affordable. Releasing Q hides both nested hints. A successful use completes the tutorial even without scrolling; failed crafts do not complete it. Progress survives retries and menu visits for the current app/Editor Play session, matching the combat tutorial. Hints hide during pauses, blocked controls and death.

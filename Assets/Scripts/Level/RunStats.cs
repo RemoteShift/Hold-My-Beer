@@ -41,7 +41,7 @@ public class RunStats : MonoBehaviour
 
     private void Update()
     {
-        if (!hasBegun && (!starter || starter.HasStarted) && (!level || level.isActiveAndEnabled)) Begin();
+        if (!hasBegun && (!starter || starter.HasStarted || FindFirstObjectByType<PlayerHealth>()) && (!level || level.isActiveAndEnabled)) Begin();
         if (IsCounting) HookPlayer();
     }
 

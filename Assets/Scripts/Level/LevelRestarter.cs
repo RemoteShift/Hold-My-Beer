@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 /// <summary>
 /// Routes retries, returns to the title, and victories through the loading screen.
 /// </summary>
+[DefaultExecutionOrder(-900)]
 public class LevelRestarter : MonoBehaviour
 {
     [SerializeField] private StatsScreen statsScreen;
@@ -23,24 +24,38 @@ public class LevelRestarter : MonoBehaviour
 
     // Survives the reload, telling the fresh copy of the level to skip its intro
     private static bool skipIntroOnLoad;
+    private static bool returnToMainMenu;
 
     // Static fields can outlive a Play session in the Editor, so start each one clean
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetStatics()
     {
         skipIntroOnLoad = false;
+        returnToMainMenu = false;
         CompletedLevelResults = default;
     }
 
     private void Awake()
     {
         if (firstLevelStats) CompletedLevelResults = default;
+        if (returnToMainMenu && gameObject.scene.path == TitleScene)
+        {
+            returnToMainMenu = false;
+            if (starter) starter.PrepareForMainMenu();
+            var menu = FindFirstObjectByType<GreenWellMenu>(FindObjectsInactive.Include);
+            if (menu)
+            {
+                // The title shares the Level 1 scene, whose editor setup may hide the menu.
+                for (var parent = menu.transform; parent; parent = parent.parent)
+                    parent.gameObject.SetActive(true);
+            }
+        }
     }
 
     private void OnEnable()
     {
         if (firstLevelStats) firstLevelStats.Level.onLevelComplete.AddListener(CompleteFirstLevel);
-        if (resultsScreen) resultsScreen.onFinished.AddListener(ContinueAfterVictory);
+        if (resultsScreen) resultsScreen.onFinished.AddListener(GoToMainMenu);
         if (!statsScreen) return;
 
         statsScreen.onTryAgain.AddListener(TryAgain);
@@ -50,7 +65,7 @@ public class LevelRestarter : MonoBehaviour
     private void OnDisable()
     {
         if (firstLevelStats && firstLevelStats.Level) firstLevelStats.Level.onLevelComplete.RemoveListener(CompleteFirstLevel);
-        if (resultsScreen) resultsScreen.onFinished.RemoveListener(ContinueAfterVictory);
+        if (resultsScreen) resultsScreen.onFinished.RemoveListener(GoToMainMenu);
         if (!statsScreen) return;
 
         statsScreen.onTryAgain.RemoveListener(TryAgain);
@@ -81,7 +96,12 @@ public class LevelRestarter : MonoBehaviour
         LoadLevel(SceneManager.GetActiveScene().path, true, true);
     }
 
-    public void GoToMainMenu() => LoadLevel(TitleScene, true, false);
+    public void GoToMainMenu()
+    {
+        if (transitioning) return;
+        returnToMainMenu = true;
+        LoadLevel(TitleScene, true, false);
+    }
 
     private void CompleteFirstLevel()
     {

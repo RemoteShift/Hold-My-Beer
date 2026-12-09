@@ -5,6 +5,7 @@ using UnityEngine.Events;
 /// The level's loss condition: when the player's health reaches 0 the run ends. The stats stop,
 /// the game freezes, the player's controls switch off and the cursor is freed for the game over screens.
 /// </summary>
+[DefaultExecutionOrder(10000)]
 public class GameOverController : MonoBehaviour
 {
     [Tooltip("The player only exists once this has started gameplay. Leave empty if the player is there from the start.")]
@@ -20,10 +21,24 @@ public class GameOverController : MonoBehaviour
     public bool IsGameOver { get; private set; }
 
     private PlayerHealth playerHealth;
+    private Camera frozenCamera;
+    private Vector3 cameraPosition;
+    private Quaternion cameraRotation;
+    private float cameraFieldOfView;
+
+    private void LateUpdate()
+    {
+        if (!IsGameOver || !frozenCamera) return;
+        frozenCamera.transform.SetPositionAndRotation(cameraPosition, cameraRotation);
+        frozenCamera.fieldOfView = cameraFieldOfView;
+    }
+
+    private void OnEnable() => HookUpPlayer();
 
     private void Update()
     {
-        if (!playerHealth && (!starter || starter.HasStarted)) HookUpPlayer();
+        // Gameplay-only scene setups can activate the player without the storyboard starter.
+        if (!playerHealth) HookUpPlayer();
     }
 
     private void OnDestroy()
@@ -41,6 +56,7 @@ public class GameOverController : MonoBehaviour
 
     private void HookUpPlayer()
     {
+        if (playerHealth) return;
         playerHealth = FindFirstObjectByType<PlayerHealth>();
         if (!playerHealth) return;
 
@@ -81,7 +97,14 @@ public class GameOverController : MonoBehaviour
 
         // Also stops the mouse from turning the camera
         var look = FindFirstObjectByType<CameraLook>();
-        if (look) look.UnlockCursor();
+        if (look) { look.UnlockCursor(); look.enabled = false; }
+        frozenCamera = Camera.main;
+        if (frozenCamera)
+        {
+            cameraPosition = frozenCamera.transform.position;
+            cameraRotation = frozenCamera.transform.rotation;
+            cameraFieldOfView = frozenCamera.fieldOfView;
+        }
 
         // No more beering, pushing or jumping. Menu clicks use the UI's own input, so they still work.
         var input = FindFirstObjectByType<InputHandler>();

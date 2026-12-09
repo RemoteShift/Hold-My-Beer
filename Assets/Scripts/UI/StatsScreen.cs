@@ -67,6 +67,8 @@ public class StatsScreen : MonoBehaviour
             timeSurvivedValue.text = FormatTime(stats.SecondsSurvived);
         }
 
+        var background = screenRoot.transform.Find("Background");
+        if (deadScreen && background) deadScreen.ApplyBackground(background.gameObject);
         StartCoroutine(FadeIn());
     }
 

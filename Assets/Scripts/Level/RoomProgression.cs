@@ -18,7 +18,7 @@ public sealed class RoomProgression : MonoBehaviour
     public LevelManager level;
     public Transform finalExit;
     [Tooltip("Share of the player's maximum health given back each time a room is finished.")]
-    [Range(0f, 1f)] public float healthRestoredPerRoom = 0.5f;
+    [Range(0f, 1f)] public float healthRestoredPerRoom = 0.15f;
     public int CurrentRoom { get; private set; }
     public bool EnemiesCleared { get; private set; }
 

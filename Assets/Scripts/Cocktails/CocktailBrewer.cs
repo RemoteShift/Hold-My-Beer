@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 /// <summary>Scroll selects a recipe; hold Q to aim, then click LMB to craft and use it.</summary>
 [DisallowMultipleComponent]
@@ -9,6 +10,7 @@ using UnityEngine.InputSystem;
 public class CocktailBrewer : MonoBehaviour
 {
     [SerializeField, Min(0)] private int selectedIndex;
+    public bool CocktailsAvailable => SceneManager.GetActiveScene().name != "Level 1";
     public bool IsCrafting { get; private set; }
     public CocktailRecipe SelectedRecipe
     {
@@ -43,6 +45,7 @@ public class CocktailBrewer : MonoBehaviour
         effects = GetComponent<PlayerCocktailEffects>();
         health = GetComponent<PlayerHealth>();
         preview = GetComponent<CocktailTrajectoryPreview>();
+        if (!GetComponent<CocktailTutorial>()) gameObject.AddComponent<CocktailTutorial>();
     }
 
     private void OnEnable() { if (health) health.OnDied += HandleDeath; }
@@ -57,7 +60,7 @@ public class CocktailBrewer : MonoBehaviour
     private void Update()
     {
         var input = InputHandler.Instance;
-        if (!input || !input.isActiveAndEnabled || input.ActionsBlocked || Time.timeScale <= 0f ||
+        if (!CocktailsAvailable || !input || !input.isActiveAndEnabled || input.ActionsBlocked || Time.timeScale <= 0f ||
             AudioListener.pause || (health && health.IsDead))
             Suspend();
     }
@@ -76,7 +79,7 @@ public class CocktailBrewer : MonoBehaviour
     /// <returns>True while cocktail crafting owns combat input, including failed crafting clicks.</returns>
     public bool PollInput(bool blocked)
     {
-        if (!isActiveAndEnabled || blocked || Time.timeScale <= 0f || AudioListener.pause || (health && health.IsDead))
+        if (!CocktailsAvailable || !isActiveAndEnabled || blocked || Time.timeScale <= 0f || AudioListener.pause || (health && health.IsDead))
         {
             Suspend();
             return false;
@@ -97,8 +100,14 @@ public class CocktailBrewer : MonoBehaviour
     /// <summary>Explicit input edges also allow integration checks without simulating combat.</summary>
     public bool ProcessControls(bool craftHeld, bool confirmPressed, bool released, int scrollSteps = 0)
     {
-        if (scrollSteps != 0) ScrollSelection(scrollSteps);
+        if (!CocktailsAvailable)
+        {
+            Suspend();
+            primaryCaptured = false;
+            return false;
+        }
         IsCrafting = craftHeld;
+        if (scrollSteps != 0) ScrollSelection(scrollSteps);
         var consumed = OwnsCombatInput;
         if (confirmPressed && !primaryCaptured && HeldRecipe != null)
         {
@@ -120,7 +129,7 @@ public class CocktailBrewer : MonoBehaviour
     public void ScrollSelection(int steps)
     {
         var count = CocktailRecipes.All.Count;
-        if (count == 0 || ConfirmedRecipe != null || steps == 0) return;
+        if (!CocktailsAvailable || count == 0 || ConfirmedRecipe != null || steps == 0) return;
         int previousIndex = selectedIndex;
         selectedIndex = ((selectedIndex + steps % count) % count + count) % count;
         if (selectedIndex != previousIndex) OnSelectionScrolled?.Invoke(steps > 0 ? 1 : -1);
@@ -128,7 +137,7 @@ public class CocktailBrewer : MonoBehaviour
 
     public bool ConfirmSelection(CocktailRecipe recipe)
     {
-        if (ConfirmedRecipe != null || recipe == null) return false;
+        if (!CocktailsAvailable || ConfirmedRecipe != null || recipe == null) return false;
         if (recipe.IsThrowable && !Camera.main) return false;
         if (!ingredients.TryConsume(recipe, beers, out var error))
         {
@@ -152,6 +161,7 @@ public class CocktailBrewer : MonoBehaviour
 
     public void ReleaseConfirmed()
     {
+        if (!CocktailsAvailable) { CancelConfirmed(); return; }
         if (ConfirmedRecipe == null) return;
         var camera = Camera.main;
         if (!camera) { CancelConfirmed(); return; }

@@ -85,7 +85,7 @@ public class CocktailHud : MonoBehaviour
         if (!Application.isPlaying)
             foreach (var candidate in CocktailRecipes.All)
                 if (candidate.Id == previewRecipe) { recipe = candidate; break; }
-        slot.gameObject.SetActive(recipe != null);
+        slot.gameObject.SetActive(recipe != null && (!Application.isPlaying || brewer.CocktailsAvailable));
         if (recipe == null || !cocktailStamp) return;
         displayedRecipe = recipe;
         cocktailStamp.SetKind(recipe.Id);

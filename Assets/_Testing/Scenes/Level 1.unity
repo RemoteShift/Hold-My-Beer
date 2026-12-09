@@ -12783,7 +12783,8 @@ MonoBehaviour:
   screenRoot: {fileID: 290865329}
   blackout: {fileID: 165709497}
   title: {fileID: 1706018432}
-  fadeToBlackSeconds: 0.2
+  backgroundBlurShader: {fileID: 4800000, guid: 88ae118da0ab0824c8862d2c7c274155, type: 3}
+  backgroundFadeSeconds: 0.2
   titleSeconds: 0.15
   holdSeconds: 0.5
   titleStartScale: 1.3

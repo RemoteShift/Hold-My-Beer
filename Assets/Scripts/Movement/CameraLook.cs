@@ -49,6 +49,7 @@ public class CameraLook : Singleton<CameraLook>
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
         canLook = false;
+        lookInput = Vector2.zero;
     }
 
     public void LockCursor()
