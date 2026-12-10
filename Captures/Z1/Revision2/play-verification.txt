@@ -1,0 +1,18 @@
+Liveness frame=2523 t=23.36257
+Charger 1 onNav=True path=PathComplete
+Charger 2 onNav=True path=PathComplete
+Chair Thrower 2 onNav=True path=PathComplete
+Chair Thrower 1 onNav=True path=PathComplete
+Haymaker 1 onNav=True path=PathComplete
+Powder Keg 1 onNav=True path=PathComplete
+Powder Keg 2 onNav=True path=PathComplete
+route 1 art blockers=
+route 2 art blockers=
+route 3 art blockers=
+route 4 art blockers=
+route 5 art blockers=
+route 6 art blockers=
+Recipe art blockers=
+Refill Barrel Centre art blockers=
+Refill Beer Tap art blockers=
+Paths complete=7/7; route blockers=0; gate still locked with 7 enemies=True

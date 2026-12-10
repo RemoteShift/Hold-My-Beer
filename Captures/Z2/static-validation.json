@@ -1,0 +1,23 @@
+{
+  "props": 60,
+  "actorHits": [],
+  "missingMeshes": 0,
+  "missingMaterials": 0,
+  "missingScripts": 0,
+  "rugs": [
+    {
+      "name": "Decor - Saloon Woven Runner",
+      "parent": "03 - Piano performance corner and musician belongings",
+      "p": "(10.000, 6.303, -18.050)",
+      "rot": "(0.0, 90.0, 0.0)",
+      "scale": "(0.540, 0.780, 1.925)"
+    },
+    {
+      "name": "Decor - Saloon Woven Runner",
+      "parent": "04 - Listening tables and worn woven rugs",
+      "p": "(3.000, 6.309, -6.500)",
+      "rot": "(0.0, 180.0, 0.0)",
+      "scale": "(0.610, 0.610, 0.610)"
+    }
+  ]
+}

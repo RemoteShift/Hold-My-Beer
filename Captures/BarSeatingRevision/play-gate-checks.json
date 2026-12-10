@@ -1,0 +1,23 @@
+{
+  "startedThrough": "Unity MCP manage_editor play",
+  "startFrame": 2098,
+  "endFrame": 2355,
+  "elapsed": 3.31403732,
+  "results": [
+    {
+      "connector": 2,
+      "twoEnemiesLocked": true,
+      "oneEnemyUnlocked": true,
+      "visualsStayedActive": true,
+      "westAngle": 111.999992,
+      "eastAngle": 111.999992,
+      "physicallyCrossed": true,
+      "nextRoom": 2,
+      "position": [
+        -9.100314,
+        7.318065,
+        -15.500001
+      ]
+    }
+  ]
+}

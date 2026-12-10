@@ -1,0 +1,154 @@
+HOLD MY BEER — ROOM 2 / PIANO LOUNGE
+
+Scene: D:/GUC/Video Game Design/Project/Hold My Beer/Assets/_Testing/Scenes/Level 2.unity
+Branch: feature/level-2-visual-polish
+Scope: Z2 only. Room 3 remains undecorated pending feedback.
+
+PIANO AND ROOM COMPOSITION
+Kept the original piano, bench, performer, performer anchor, placement component,
+station and audio references. Framed the piano with a Green Well performance
+header, paired lanterns, a candle, tip jar and fitted tip notice, two music pages
+on a supported rest, a small freestanding music stand, and a musician's chest.
+The custom score pages have physical stave and note details.
+
+Three listening-table groups use varied chair angles, bottles, wooden tankards,
+bread bowls, candles and modest crumbs/wax. The final chairs reuse Level 1's
+T4 oak chair at a scale suited to these tables. Added a south-wall settle,
+satchel, coat tree and boots, plus a supported service cupboard with bread,
+a metal jug, mugs, a clean-mug shelf, and the realistic Level 1 farm broom.
+Worn woven rugs mark the arrival and piano approach without going beneath
+the original piano bench or blocking the central combat route.
+
+ARCHITECTURE AND ROOF
+Continued Z1's horizontal warm timber, oak wainscoting, dark walnut framing,
+and finished oak deck. Rails terminate around the existing piano and recipe
+board instead of cutting through them. The recipe board has fitted pilasters,
+a header and clear viewing space.
+
+The roof continues Z1's ridge X -1.04 and raised eave/ridge heights, approximately
+Y 11.36 / 15.22. Z2 occupies the narrower southern part of the east wing, so
+the west partition meets the existing roof pitch at a higher point.
+Added seamed oak boards, backed gable ends, ridge and purlins, principal rafters,
+tie beams, king posts, knee braces, post capitals, straps, pegs and supported
+chandelier mounts. Shortened scene-local chandelier-chain meshes to end at
+their mounts without passing through the tie beams.
+
+The playable floor, collision shell and original navigation geometry remain.
+A new local shell remainder opens only Z2's ceiling visually and replaces
+the previous remainder renderer; Z1's mesh asset is unchanged.
+Four amber windows, fitted notices and warm practical lights complete the walls.
+The exit doorway has a fitted timber head with no sky gap above its frame.
+
+OVERLAP CHECK
+Checked all 60 decorative/furniture groups against the seven Z2 enemy collider
+volumes while the original roster was active: no overlap candidates.
+Checked the principal wall posts/capitals against decorative groups: no clashes.
+Separated chairs, table groups, chest, coat-tree belongings and cleaning supplies.
+Kept windows, signs and lanterns out of the bearing-post bays and moved the exit
+sign above the local brace. Intended structural joints and mounting contacts remain.
+
+Some aggregate bounding boxes overlap intentionally: the satchel rests on the
+settle, tabletop items rest on a shaped tabletop, and fixtures meet their mounts.
+These were checked as support relationships rather than treated as loose clutter.
+
+FLOOR CONTACT CHECK
+Grounded all new floor furniture and peripheral props on the finished deck at
+Y 6.327. Supported the existing refill stand with a fitted oak plinth, retaining
+its original source transform. Rug planes use a 2 mm rendering offset to avoid
+z-fighting with the deck. Scuff/wax layers use similarly small rendering offsets.
+The music stand has splayed feet, a stem, supported desk and bottom ledge.
+
+TABLETOP AND WALL CONTACT CHECK
+Used temporary authoring mesh colliders to ray-cast the actual table surfaces
+under each mug, bottle, bowl and candle, then removed those temporary colliders.
+Seated the cupboard items on its top and clean mugs on the supported shelf.
+Fitted the shelf back and bearing blocks to the wall. Music pages meet their
+rest/ledge, and the tip notice stands on a foot resting on the piano top.
+Wall fixtures and windows meet their wall planes; local geometry variants keep
+the shared source meshes and materials intact.
+
+MOVEMENT AND NAVIGATION CHECK
+Play Mode: all seven Z2 agents are on the NavMesh and return PathComplete.
+A player-sized capsule sweep along the entry-to-exit route found zero new art
+colliders blocking the route. Generous open space remains around the pianist
+and between the three listening groups.
+Verification state and temporary enemy-stun guard were discarded on stopping.
+
+PIANO, RECIPE AND REFILL CHECK
+The pianist remains linked to the original station and IsPlayingMusic is true
+in Play Mode. The recipe-board viewing ray has no new art blockers.
+The Barrel Right refill has no new art collider in its 1.4 m access check.
+Its location is unchanged; its new accent light matches Level 1's barrel accent.
+The presentation art contains zero BeerSource components.
+
+CHANDALIER INTERACTION CHECK
+The current Level 2 scene contains no FallingChandelier or other chandelier
+interaction components, although the blueprint marks a chandelier location.
+The new suspended candle fixtures are presentation only; no new interaction,
+damage behaviour or unlock condition was introduced.
+
+GATE AND PROGRESSION CHECK
+Z2-to-Z3 saloon doors reuse the existing louvred oak asset. The visual assembly
+is separate from the authoritative gate and follows that gate's active state.
+Tested two active Z2 enemies: original gate stays active.
+Tested one remaining enemy: original gate disables and leaves open to +/-112°.
+Visual leaves remain active and no leaf renderer occupies the original 2.955 m
+passage after opening. The gate binding remains the original rooms[1].exitDoor.
+The player crossed the original Z2 entrance and progression advanced normally.
+RoomProgression source, thresholds, entrance bounds and final/Darlene logic are unchanged.
+
+SCENE AND CONSOLE CHECK
+Saved and reloaded Level 2; zero missing meshes, materials or scripts.
+Zero Unity Console errors after the final compile and reload.
+Original encounter counts remain 7 / 7 / 9 / 7.
+Compared against the pre-Z2 scene: 10865 original scene blocks retained,
+zero original objects/components deleted, and no meaningful original transform
+or gameplay-component changes. Original prefab overrides were restored.
+Restored the original player camera pose, occlusion setting, encounter active
+state and the UI property affected by the Play Mode inspection.
+
+PRESERVATION CHECK
+Level 1 SHA256 unchanged:
+9D699F3D379A0AFB4946AA9B867D054FF5DFCC08925FE64513767E47E0CF0919
+RoomProgression.cs SHA256 unchanged:
+B323CAE0265B4A8B282E932F7F995518E88A90AFDE32E5E574947218CF21DDA8
+Development ref unchanged: f74d78d187c12120755d24f4df14f96d8246f736
+No shared material, texture importer, shader, prefab or rendering-setting edits.
+Verified incidental Unity float/line-ending changes were restored.
+Existing asset GUIDs and metadata were preserved.
+
+SCENE-SPECIFIC ASSETS
+Folder: Assets/_Testing/Art/Level 2/Z2 Piano Lounge
+2 material variants: Z2 Aged Sheet Music; Z2 Music Ink.
+1 prefab: Assemblies/Z2 Gate Driven Saloon Doors.prefab.
+1 editor utility: Editor/Z2PianoLoungeArt.cs.
+90 local mesh assets cover the shell, roof, joinery, notices, musical scores,
+music stand, support furniture, fitted rugs and shortened chandelier variants.
+Some unused intermediate local fixture/lettering meshes retain their metadata.
+Z2-created-assets.txt lists every scene-specific asset file.
+Reused Level 1/Z1 wood, glass, weave, practical-light and depth-tested lettering
+materials unchanged. Reused the gate-state presentation adapter and visual
+candle-flicker component without altering their scripts.
+
+SCOPED VISUAL REVIEW
+Palette discipline: 4/5 — Level 1 oak, walnut, amber, parchment and muted weave.
+Style uniformity: 4/5 — existing low-poly models, modest bevels and pixelated lighting.
+Lighting depth: 4/5 — warm stage focus, listening pools and readable darker timber.
+Silhouette/readability: 4/5 — clear enemy spacing and open central circulation.
+UI intentionality: 3/5 — existing game UI preserved; no UI redesign in this pass.
+Feedback visibility: 3/5 — original musical notes, refill glow and gate motion retained.
+Reviewed the actual player camera at FOV 80 and several room views.
+No player build was run for this environmental pass.
+
+WORKFLOW REFERENCES
+Unity using-unity; craft-game-floors; art-direction; scene-lighting;
+visual-scorecard. Used the existing Unity MCP bridge because the project's
+Pipeline package is not installed; no package or tool setup changes were made.
+The user's Level 1 references and art direction remain the art bible.
+
+SCREENSHOTS
+z2-final-lounge-02.png — room composition, roof, tables and piano focus.
+z2-final-piano-01.png — piano, original performer/bench, music and belongings.
+z2-final-service-02.png — recipe setting, exit and service-side architecture.
+
+Stopped before decorating Room 3.

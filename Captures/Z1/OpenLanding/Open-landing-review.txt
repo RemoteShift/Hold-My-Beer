@@ -1,0 +1,118 @@
+HOLD MY BEER — Z1 OPEN STAIR LANDING CORRECTION
+
+Scene: D:/GUC/Video Game Design/Project/Hold My Beer/Assets/_Testing/Scenes/Level 2.unity
+Branch: feature/level-2-visual-polish
+
+ACCESS AND LAYOUT
+Removed the full-height decorative stair enclosure. Restored the original
+Level 1-style guards at the actual deck/void edges: Deck edge above recess,
+Deck notch west, Deck notch south, and Upper landing west. The sloping stair
+handrails, flights, landings and floor/void geometry are retained.
+
+The space west of the landing is a real stairwell void. The bay east of the
+stair head already has a floor, so it is now accessible through a framed
+opening in the existing return wall. The recipe-board wall remains intact.
+Removed low decorative joinery that falsely fenced the bay's open east side,
+so the bay connects back into the main lounge as well as to the landing.
+
+ARCHITECTURE
+The passage has walnut jambs, oak bearing feet/capitals, a supported lintel,
+fitted pegs and a shallow transition sill. Clear passage is approximately
+2 m wide with over 3 m of headroom. The sill joins the original Y 6.30 landing
+to the Y 6.327 finished deck without moving the existing floors.
+Retained the eave closures separately from the removed enclosure.
+Refitted the bay's wall panels and corner supports beneath the existing roof.
+
+Collision and wall-skin variants cut only the new passage through the return.
+The original wall object and its metadata remain. A scene-local NavMeshLink
+connects the existing navigation across the old wall footprint; no global
+NavMesh asset was rebuilt.
+
+The inherited invisible Plane (1) boundary was also cut at the passage.
+The first physical test exposed its one-way collision: entry worked but
+return did not. Its local replacement now keeps the surrounding boundary
+while allowing the passage in both directions.
+
+PRACTICAL USE
+Furnished the existing bay as a small landing sitting/coat area: an oak settle,
+the relocated coat tree and boots, a woven rug, an amber six-pane window,
+relocated lanterns and welcome notice, and a drinks cupboard with a jug,
+tankard and candle. The middle remains a clear through-route.
+The previous barrel-stock notice remains present elsewhere in Z1.
+
+PHYSICAL ACCESS CHECK
+Drove the actual player Rigidbody/capsule along seven waypoints:
+landing approach -> new portal -> rear bay -> main lounge -> rear bay ->
+portal in reverse -> stair-arrival approach.
+All seven reached in 12.46 seconds. Player centre Y stayed between
+7.3000 and 7.3292: no fall or stuck point. This used normal physics collision,
+not repeated teleporting through the doorway. Temporary verification state
+and the enemy-stun guard were discarded on leaving Play Mode.
+
+NAVIGATION CHECK
+All seven Z1 enemy agents return PathComplete to the rear bay.
+The existing roster remains 7 / 7 / 9 / 7 across the four encounters.
+The original Z1 gate remained closed with seven active enemies.
+No progression counter, gate condition or entrance trigger was changed.
+
+CONTACT AND OVERLAP CHECK
+The new decorative groups have no pairwise overlap candidates.
+No new furnishing overlaps the original Z1 enemy collider volumes.
+The cupboard follows the actual slanted wall. Two aggregate-box candidates
+against the long skirting rails were resolved with vertex projections:
+9.998 mm clearance from the walnut skirting and exact contact with its oak cap.
+Floor props meet the finished deck; tabletop props rest on the cupboard.
+The rug uses a 2 mm rendering offset to avoid floor z-fighting.
+The recipe board's viewing ray remains clear.
+
+ASSET AND CONSOLE CHECK
+Saved and reloaded Level 2. Zero missing meshes, materials or scripts.
+Zero Unity Console errors after the final compile and reload.
+Original player/camera pose and occlusion setting restored; Play Mode stopped.
+Original UI prefab property restored after verification.
+
+PRESERVATION
+No original transform outside the Z1 art hierarchy changed.
+No existing gameplay-script component data outside that hierarchy changed.
+The four intentional retired collider components are the old outside/back
+landing guards, the return-wall collider and the invisible boundary collider.
+The wall/boundary are replaced locally with versions containing the portal.
+Existing floors, stair flights, stair opening, enemies, resources, recipe-board
+object, Room 2 dressing and progression references remain in place.
+Static decorative notice records were rebaked/restored; no gameplay object
+was removed. Existing shared asset GUIDs and metadata are preserved.
+
+Level 1 SHA256 unchanged:
+9D699F3D379A0AFB4946AA9B867D054FF5DFCC08925FE64513767E47E0CF0919
+RoomProgression.cs SHA256 unchanged:
+B323CAE0265B4A8B282E932F7F995518E88A90AFDE32E5E574947218CF21DDA8
+Development ref unchanged: f74d78d187c12120755d24f4df14f96d8246f736
+Verified incidental Unity material-float/line-ending changes were restored.
+
+LOCAL ASSETS
+Folder: Assets/_Testing/Art/Level 2/Z1 Open Landing
+24 local mesh assets and 1 editor authoring utility, Z1OpenLandingArt.cs.
+No new material, shader, texture-import or global rendering changes.
+Reuses the established oak, walnut, trim, amber glass, weave, iron and lighting.
+One scene-local NavMeshLink uses the already-installed AI Navigation package.
+created-assets.txt lists the files.
+
+VISUAL REVIEW
+Palette discipline: 4/5 — existing Green Well materials and amber practicals.
+Style uniformity: 4/5 — original stair craft and matching timber joinery.
+Lighting depth: 4/5 — warm, visible landing/bay and readable stairwell depth.
+Silhouette/readability: 4/5 — open passage and central circulation remain clear.
+UI intentionality: 3/5 — existing UI preserved.
+Feedback visibility: 3/5 — existing game feedback preserved.
+Reviewed the stair arrival and both sides of the new passage at player eye height.
+No player build was needed for this architectural correction.
+
+REFERENCES
+Level 2 Blueprint: floor plan and railing legend.
+Level 1: original stair-guard assemblies and saloon materials.
+Unity AI Navigation 2.0 NavMeshLink documentation and live API reflection.
+
+VIEWS
+landing-open-overview-01.png — open stair arrival with real drop-edge guards.
+landing-finished-bay-interior-01.png — furnished bay and return to the landing.
+landing-rear-bay-01.png — view through the new passage toward the main lounge.

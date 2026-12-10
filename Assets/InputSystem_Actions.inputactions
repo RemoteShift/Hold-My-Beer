@@ -79,19 +79,19 @@
                     "initialStateCheck": false
                 },
                 {
-                    "name": "Dash",
+                    "name": "Push",
                     "type": "Button",
-                    "id": "2999fbde-09c9-4486-83f7-cf188f86bfde",
+                    "id": "1b54a51a-7293-46b5-9e77-29790aff47e8",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
                 },
                 {
-                    "name": "Slide",
+                    "name": "Unbeer",
                     "type": "Button",
-                    "id": "06009031-0f86-4959-b31e-0120b53aa556",
-                    "expectedControlType": "",
+                    "id": "3d7f1688-25b6-4d53-a15e-3f8cfecea76a",
+                    "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -386,28 +386,6 @@
                 },
                 {
                     "name": "",
-                    "id": "ec8b940b-acf4-49f0-8912-d6b84bd9cb24",
-                    "path": "<Keyboard>/leftShift",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Keyboard&Mouse",
-                    "action": "Dash",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "82456c9c-d46a-4359-b072-412a2c563ad7",
-                    "path": "<Gamepad>/buttonEast",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Gamepad",
-                    "action": "Dash",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "eb40bb66-4559-4dfa-9a2f-820438abb426",
                     "path": "<Keyboard>/space",
                     "interactions": "",
@@ -485,23 +463,45 @@
                 },
                 {
                     "name": "",
-                    "id": "3cd09056-1a8c-4b61-b319-abb383e70876",
-                    "path": "<Keyboard>/leftCtrl",
+                    "id": "70d128a4-e962-4394-83c0-eb0e32a7e8ad",
+                    "path": "<Keyboard>/e",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "Slide",
+                    "groups": "Keyboard&Mouse",
+                    "action": "Push",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "9af588ed-afb5-4699-8f8e-8313191c8779",
-                    "path": "<Gamepad>/leftShoulder",
+                    "id": "9d54e02b-d0f9-489d-b1a8-d38b2650ae41",
+                    "path": "<Gamepad>/buttonEast",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Gamepad",
-                    "action": "Slide",
+                    "groups": "Gamepad",
+                    "action": "Push",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7228a4db-6392-4e69-a467-2b103c62fc87",
+                    "path": "<Mouse>/rightButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "Unbeer",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8df6c4ab-8cc8-4fde-9510-f9110f92f2f3",
+                    "path": "<Gamepad>/buttonNorth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Gamepad",
+                    "action": "Unbeer",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

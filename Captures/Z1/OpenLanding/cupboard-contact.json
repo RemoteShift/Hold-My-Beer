@@ -1,0 +1,13 @@
+{
+  "slantedWallNormal": "(0.0265, 0.0000, 0.9996)",
+  "cupboardTrimClearances": [
+    {
+      "trim": "Counter Recessed Walnut - fitted joinery",
+      "clearance": 0.00999832153
+    },
+    {
+      "trim": "Counter Golden Oak Trim - fitted joinery",
+      "clearance": 0.0
+    }
+  ]
+}

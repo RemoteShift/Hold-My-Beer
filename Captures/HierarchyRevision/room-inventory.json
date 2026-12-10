@@ -1,0 +1,3298 @@
+[
+  {
+    "name": "Z1 - Green Well Landing Lounge",
+    "stages": [
+      {
+        "name": "01 - Fitted wall finishes and stair joinery",
+        "children": [
+          {
+            "name": "Oak panels, chair rails and bearing plates",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Load bearing wall posts",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Recipe board architectural alcove - clear approach",
+            "active": true,
+            "children": 8,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Stair opening finish - existing rails retained",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Existing shell visual - Z1 ceiling opened only",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Horizontal Timber Wall Skin",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Oak Wainscot Skin",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Existing Deck Surface Finish",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "02 - East wing gable, Z1 bay only",
+        "children": [
+          {
+            "name": "Two sloping oak board planes with staggered seams",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Walnut principal rafters, tie beams, king posts and fitted braces",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Ridge, paired purlins and wall plates",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Framed gable ends above existing walls",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Purpose made chandelier suspension points",
+            "active": true,
+            "children": 6,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Solid roof backing behind the readable board seams",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Solid dark gable boarding",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "03 - Inhabited lounge groups",
+        "children": [
+          {
+            "name": "First pair - the pulled-out chair is an existing gameplay prop",
+            "active": true,
+            "children": 12,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Second pair - existing pushable chair retained",
+            "active": true,
+            "children": 12,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "West wall settle and quiet drinks table",
+            "active": true,
+            "children": 13,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Window-side conversation nook",
+            "active": true,
+            "children": 14,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Saloon Woven Runner",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - Saloon Woven Runner",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Panelled settle by the stairwell",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "04 - Stocked bar and working service supplies",
+        "children": [
+          {
+            "name": "East bar - fully stocked backbar with oak lips",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - barrel-wood-closed",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - barrel-wood-closed",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - bucket-wooden-a-fantasy",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - bag-standing-farm",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - crate-wood-a-short-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Fitted wall sconce 13.74905 18.59835",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted wall sconce 13.72905 8.168352",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "05 - Notices, windows and personal belongings",
+        "children": [
+          {
+            "name": "Decor - haversack-closed",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Amber six-pane windows in the existing saloon language",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Deliberate notice and trophy clusters",
+            "active": true,
+            "children": 6,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Service edge - supplies, swept dirt and personal belongings",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "06 - Local wear, wax and unfinished meals",
+        "children": [
+          {
+            "name": "Z1 Drink Rings and Scuffs - fitted joinery",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Pooled Candle Wax - fitted joinery",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "07 - Z1 to Z2 saloon door presentation",
+        "children": [
+          {
+            "name": "Z1 Louvred Oak Saloon Doors - presentation only",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform",
+              "Z1SaloonDoorPresentation"
+            ]
+          },
+          {
+            "name": "Counter Polished Oak - fitted joinery",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - lantern-storm",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Amber lantern pool",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "Z1PracticalFlicker",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Decor - lantern-storm",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Amber lantern pool",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "Z1PracticalFlicker",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Z1 Aged Iron - fitted joinery",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "08 - Reviewed stair enclosure and inhabited details",
+        "children": [
+          {
+            "name": "Z1 Barrel Refill Accent - matched to Level 1",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Solid timber stairwell enclosure - existing collision retained",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Proper bar-height oak stools - clear of the Powder Keg",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Recipe alcove fitted bearing blocks",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "West wall service cabinet and unfinished supper",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Counter Polished Oak - fitted joinery",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Clean mug service shelf",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "09 - Taller lounge and timber barrel service",
+        "children": [
+          {
+            "name": "Raised doorway spandrel and fitted cornice",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "North-east barrel store and working oak cupboard",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Level 1 farm broom - east cleaning kit",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - Level 1 farm broom - west service edge",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "10 - Open stair landing and rear lounge bay",
+        "children": [
+          {
+            "name": "01 - Open stair edges and framed rear-bay portal",
+            "active": true,
+            "children": 9,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "02 - Accessible landing sitting and coat bay",
+            "active": true,
+            "children": 14,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "11 - Roof-connected landing partition",
+        "children": [
+          {
+            "name": "Corner post collision within existing return footprint",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "BoxCollider",
+              "NavMeshObstacle"
+            ]
+          },
+          {
+            "name": "Counter Recessed Walnut - fitted roof connections",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Golden Oak Trim - fitted roof connections",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Z2 - Green Well Piano Lounge",
+    "stages": [
+      {
+        "name": "01 - Oak room shell and fitted walnut joinery",
+        "children": [
+          {
+            "name": "Z2 Warm Boarded Wall Faces",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z2 Lower Oak Wall Panels",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z2 Finished Oak Deck",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Existing shell remainder - Z2 ceiling opened only",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Chair rails terminating at piano and recipe alcove",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Supported room bay posts and bearing plates",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Framed recipe alcove - original board retained",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "02 - Raised east-wing gable continuation",
+        "children": [
+          {
+            "name": "Seamed oak underside continuing Z1 ridge",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Z2 Solid Oak Roof Backing",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Walnut trusses with housed braces and iron saddles",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Boarded gable ends and raised west partition",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Chandeliers seated on roof tie beams",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Z2 Solid Gable End Backing",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "03 - Piano performance corner and musician belongings",
+        "children": [
+          {
+            "name": "Fitted lantern 13.978 -16.02",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted lantern 13.978 -20.08",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - mason-jar-4july",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - candle-table-a-lit-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Piano candle pool",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "Z1PracticalFlicker",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Score on existing piano -18.25",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Score on existing piano -17.88",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Companion music stand - clear of pianist",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform",
+              "BoxCollider",
+              "NavMeshObstacle"
+            ]
+          },
+          {
+            "name": "Decor - Saloon Woven Runner",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - chest-wooden-round-small-fantasy",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform",
+              "BoxCollider",
+              "NavMeshObstacle"
+            ]
+          },
+          {
+            "name": "Decor - book-fantasy-a",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Recessed Walnut - fitted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Polished Oak - fitted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "04 - Listening tables and worn woven rugs",
+        "children": [
+          {
+            "name": "North listening pair - clear recipe approach",
+            "active": true,
+            "children": 10,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Central listening pair with an empty chair",
+            "active": true,
+            "children": 10,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "South listening pair facing the piano",
+            "active": true,
+            "children": 10,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "South wall oak settle with musician satchel",
+            "active": false,
+            "children": 3,
+            "components": [
+              "Transform",
+              "BoxCollider",
+              "NavMeshObstacle"
+            ]
+          },
+          {
+            "name": "Decor - haversack-closed",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - Saloon Woven Runner",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "05 - Service cupboard and refill setting",
+        "children": [
+          {
+            "name": "Decor - cabinet-ground-wood",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform",
+              "BoxCollider",
+              "NavMeshObstacle"
+            ]
+          },
+          {
+            "name": "Decor - jug-milk-metal-a",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - basket-bread-braided-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - beer-glass-wood-a-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Supported clean-mug shelf",
+            "active": true,
+            "children": 6,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Z2 Barrel Refill Accent - matched to Level 1",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Decor - broom-farm",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - bucket-wooden-a-fantasy",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Counter Polished Oak - fitted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "06 - Windows, performance notices and personal details",
+        "children": [
+          {
+            "name": "Decor - Freestanding Coat Tree",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted lantern 13.968 -12.95",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted lantern 13.15 -24.422",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted lantern -5.4 -24.422",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted lantern 6.8 -4.987",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted lantern -0.8 -4.987",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - boot-rain-dirty-a",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - boot-rain-dirty-b",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "07 - Gate-driven saloon doors to Z3",
+        "children": [
+          {
+            "name": "Z2 Louvred Oak Saloon Doors - gate presentation",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform",
+              "Z1SaloonDoorPresentation"
+            ]
+          },
+          {
+            "name": "Counter Polished Oak - fitted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Fitted doorway head to raised west partition",
+            "active": false,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted Z2 to Z3 portal - original passage",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "08 - Local wear and candle details",
+        "children": [
+          {
+            "name": "Z1 Pooled Candle Wax - fitted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Drink Rings and Scuffs - fitted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Z3 - Green Well Gambling Hall",
+    "stages": [
+      {
+        "name": "01 - Fitted oak shell and recipe setting",
+        "children": [
+          {
+            "name": "Z3 warm horizontal wall faces fitted to both roof slopes",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z3 lower oak wall panels",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z3 existing deck surface finish - original collision",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Existing shell remainder - Z3 ceiling opened only",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Recessed Walnut - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Golden Oak Trim - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "02 - Supported west gable and east annex roof",
+        "children": [
+          {
+            "name": "Seamed oak boards - west gable and east annex",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Solid roof backing behind board seams",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -40.792 -24.438",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -7.406 -24.438",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -40.792 -18",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -7.406 -18",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -40.792 -11.2",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -7.406 -11.2",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -40.792 -5.054",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -7.406 -5.054",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -16.2 -24.428",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -16.2 -18",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -16.2 -5.054",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -34 -24.548",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -32 -24.548",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -19.9 -24.548",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -11.5 -24.548",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -32 -4.904",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -21.3 -4.904",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -11.5 -4.904",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Counter Polished Oak - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Aged Iron - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Recessed Walnut - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "03 - Handcrafted roulette table and dealer station",
+        "children": [
+          {
+            "name": "Roulette table oak case and walnut trestles",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Faded felt and printed roulette betting layout",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Hand-built thirty-seven-pocket roulette wheel",
+            "active": true,
+            "children": 8,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Oak chip tray with seated reserve stacks",
+            "active": true,
+            "children": 7,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Patron's placed red bet",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Patron's placed blue bet",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Small ivory wager",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Dealer rake resting flat on felt edge",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - beer-glass-wood-a-full-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Braced oak bar stool -32.5 -13.7",
+            "active": false,
+            "children": 2,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Braced oak bar stool -30.6 -13.7",
+            "active": false,
+            "children": 2,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Braced oak bar stool -35.2 -11.4",
+            "active": false,
+            "children": 2,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Braced oak bar stool -29.8 -7.7",
+            "active": false,
+            "children": 2,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "04 - Inhabited card games and pause-card keepsakes",
+        "children": [
+          {
+            "name": "Eastern card game with pause-card hand",
+            "active": true,
+            "children": 25,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "South-west poker game with a recently vacated seat",
+            "active": true,
+            "children": 25,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "05 - Existing bar and stocked cashier service",
+        "children": [
+          {
+            "name": "South wall stocked cashier backbar",
+            "active": true,
+            "children": 39,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Cashier's open ledger and accounting lines",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - bottle-ink-quill-a",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Oak chip tray with seated reserve stacks",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Oak cashier money box with iron fittings",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - pouch-money-small-standing-closed-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - coins-columns-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Braced oak bar stool -28 -21.8",
+            "active": false,
+            "children": 2,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Braced oak bar stool -23 -21.8",
+            "active": false,
+            "children": 2,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Fitted low oak refill cradle support",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - cabinet-ground-wood",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Oak chip tray with seated reserve stacks",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - pouch-money-small-standing-opened-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - chest-wooden-round-small-fantasy",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Cashier shelf candle warmth",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Cashier shelf candle warmth",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Cashier shelf candle warmth",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "06 - Windows, personal belongings and service corners",
+        "children": [
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "West window settle and unfinished small supper",
+            "active": false,
+            "children": 3,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - table-round-b-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - bread-bowl",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - beer-glass-wood-a-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - bottle-beer-empty-summer-camp",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - candle-table-a-lit-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Local candle pool",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "Z1PracticalFlicker",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Decor - chair-dinner-farm-a",
+            "active": false,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - haversack-closed",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - crate-wood-a-short-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - bag-standing-farm",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - pouch-money-small-lying-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - bucket-wooden-a-fantasy",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - broom-farm",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - crate-wood-a-short-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - basket-bun-wheat-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - Freestanding Coat Tree",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - boot-rain-dirty-a",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - boot-rain-dirty-b",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - South Antlers and Shotgun",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Spare wagon wheel leaning on floor and wall trim",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "BoxCollider",
+              "NavMeshObstacle"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "07 - Timber mounted amber practicals",
+        "children": [
+          {
+            "name": "Muted amber window pool",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Muted amber window pool",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Muted amber window pool",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Muted amber window pool",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Candle chandelier fixed to tie beam -30.7 -11.2",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Candle chandelier fixed to tie beam -34.6 -18",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Candle chandelier fixed to tie beam -24.5 -18",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Candle chandelier fixed to tie beam -13.8 -11.2",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -40.702 -22.2",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -40.702 -16.5",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -40.702 -5.9",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -38.1 -24.418",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -32.6 -24.418",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -19 -24.418",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -9.9 -24.418",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -39 -5.034",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -29.4 -5.034",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -20.35 -5.034",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -10.5 -5.034",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -7.496 -22.5",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -7.496 -10.2",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "08 - Existing gate driven doors to office",
+        "children": [
+          {
+            "name": "Z3 Louvred Oak Saloon Doors - authoritative gate presentation",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform",
+              "Z1SaloonDoorPresentation"
+            ]
+          },
+          {
+            "name": "Counter Polished Oak - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Warm Horizontal Timber - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Recessed Walnut - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "09 - Varied woven rugs and local wear",
+        "children": [
+          {
+            "name": "Z3 Rust Diamond Roulette Carpet",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z3 Ochre Kilim Card Table Rug",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z3 Charcoal Cross Poker Rug",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z3 Faded Short Arrival Runner",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z3 Worn Ledger Leather - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Pooled Candle Wax - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Drink Rings and Scuffs - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Z4 - Green Well Private Office",
+    "stages": [
+      {
+        "name": "01 - Fitted timber office shell",
+        "children": [
+          {
+            "name": "Z4 fitted horizontal timber wall faces",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z4 lower oak wall panels",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z4 existing deck surface finish - original collision",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Existing shell remainder - Z4 ceiling opened only",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Recessed Walnut - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Golden Oak Trim - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "02 - Continuous supported west gable",
+        "children": [
+          {
+            "name": "Oak boards continuing the west gable",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Roof seam backing",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -40.792 -4.264",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -16.627 -4.264",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -40.792 2",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -16.627 2",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -40.792 9.9",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -16.627 9.9",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -40.792 15.55",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -16.627 15.55",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -40.792 20.9499",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -16.627 20.9499",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -38 -4.414",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -32 -4.414",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -26.1 -4.414",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -20.1 -4.414",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -36.8 21.0999",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -32 21.0999",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -26.1 21.0999",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Floor seated bearing post -19.65 21.0999",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Counter Polished Oak - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Aged Iron - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Recessed Walnut - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Counter Golden Oak Trim - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "03 - Owner desk and visitor accounts",
+        "children": [
+          {
+            "name": "Owner desk and interrupted accounts",
+            "active": true,
+            "children": 16,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "04 - Safe correspondence and archive",
+        "children": [
+          {
+            "name": "Roll-top correspondence station",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Iron cash safe and north archive",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - cabinet-ground-wood",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Unrolled delivery route map",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - book-stack-b",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - pouch-money-small-standing-closed-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - cabinet-ground-wood",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - book-stack-a",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Oak office money box with iron fittings",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - bottle-beer-full-summer-camp",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - beer-glass-metal-a-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "County route map on a fitted timber hanger",
+            "active": true,
+            "children": 5,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "05 - Visitor lounge and personal belongings",
+        "children": [
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Southwest Six-Pane Window",
+            "active": true,
+            "children": 31,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Visitor sofa and coffee table",
+            "active": true,
+            "children": 8,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - Freestanding Coat Tree",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - boot-rain-dirty-a",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - boot-rain-dirty-b",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Darlene fitted oak presentation mount",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - cabinet-ground-wood",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - book-stack-c",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Folded sealed correspondence",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - bottle-ink-quill-a",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Fitted stand below unchanged refill barrel",
+            "active": true,
+            "children": 1,
+            "components": [
+              "Transform",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - crate-wood-a-short-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer",
+              "NavMeshObstacle",
+              "BoxCollider"
+            ]
+          },
+          {
+            "name": "Decor - chest-basket-fantasy",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Decor - pouch-money-small-standing-closed-fantasy",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - broom-farm",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Decor - bucket-wooden-a-fantasy",
+            "active": true,
+            "children": 2,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "06 - Timber mounted amber practicals",
+        "children": [
+          {
+            "name": "Amber window radiance",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Amber window radiance",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Amber window radiance",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Amber window radiance",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Darlene warm display light",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Refill barrel warm practical",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "Light",
+              "UniversalAdditionalLightData"
+            ]
+          },
+          {
+            "name": "Candle chandelier fixed to roof tie -28.8 9.9",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Candle chandelier fixed to roof tie -28.8 2",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Candle chandelier fixed to roof tie -38.3 2",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Candle chandelier fixed to roof tie -22.1 15.55",
+            "active": true,
+            "children": 4,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -40.702 -2.3",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -40.702 7.5",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -40.702 18.9",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -38.8 -4.284",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -33.15 -4.284",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -24 -4.284",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -18.9 -4.284",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -36.15 20.9699",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -31 20.9699",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -26.6 20.9699",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -18.1 20.9699",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -16.717 0",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -16.717 8.5",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          },
+          {
+            "name": "Fitted iron lantern -16.717 18.6",
+            "active": true,
+            "children": 3,
+            "components": [
+              "Transform"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "07 - Three distinct worn rugs and local wear",
+        "children": [
+          {
+            "name": "Z4 Faded Rust Star Medallion",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z4 Sage Herringbone Visitor Carpet",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z4 Narrow Ochre Diamond Runner",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z4 Worn Ledger Leather - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Pooled Candle Wax - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          },
+          {
+            "name": "Z1 Drink Rings and Scuffs - crafted geometry",
+            "active": true,
+            "children": 0,
+            "components": [
+              "Transform",
+              "MeshFilter",
+              "MeshRenderer"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

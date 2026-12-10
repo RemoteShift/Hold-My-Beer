@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Z4 Faded Rust Star Medallion",
+    "size": [
+      6.7,
+      5.8
+    ],
+    "texture": [
+      858,
+      742
+    ],
+    "aspectError": 0.00100581429
+  },
+  {
+    "name": "Z4 Sage Herringbone Visitor Carpet",
+    "size": [
+      4.8,
+      5.8
+    ],
+    "texture": [
+      614,
+      742
+    ],
+    "aspectError": 0.000112315924
+  },
+  {
+    "name": "Z4 Narrow Ochre Diamond Runner",
+    "size": [
+      1.65,
+      3.4
+    ],
+    "texture": [
+      211,
+      435
+    ],
+    "aspectError": 0.000487592479
+  },
+  {
+    "name": "Barrel Top",
+    "transform": [
+      -39.47153,
+      6.542,
+      17.64621
+    ],
+    "originalLow": 6.542,
+    "supportTop": 6.542
+  }
+]

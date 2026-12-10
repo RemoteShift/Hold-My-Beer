@@ -1,0 +1,118 @@
+{
+  "frame": 12428,
+  "routes": [
+    {
+      "name": "Z1 rear landing portal",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 4
+    },
+    {
+      "name": "Z1 recipe approach",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z1 refill approach",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z2 piano approach",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z2 musician corner bypass",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z2 west wall post and refill",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z2 recipe approach",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z3 service cluster bypass",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z3 refill approach",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z3 north circulation",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z4 archive approach",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z4 Darlene approach",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    },
+    {
+      "name": "Z4 refill approach",
+      "startOnMesh": true,
+      "endOnMesh": true,
+      "complete": true,
+      "corners": 2
+    }
+  ],
+  "playerCapsuleSweeps": [
+    {
+      "name": "Z1 open landing passage",
+      "clear": true,
+      "hits": []
+    },
+    {
+      "name": "Z2 musician group clearance",
+      "clear": true,
+      "hits": []
+    },
+    {
+      "name": "Z3 storage group clearance",
+      "clear": true,
+      "hits": []
+    },
+    {
+      "name": "Z4 archive frontage",
+      "clear": true,
+      "hits": []
+    }
+  ]
+}

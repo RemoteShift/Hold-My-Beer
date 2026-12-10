@@ -1,0 +1,122 @@
+{
+  "contacts": [
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Musician belongings - guitar stool and satchel/Classical guitar - resting against timber",
+      "surfaceGap": 0.001,
+      "translation": -0.030861808,
+      "verticesChecked": 1085,
+      "floorGap": 4.76837158E-07,
+      "min": [
+        13.6904087,
+        6.32700062,
+        -20.8175125
+      ],
+      "max": [
+        13.9269981,
+        7.504799,
+        -20.3824844
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Service storage - spare wheel supplies and cleaning kit/Decor - Spare wagon wheel leaning on floor and wall trim",
+      "surfaceGap": 0.001,
+      "translation": -0.09590818,
+      "verticesChecked": 2033,
+      "floorGap": 4.76837158E-07,
+      "min": [
+        -40.8270721,
+        6.32700062,
+        -24.4676971
+      ],
+      "max": [
+        -40.41989,
+        7.680627,
+        -23.1123047
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Service storage - spare wheel supplies and cleaning kit/Decor - broom-farm",
+      "surfaceGap": 0.001,
+      "translation": 0.153233632,
+      "verticesChecked": 470,
+      "floorGap": -4.76837158E-07,
+      "min": [
+        -40.9245071,
+        6.32699966,
+        -21.7900543
+      ],
+      "max": [
+        -40.3543,
+        8.06034,
+        -21.608181
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Iron cash safe and north archive/Archive access - folding steps and document basket/Folding wooden archive steps",
+      "surfaceGap": 0.001,
+      "translation": 0.0167149771,
+      "verticesChecked": 423,
+      "floorGap": -4.76837158E-07,
+      "min": [
+        -32.8083267,
+        6.32699966,
+        20.32658
+      ],
+      "max": [
+        -32.1516724,
+        7.376999,
+        21.1468468
+      ]
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Iron cash safe and north archive/Archive access - folding steps and document basket/Decor - chest-basket-fantasy",
+      "surfaceGap": 0.001,
+      "translation": 0.132162377,
+      "verticesChecked": 2993,
+      "floorGap": -4.76837158E-07,
+      "min": [
+        -36.8950043,
+        6.32699966,
+        20.7054176
+      ],
+      "max": [
+        -36.345,
+        6.55361938,
+        21.0189018
+      ]
+    }
+  ],
+  "floorTargets": [
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Musician belongings - guitar stool and satchel/Classical guitar - resting against timber",
+      "gap": 4.76837158E-07
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Service storage - spare wheel supplies and cleaning kit/Decor - Spare wagon wheel leaning on floor and wall trim",
+      "gap": 4.76837158E-07
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/04 - Bar and Cashier Service/Service storage - spare wheel supplies and cleaning kit/Decor - broom-farm",
+      "gap": -4.76837158E-07
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Iron cash safe and north archive/Archive access - folding steps and document basket/Folding wooden archive steps",
+      "gap": -4.76837158E-07
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/04 - Service and Storage/Iron cash safe and north archive/Archive access - folding steps and document basket/Decor - chest-basket-fantasy",
+      "gap": -4.76837158E-07
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Musician belongings - guitar stool and satchel/Level 1 wooden musician stool",
+      "gap": -4.76837158E-07
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/05 - Furniture and Table Settings/Piano - Performance Station and Musician Details/Musician belongings - guitar stool and satchel/Decor - haversack-closed",
+      "gap": 4.76837158E-07
+    }
+  ],
+  "furnitureOverlapCandidates": [],
+  "unrelatedPoseChanges": [],
+  "functionalChanges": []
+}

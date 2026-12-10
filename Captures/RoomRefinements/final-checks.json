@@ -1,0 +1,187 @@
+{
+  "scene": "Assets/_Testing/Scenes/Level 2.unity",
+  "dirty": false,
+  "playing": false,
+  "background": true,
+  "missing": {
+    "scripts": 0,
+    "meshes": 0,
+    "materials": 0
+  },
+  "activePrototypeRenderers": 0,
+  "assets": [
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Materials/Z4 Worn Honey Oak Visitor Chairs.mat",
+      "guid": "30e5e0794d11f6a45a0966d93eb07df8"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z1 Lantern Hanger 01.asset",
+      "guid": "70dfa72f836fc3b42b7b89bdc0cda69b"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z1 Lantern Hanger 02.asset",
+      "guid": "632144d6c1358c240a27fbdbb3920d7b"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z1 Lantern Hanger 08.asset",
+      "guid": "7e6d04880c398964e8fb55b8d0cf463a"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z1 Lantern Hanger 09.asset",
+      "guid": "e36ceabf34f618a4c85eb8d190478479"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Joint Pegs - fitted west joints.asset",
+      "guid": "28e1b3214ea58e74aab07423d8cb8778"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Post-Seated West Braces Counter Recessed Walnut.asset",
+      "guid": "d0d985336d3a8804cb6271997b48e3d8"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Supported West Ledger Counter Recessed Walnut.asset",
+      "guid": "d450920f67887fb47ad1184a6b5daa8a"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Truss Straps - fitted west joints.asset",
+      "guid": "9d32da83749203440897275d23c4550d"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Trusses - clear west bearing joints.asset",
+      "guid": "58229c58bdd2e3d48b9fed916ac93bcc"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 Upper West Infill - matching world-scale planks.asset",
+      "guid": "66bf9660cda19f64782e72e0e3d7cd57"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 West Intermediate Bearing Post Counter Polished Oak.asset",
+      "guid": "44bd3d4bf2763314fbb045c16abe9a40"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 West Intermediate Bearing Post Counter Recessed Walnut.asset",
+      "guid": "bb3e8835f628dc248a22a1717cb5c51c"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 West Joint Straps and Pegs Counter Golden Oak Trim.asset",
+      "guid": "79765d7948305384c83a95da6dae41cb"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Room Refinements/Meshes/Z2 West Joint Straps and Pegs Z1 Aged Iron.asset",
+      "guid": "50c8e3b85c158fa45b5c5f1be6277aa0"
+    }
+  ],
+  "windows": [
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z1 - Green Well Landing Lounge/06 - Windows and Wall Decor/Decor - Rear landing six-pane window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z2 - Green Well Piano Lounge/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z3 - Green Well Gambling Hall/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    },
+    {
+      "path": "Environment/01 - Rooms/Z4 - Green Well Private Office/06 - Windows and Wall Decor/Decor - Southwest Six-Pane Window",
+      "rails": 4,
+      "mullions": 1,
+      "panes": 6
+    }
+  ],
+  "enemyRosters": [
+    7,
+    7,
+    9,
+    7
+  ],
+  "navDataReferencePreserved": true,
+  "newScriptsInProject": 0,
+  "sourceCount": 12
+}

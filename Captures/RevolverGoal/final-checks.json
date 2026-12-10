@@ -1,0 +1,46 @@
+{
+  "scene": "Assets/_Testing/Scenes/Level 2.unity",
+  "dirty": false,
+  "playing": false,
+  "rewardReady": true,
+  "revolverVisible": true,
+  "glockVisible": false,
+  "goalTextVisible": false,
+  "originalColliderUnchanged": true,
+  "originalRootPositionUnchanged": true,
+  "progressionBinding": true,
+  "missingMeshes": 0,
+  "missingMaterials": 0,
+  "missingScripts": 0,
+  "assets": [
+    {
+      "path": "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Deep Olive Felt.mat",
+      "guid": "cad00644bc4d6034aa2d80a007d12571"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Engraved Antique Brass.mat",
+      "guid": "3dad0dc5170e4d347af9c57a2329e627"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Shaded Amber Wick.mat",
+      "guid": "cd14c923ac3b66f4a82d8e1e5953b736"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Worn Blued Steel.mat",
+      "guid": "46ab1609bb1f76043b65bab29bcdfb65"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Worn Walnut Grip.mat",
+      "guid": "7dadf951997b30240ba35317ed3e4cfb"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Darlene Revolver/Meshes/Darlene Engraved Frontier Revolver.asset",
+      "guid": "d0ec0f32c3098b648bef79a9079dd6f4"
+    },
+    {
+      "path": "Assets/_Testing/Art/Level 2/Darlene Revolver/Meshes/Darlene Fitted Felt Cradle and Shaded Display Lamp.asset",
+      "guid": "c0aabbccc6595b740ad6f2993104282a"
+    }
+  ],
+  "saved": true
+}

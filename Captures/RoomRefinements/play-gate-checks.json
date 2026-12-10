@@ -1,0 +1,53 @@
+{
+  "startedThrough": "Unity MCP manage_editor play",
+  "startFrame": 12428,
+  "endFrame": 13197,
+  "elapsed": 10.0832825,
+  "results": [
+    {
+      "connector": 1,
+      "twoEnemiesLocked": true,
+      "oneEnemyUnlocked": true,
+      "visualsStayedActive": true,
+      "westAngle": 111.999992,
+      "eastAngle": 111.999992,
+      "physicallyCrossed": true,
+      "nextRoom": 1,
+      "position": [
+        9.5,
+        7.318065,
+        -6.62939358
+      ]
+    },
+    {
+      "connector": 2,
+      "twoEnemiesLocked": true,
+      "oneEnemyUnlocked": true,
+      "visualsStayedActive": true,
+      "westAngle": 111.999992,
+      "eastAngle": 111.999992,
+      "physicallyCrossed": true,
+      "nextRoom": 2,
+      "position": [
+        -9.104402,
+        7.318065,
+        -15.500001
+      ]
+    },
+    {
+      "connector": 3,
+      "twoEnemiesLocked": true,
+      "oneEnemyUnlocked": true,
+      "visualsStayedActive": true,
+      "westAngle": 111.999992,
+      "eastAngle": 111.999992,
+      "physicallyCrossed": true,
+      "nextRoom": 3,
+      "position": [
+        -35.659996,
+        7.31806564,
+        -2.55259418
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+Environment
+  Z1 - Green Well Landing Lounge
+    01 - Architecture and Joinery (10 groups)
+    02 - Roof and Ceiling (7 groups)
+    03 - Doorways and Stair Arrival (13 groups)
+    04 - Bar and Service (14 groups)
+      BAR - Z1 East Counter - MOVE COMPLETE ASSEMBLY
+        01 - Cabinetry and Countertop
+        02 - Joinery and Trim
+        03 - Tabletop Clutter and Service Items
+        04 - Counter Candles and Lights
+        05 - Functional Beer Tap and VFX
+        06 - Customer Stools
+        07 - Collision Navigation and Interaction Camera
+      BACKBAR - Fixed Wall Shelving and Stock
+    05 - Furniture and Table Settings (11 groups)
+    06 - Windows and Wall Decor (6 groups)
+    07 - Lights and Fixtures (16 groups)
+    08 - Rugs and Floor Details (5 groups)
+    09 - Recipe Board Setting (3 groups)
+    90 - Retired Art - Inactive Alternatives (2 groups)
+  Z2 - Green Well Piano Lounge
+    01 - Architecture and Joinery (6 groups)
+    02 - Roof and Ceiling (6 groups)
+    03 - Doorways and Stair Arrival (1 groups)
+    04 - Service and Storage (8 groups)
+    05 - Furniture and Table Settings (5 groups)
+    06 - Windows and Wall Decor (7 groups)
+    07 - Lights and Fixtures (13 groups)
+    08 - Rugs and Floor Details (3 groups)
+    09 - Recipe Board Setting (2 groups)
+    90 - Retired Art - Inactive Alternatives (1 groups)
+  Z3 - Green Well Gambling Hall
+    01 - Architecture and Joinery (6 groups)
+    02 - Roof and Ceiling (23 groups)
+    03 - Doorways and Stair Arrival (1 groups)
+    04 - Bar and Cashier Service (11 groups)
+      BAR - Z3 South Counter - MOVE COMPLETE ASSEMBLY
+        01 - Cabinetry and Countertop
+        02 - Joinery and Trim
+        03 - Tabletop Clutter and Service Items
+        04 - Counter Candles and Lights
+        05 - Functional Beer Tap and VFX
+        06 - Customer Stools
+        07 - Collision Navigation and Interaction Camera
+      BACKBAR - Fixed Wall Shelving and Stock
+    05 - Furniture and Table Settings (5 groups)
+    06 - Windows and Wall Decor (16 groups)
+    07 - Lights and Fixtures (38 groups)
+    08 - Rugs and Floor Details (7 groups)
+    09 - Recipe Board Setting (1 groups)
+    90 - Retired Art - Inactive Alternatives (14 groups)
+  Z4 - Green Well Private Office
+    01 - Architecture and Joinery (6 groups)
+    02 - Roof and Ceiling (24 groups)
+    03 - Doorways and Stair Arrival (0 groups)
+    04 - Service and Storage (16 groups)
+    05 - Furniture and Table Settings (12 groups)
+    06 - Windows and Wall Decor (4 groups)
+    07 - Lights and Fixtures (38 groups)
+    08 - Rugs and Floor Details (6 groups)
+    09 - Recipe Board Setting (1 groups)
+    90 - Retired Art - Inactive Alternatives (0 groups)

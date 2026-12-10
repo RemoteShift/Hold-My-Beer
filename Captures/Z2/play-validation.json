@@ -1,0 +1,56 @@
+{
+  "current": 1,
+  "frame": 2147,
+  "time": 22.5722542,
+  "paths": [
+    {
+      "name": "Piano Player 1",
+      "onNavMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Haymaker 2",
+      "onNavMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Charger 3",
+      "onNavMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Charger 4",
+      "onNavMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Powder Keg 3",
+      "onNavMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Powder Keg 4",
+      "onNavMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Chair Thrower 3",
+      "onNavMesh": true,
+      "path": true,
+      "status": "PathComplete"
+    }
+  ],
+  "routeBlockers": [],
+  "recipeViewBlockers": [],
+  "refillArtBlockers": [],
+  "pianistPlaying": true,
+  "stationLinked": true,
+  "gate": true,
+  "z2ActiveCount": 7
+}

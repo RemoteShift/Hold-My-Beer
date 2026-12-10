@@ -1,0 +1,27 @@
+{
+  "refillPositionsPreserved": true,
+  "barrelLightMatchesLevel1": true,
+  "characterOverlapCandidates": 0,
+  "shelfContactCorrections": 48,
+  "originalBlocksRetained": 8331,
+  "meaningfulOriginalAnchorChanges": 0,
+  "stairOpeningPreserved": true,
+  "originalCollidersPreserved": true,
+  "navigationPathsComplete": 7,
+  "routeSegmentsClear": 6,
+  "recipeAccessClear": true,
+  "refillAccessClear": true,
+  "consoleErrors": 0,
+  "missingAssetsAfterReload": 0,
+  "depthTestedWorldLabels": 15,
+  "originalGateBinding": true,
+  "level1AndSharedAssetsPreserved": true,
+  "developmentPreserved": true,
+  "assetCounts": {
+    ".mat": 10,
+    ".asset": 65,
+    ".prefab": 1,
+    ".cs": 5,
+    ".shader": 1
+  }
+}

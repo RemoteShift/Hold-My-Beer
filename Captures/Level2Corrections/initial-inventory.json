@@ -1,0 +1,9237 @@
+[
+  {
+    "path": "Environment (old)/Level/Rustic Saloon Walls/Window assemblies",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Rustic Saloon Walls/Window assemblies/Southwest Six-Pane Window (1)",
+    "pos": [
+      -33.984,
+      3.44,
+      8.9
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Rustic Saloon Walls/Window assemblies/Southwest Six-Pane Window (1)/Window Bloom",
+    "pos": [
+      -33.984,
+      3.44,
+      8.9
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Rustic Saloon Walls/Window assemblies/Southwest Six-Pane Window (2)",
+    "pos": [
+      10.021,
+      3.44,
+      8.9
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Rustic Saloon Walls/Window assemblies/Southwest Six-Pane Window (2)/Window Bloom",
+    "pos": [
+      10.021,
+      3.44,
+      8.9
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Rustic Saloon Walls/Window assemblies/Southwest Six-Pane Window",
+    "pos": [
+      -33.984,
+      3.44,
+      -7.35000038
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Rustic Saloon Walls/Window assemblies/Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -33.984,
+      3.44,
+      -7.35000038
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Entrance Door/Slatted saloon doors",
+    "pos": [
+      -11.61,
+      0.0,
+      -12.72
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 5,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Entrance Door/Slatted saloon doors/West leaf",
+    "pos": [
+      -13.37,
+      0.0,
+      -12.72
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 32,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Entrance Door/Slatted saloon doors/West leaf/Dark hinge block",
+    "pos": [
+      -13.415,
+      0.720000267,
+      -12.72
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.26,
+      0.21,
+      0.245
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/Entrance Door/Slatted saloon doors/West leaf/Dark hinge block",
+    "pos": [
+      -13.415,
+      3.15,
+      -12.72
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.26,
+      0.21,
+      0.245
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/Entrance Door/Slatted saloon doors/East leaf",
+    "pos": [
+      -9.849999,
+      0.0,
+      -12.72
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 32,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/Entrance Door/Slatted saloon doors/East leaf/Dark hinge block",
+    "pos": [
+      -9.804999,
+      0.720000267,
+      -12.72
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.26,
+      0.21,
+      0.245
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/Entrance Door/Slatted saloon doors/East leaf/Dark hinge block",
+    "pos": [
+      -9.804999,
+      3.15,
+      -12.72
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.26,
+      0.21,
+      0.245
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns",
+    "pos": [
+      -11.5,
+      7.41301537,
+      1.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Entry and turn storm lantern",
+    "pos": [
+      -15.986,
+      3.52701545,
+      19.68
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.10000026,
+      1.1,
+      1.10000026
+    ],
+    "children": 4,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Entry and turn storm lantern/lantern-storm-base",
+    "pos": [
+      -15.986,
+      3.52701545,
+      19.68
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.10000026,
+      1.1,
+      1.10000026
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Entry and turn storm lantern/lantern-storm-handle",
+    "pos": [
+      -15.9015493,
+      3.83344984,
+      19.683424
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.10000026,
+      1.1,
+      1.10000026
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Entry and turn storm lantern/Forged lantern hanger",
+    "pos": [
+      -11.6259995,
+      8.470031,
+      1.49999619
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 10,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Upper flight storm lantern",
+    "pos": [
+      -10.35,
+      5.40201569,
+      20.91
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "children": 4,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Upper flight storm lantern/lantern-storm-base",
+    "pos": [
+      -10.35,
+      5.40201569,
+      20.91
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Upper flight storm lantern/lantern-storm-handle",
+    "pos": [
+      -10.3465767,
+      5.70845,
+      20.82555
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Upper flight storm lantern/Forged lantern hanger",
+    "pos": [
+      -11.5,
+      7.61503124,
+      1.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 10,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Landing storm lantern",
+    "pos": [
+      -4.88,
+      7.58,
+      17.73
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.10000026,
+      1.1,
+      1.10000026
+    ],
+    "children": 4,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Landing storm lantern/lantern-storm-base",
+    "pos": [
+      -4.88,
+      7.58,
+      17.73
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.10000026,
+      1.1,
+      1.10000026
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Landing storm lantern/lantern-storm-handle",
+    "pos": [
+      -4.964451,
+      7.88643456,
+      17.7265759
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.10000026,
+      1.1,
+      1.10000026
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Environment (old)/Level/North Quarter-Turn Stair/Lighting and storage/Warm Stair Lanterns/Landing storm lantern/Forged lantern hanger",
+    "pos": [
+      -11.5000019,
+      7.41301537,
+      1.49999619
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 11,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Counter Assemblies/North Wall Counter/Counter Props and Lighting/Lantern - north counter",
+    "pos": [
+      -20.6,
+      1.245,
+      15.091
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.4,
+      1.4,
+      1.4
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Counter Assemblies/North Wall Counter/Counter Props and Lighting/Lantern - north counter/lantern-storm-base",
+    "pos": [
+      -20.6,
+      1.245,
+      15.091
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.4,
+      1.4,
+      1.4
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Counter Assemblies/North Wall Counter/Counter Props and Lighting/Lantern - north counter/lantern-storm-handle",
+    "pos": [
+      -20.5956421,
+      1.63500738,
+      14.9835167
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.4,
+      1.4,
+      1.4
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Corner Storage Assemblies/Southwest Crates and Wagon Wheel",
+    "pos": [
+      -31.5,
+      0.0,
+      -11.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 5,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Corner Storage Assemblies/Southwest Crates and Wagon Wheel/Wagon wheel - southwest corner",
+    "pos": [
+      -33.006485,
+      0.9312331,
+      -12.3206949
+    ],
+    "rot": [
+      344.047729,
+      22.6976528,
+      8.322638
+    ],
+    "scale": [
+      1.1,
+      1.1,
+      1.1
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Corner Storage Assemblies/Southwest Crates and Wagon Wheel/Lantern - southwest crates",
+    "pos": [
+      -31.39,
+      0.829,
+      -11.4
+    ],
+    "rot": [
+      0.0,
+      25.0,
+      0.0
+    ],
+    "scale": [
+      1.4000001,
+      1.4,
+      1.4000001
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Corner Storage Assemblies/Southwest Crates and Wagon Wheel/Lantern - southwest crates/lantern-storm-base",
+    "pos": [
+      -31.39,
+      0.829,
+      -11.4
+    ],
+    "rot": [
+      0.0,
+      25.0,
+      0.0
+    ],
+    "scale": [
+      1.4000001,
+      1.4,
+      1.4000001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Corner Storage Assemblies/Southwest Crates and Wagon Wheel/Lantern - southwest crates/lantern-storm-handle",
+    "pos": [
+      -31.348526,
+      1.21900737,
+      -11.300746
+    ],
+    "rot": [
+      0.0,
+      25.0,
+      0.0
+    ],
+    "scale": [
+      1.4000001,
+      1.4,
+      1.4000001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Corner Storage Assemblies/Northeast Crates and Lantern",
+    "pos": [
+      8.5,
+      0.0,
+      13.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 4,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Corner Storage Assemblies/Northeast Crates and Lantern/Lantern - northeast crates",
+    "pos": [
+      4.932,
+      3.14,
+      15.002
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.4,
+      1.4,
+      1.4
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Corner Storage Assemblies/Northeast Crates and Lantern/Lantern - northeast crates/lantern-storm-base",
+    "pos": [
+      4.932,
+      3.14,
+      15.002
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.4,
+      1.4,
+      1.4
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Corner Storage Assemblies/Northeast Crates and Lantern/Lantern - northeast crates/lantern-storm-handle",
+    "pos": [
+      4.927642,
+      3.5300076,
+      15.1094828
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.4,
+      1.4,
+      1.4
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Wall Displays/Wagon wheel - southeast wall",
+    "pos": [
+      9.851619,
+      2.0414803,
+      -10.511241
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.15000021,
+      1.15,
+      1.15000021
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Wall Displays/Wanted notice - 1",
+    "pos": [
+      -29.0,
+      3.0,
+      15.969
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 10,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Saloon Dressing/Wall Displays/Wanted notice - 2",
+    "pos": [
+      -3.0,
+      3.1,
+      -12.929
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 10,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 1/Window casing",
+    "pos": [
+      -28.2599983,
+      2.14,
+      -22.96
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 1/Window casing",
+    "pos": [
+      -23.46,
+      2.14,
+      -22.96
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 2/Window casing",
+    "pos": [
+      -20.2599983,
+      2.14,
+      -22.56
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 2/Window casing",
+    "pos": [
+      -15.4599991,
+      2.14,
+      -22.56
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 3/Window casing",
+    "pos": [
+      -12.26,
+      2.14,
+      -22.16
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 3/Window casing",
+    "pos": [
+      -7.45999956,
+      2.14,
+      -22.16
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 4/Window casing",
+    "pos": [
+      -4.25999975,
+      2.14,
+      -22.56
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 4/Window casing",
+    "pos": [
+      0.539999962,
+      2.14,
+      -22.56
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 5/Window casing",
+    "pos": [
+      3.74000072,
+      2.14,
+      -22.96
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Environment (old)/Saloon Exterior Set/Across the street/Storefront 5/Window casing",
+    "pos": [
+      8.54,
+      2.14,
+      -22.96
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.61,
+      1.5,
+      0.18
+    ],
+    "children": 0,
+    "active": false,
+    "materials": [
+      "Counter Polished Oak"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Decor - lantern-storm",
+    "pos": [
+      -3.96835256,
+      9.19,
+      15.1190519
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -3.96835256,
+      9.19,
+      15.1190519
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -3.97496819,
+      9.78206,
+      15.2822189
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Amber lantern pool",
+    "pos": [
+      -3.95,
+      9.389999,
+      15.0199995
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Decor - lantern-storm",
+    "pos": [
+      1.22164762,
+      9.19,
+      15.1190519
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      1.22164762,
+      9.19,
+      15.1190519
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      1.215032,
+      9.78206,
+      15.2822189
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/01 - Fitted wall finishes and stair joinery/Recipe board architectural alcove - clear approach/Amber lantern pool",
+    "pos": [
+      1.24,
+      9.389999,
+      15.0199995
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Window-side conversation nook",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 14,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.74905 18.59835/Decor - lantern-storm",
+    "pos": [
+      14.0155516,
+      9.6,
+      19.55
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.74905 18.59835/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      14.0155516,
+      9.6,
+      19.55
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.74905 18.59835/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      14.1787186,
+      10.19206,
+      19.5566139
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.74905 18.59835/Aged iron lantern wall plate",
+    "pos": [
+      14.1965,
+      9.700001,
+      19.5316467
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.74905 18.59835/Forged lantern bracket",
+    "pos": [
+      14.0964994,
+      9.9800005,
+      19.5316467
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.74905 18.59835/Amber lantern pool",
+    "pos": [
+      14.0164995,
+      9.8,
+      19.4316463
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.72905 8.168352/Decor - lantern-storm",
+    "pos": [
+      14.0155516,
+      9.45,
+      8.44
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.72905 8.168352/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      14.0155516,
+      9.45,
+      8.44
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.72905 8.168352/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      14.1787186,
+      10.04206,
+      8.446615
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.72905 8.168352/Aged iron lantern wall plate",
+    "pos": [
+      14.1965,
+      9.55,
+      8.421647
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.72905 8.168352/Forged lantern bracket",
+    "pos": [
+      14.0964994,
+      9.83,
+      8.421647
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/04 - Stocked bar and working service supplies/Fitted wall sconce 13.72905 8.168352/Amber lantern pool",
+    "pos": [
+      14.0164995,
+      9.65,
+      8.321647
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 4,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 4,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+    "pos": [
+      14.2044992,
+      9.35,
+      5.0
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      0.950000465,
+      1.026,
+      0.950000465
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      14.2044992,
+      9.35,
+      5.0
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      0.950000465,
+      1.026,
+      0.950000465
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+    "pos": [
+      14.2044992,
+      9.35,
+      17.65
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      0.950000465,
+      1.026,
+      0.950000465
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      14.2044992,
+      9.35,
+      17.65
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      0.950000465,
+      1.026,
+      0.950000465
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+    "pos": [
+      6.5,
+      9.35,
+      20.925499
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9500002,
+      1.026,
+      0.9500002
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      6.5,
+      9.35,
+      20.925499
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9500002,
+      1.026,
+      0.9500002
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -16.2089977,
+      9.35,
+      5.0
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.900000453,
+      0.972,
+      0.900000453
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Amber six-pane windows in the existing saloon language/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -16.2089977,
+      9.35,
+      5.0
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.900000453,
+      0.972,
+      0.900000453
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 9,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Decor - Wanted notice - 1",
+    "pos": [
+      -10.8,
+      8.88,
+      -4.5032
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.82,
+      0.82,
+      0.82
+    ],
+    "children": 10,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Decor - Wanted notice - 2",
+    "pos": [
+      -8.96,
+      8.87,
+      -4.50639963
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.74,
+      0.74,
+      0.74
+    ],
+    "children": 10,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Piano lounge wayfinding/Hand lettered house notice",
+    "pos": [
+      9.5,
+      10.65,
+      -4.08700037
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Rye SDF Material"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Decor - Wagon wheel - southeast wall",
+    "pos": [
+      14.10123,
+      8.57,
+      -2.3
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      0.8740004,
+      0.873999953,
+      0.8740004
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 -2.268353/Decor - lantern-storm",
+    "pos": [
+      -16.0195522,
+      9.27,
+      -2.26835251
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 -2.268353/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -16.0195522,
+      9.27,
+      -2.26835251
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 -2.268353/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -16.1827183,
+      9.862061,
+      -2.27496815
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 -2.268353/Aged iron lantern wall plate",
+    "pos": [
+      -16.2005,
+      9.370001,
+      -2.25
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 -2.268353/Forged lantern bracket",
+    "pos": [
+      -16.1005,
+      9.650001,
+      -2.25
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 -2.268353/Amber lantern pool",
+    "pos": [
+      -16.0205,
+      9.47,
+      -2.35
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 8.981647/Decor - lantern-storm",
+    "pos": [
+      -16.0195522,
+      9.27,
+      10.6316471
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 8.981647/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -16.0195522,
+      9.27,
+      10.6316471
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 8.981647/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -16.1827183,
+      9.862061,
+      10.6250315
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.125304,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 8.981647/Aged iron lantern wall plate",
+    "pos": [
+      -16.2005,
+      9.370001,
+      10.65
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 8.981647/Forged lantern bracket",
+    "pos": [
+      -16.1005,
+      9.650001,
+      10.65
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.00000024,
+      1.0,
+      1.00000024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce -15.99905 8.981647/Amber lantern pool",
+    "pos": [
+      -16.0205,
+      9.47,
+      10.5499992
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce 5.918353 -4.149052/Decor - lantern-storm",
+    "pos": [
+      2.1,
+      9.5,
+      -4.061552
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.12530422,
+      2.12530422,
+      2.12530422
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce 5.918353 -4.149052/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      2.1,
+      9.5,
+      -4.061552
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.12530422,
+      2.12530422,
+      2.12530422
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce 5.918353 -4.149052/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      2.10661554,
+      10.09206,
+      -4.22471857
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.12530422,
+      2.12530422,
+      2.12530422
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce 5.918353 -4.149052/Aged iron lantern wall plate",
+    "pos": [
+      2.0816474,
+      9.6,
+      -4.24250031
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce 5.918353 -4.149052/Forged lantern bracket",
+    "pos": [
+      2.0816474,
+      9.88,
+      -4.1425004
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Aged Iron"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/05 - Notices, windows and personal belongings/Deliberate notice and trophy clusters/Fitted wall sconce 5.918353 -4.149052/Amber lantern pool",
+    "pos": [
+      2.0816474,
+      9.7,
+      -4.16250038
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 7,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only",
+    "pos": [
+      9.5,
+      6.32,
+      -4.52
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.84,
+      0.97,
+      1.0
+    ],
+    "children": 5,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf",
+    "pos": [
+      7.9208,
+      6.32,
+      -4.52
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.894600034,
+      0.97,
+      1.0
+    ],
+    "children": 39,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge-side inset moulding",
+    "pos": [
+      8.126558,
+      8.28425,
+      -4.601
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0429408,
+      1.6102,
+      0.032
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge-side inset moulding",
+    "pos": [
+      8.126558,
+      8.28425,
+      -4.439
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0429408,
+      1.6102,
+      0.032
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Iron hinge barrel",
+    "pos": [
+      7.898435,
+      7.37730026,
+      -4.52
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.058148995,
+      0.1261,
+      0.065
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Small iron hinge plate",
+    "pos": [
+      8.005787,
+      7.37730026,
+      -4.61
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.152082011,
+      0.1552,
+      0.025
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge screw",
+    "pos": [
+      8.028152,
+      7.33365,
+      -4.626
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge screw",
+    "pos": [
+      8.028152,
+      7.42095,
+      -4.626
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Small iron hinge plate",
+    "pos": [
+      8.005787,
+      7.37730026,
+      -4.43
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.152082011,
+      0.1552,
+      0.025
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge screw",
+    "pos": [
+      8.028152,
+      7.33365,
+      -4.414
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge screw",
+    "pos": [
+      8.028152,
+      7.42095,
+      -4.414
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Iron hinge barrel",
+    "pos": [
+      7.898435,
+      9.0942,
+      -4.52
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.058148995,
+      0.1261,
+      0.065
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Small iron hinge plate",
+    "pos": [
+      8.005787,
+      9.0942,
+      -4.61
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.152082011,
+      0.1552,
+      0.025
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge screw",
+    "pos": [
+      8.028152,
+      9.05055,
+      -4.626
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge screw",
+    "pos": [
+      8.028152,
+      9.13785,
+      -4.626
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Small iron hinge plate",
+    "pos": [
+      8.005787,
+      9.0942,
+      -4.43
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.152082011,
+      0.1552,
+      0.025
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge screw",
+    "pos": [
+      8.028152,
+      9.05055,
+      -4.414
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/West leaf/Hinge screw",
+    "pos": [
+      8.028152,
+      9.13785,
+      -4.414
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf",
+    "pos": [
+      11.0792,
+      6.32,
+      -4.52
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.894600034,
+      0.97,
+      1.0
+    ],
+    "children": 39,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge-side inset moulding",
+    "pos": [
+      10.8734417,
+      8.28425,
+      -4.601
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0429408,
+      1.6102,
+      0.032
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge-side inset moulding",
+    "pos": [
+      10.8734417,
+      8.28425,
+      -4.439
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0429408,
+      1.6102,
+      0.032
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Iron hinge barrel",
+    "pos": [
+      11.1015654,
+      7.37730026,
+      -4.52
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.058148995,
+      0.1261,
+      0.065
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Small iron hinge plate",
+    "pos": [
+      10.9942131,
+      7.37730026,
+      -4.61
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.152082011,
+      0.1552,
+      0.025
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge screw",
+    "pos": [
+      10.9718475,
+      7.33365,
+      -4.626
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge screw",
+    "pos": [
+      10.9718475,
+      7.42095,
+      -4.626
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Small iron hinge plate",
+    "pos": [
+      10.9942131,
+      7.37730026,
+      -4.43
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.152082011,
+      0.1552,
+      0.025
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge screw",
+    "pos": [
+      10.9718475,
+      7.33365,
+      -4.414
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge screw",
+    "pos": [
+      10.9718475,
+      7.42095,
+      -4.414
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Iron hinge barrel",
+    "pos": [
+      11.1015654,
+      9.0942,
+      -4.52
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.058148995,
+      0.1261,
+      0.065
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Small iron hinge plate",
+    "pos": [
+      10.9942131,
+      9.0942,
+      -4.61
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.152082011,
+      0.1552,
+      0.025
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge screw",
+    "pos": [
+      10.9718475,
+      9.05055,
+      -4.626
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge screw",
+    "pos": [
+      10.9718475,
+      9.13785,
+      -4.626
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Small iron hinge plate",
+    "pos": [
+      10.9942131,
+      9.0942,
+      -4.43
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.152082011,
+      0.1552,
+      0.025
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge screw",
+    "pos": [
+      10.9718475,
+      9.05055,
+      -4.414
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Z1 Louvred Oak Saloon Doors - presentation only/East leaf/Hinge screw",
+    "pos": [
+      10.9718475,
+      9.13785,
+      -4.414
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0232596,
+      0.007000002,
+      0.0252200086
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Decor - lantern-storm",
+    "pos": [
+      7.65835238,
+      9.02,
+      -4.08682871
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.12530422,
+      2.12530422,
+      2.12530422
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      7.65835238,
+      9.02,
+      -4.08682871
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.12530422,
+      2.12530422,
+      2.12530422
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      7.664968,
+      9.612061,
+      -4.249995
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.12530422,
+      2.12530422,
+      2.12530422
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Amber lantern pool",
+    "pos": [
+      7.64,
+      9.22,
+      -4.2
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Decor - lantern-storm",
+    "pos": [
+      11.3783522,
+      9.02,
+      -4.08682871
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.12530422,
+      2.12530422,
+      2.12530422
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      11.3783522,
+      9.02,
+      -4.08682871
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.12530422,
+      2.12530422,
+      2.12530422
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      11.3849678,
+      9.612061,
+      -4.249995
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.12530422,
+      2.12530422,
+      2.12530422
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/07 - Z1 to Z2 saloon door presentation/Amber lantern pool",
+    "pos": [
+      11.36,
+      9.22,
+      -4.2
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -15.16835 15.68905/Decor - lantern-storm",
+    "pos": [
+      -2.71835232,
+      8.95,
+      21.0215511
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -15.16835 15.68905/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -2.71835232,
+      8.95,
+      21.0215511
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -15.16835 15.68905/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -2.724968,
+      9.54206,
+      21.1847172
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -15.16835 15.68905/Amber lantern pool",
+    "pos": [
+      -2.69999981,
+      9.15,
+      20.9224987
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -9.118353 15.68905/Decor - lantern-storm",
+    "pos": [
+      2.98164749,
+      8.95,
+      21.0215511
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -9.118353 15.68905/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      2.98164749,
+      8.95,
+      21.0215511
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -9.118353 15.68905/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      2.97503185,
+      9.54206,
+      21.1847172
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.12530446,
+      2.12530446,
+      2.12530446
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Fitted wall sconce -9.118353 15.68905/Amber lantern pool",
+    "pos": [
+      3.0,
+      9.15,
+      20.9224987
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Decor - Rear landing six-pane window",
+    "pos": [
+      1.5999999,
+      9.35,
+      20.925499
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9500002,
+      1.026,
+      0.9500002
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/Decor - Rear landing six-pane window/Window Bloom",
+    "pos": [
+      1.5999999,
+      9.35,
+      20.925499
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9500002,
+      1.026,
+      0.9500002
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/01 - Oak room shell and fitted walnut joinery/Framed recipe alcove - original board retained/Recipe alcove header/Z1 Specials Chalkboard - fitted geometry",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Specials Chalkboard"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/01 - Oak room shell and fitted walnut joinery/Framed recipe alcove - original board retained/Fitted lantern -6.761 -11",
+    "pos": [
+      -0.052500248,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/01 - Oak room shell and fitted walnut joinery/Framed recipe alcove - original board retained/Fitted lantern -6.761 -11/Decor - lantern-storm",
+    "pos": [
+      -6.81266356,
+      8.9,
+      -11.0161934
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/01 - Oak room shell and fitted walnut joinery/Framed recipe alcove - original board retained/Fitted lantern -6.761 -11/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -6.81266356,
+      8.9,
+      -11.0161934
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/01 - Oak room shell and fitted walnut joinery/Framed recipe alcove - original board retained/Fitted lantern -6.761 -11/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -6.956634,
+      9.422405,
+      -11.0220308
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -16.02",
+    "pos": [
+      0.05249977,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -16.02/Decor - lantern-storm",
+    "pos": [
+      14.0296631,
+      8.95,
+      -16.0038071
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -16.02/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      14.0296631,
+      8.95,
+      -16.0038071
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -16.02/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      14.1736336,
+      9.472406,
+      -15.99797
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -20.08",
+    "pos": [
+      0.05249977,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -20.08/Decor - lantern-storm",
+    "pos": [
+      14.0296631,
+      8.95,
+      -20.0638065
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -20.08/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      14.0296631,
+      8.95,
+      -20.0638065
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/03 - Piano performance corner and musician belongings/Fitted lantern 13.978 -20.08/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      14.1736336,
+      9.472406,
+      -20.05797
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/05 - Service cupboard and refill setting/Service cupboard notice",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/05 - Service cupboard and refill setting/Service cupboard notice/Z1 Specials Chalkboard - fitted geometry",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Specials Chalkboard"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/05 - Service cupboard and refill setting/House-stock refill notice",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/05 - Service cupboard and refill setting/House-stock refill notice/Z1 Specials Chalkboard - fitted geometry",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Specials Chalkboard"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 16,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window",
+    "pos": [
+      14.2196665,
+      9.35,
+      -7.75
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      0.8333337,
+      0.833333254,
+      0.8333337
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      14.2196665,
+      9.35,
+      -7.75
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      0.8333337,
+      0.833333254,
+      0.8333337
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window",
+    "pos": [
+      14.2196665,
+      9.35,
+      -22.6
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      0.8333337,
+      0.833333254,
+      0.8333337
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      14.2196665,
+      9.35,
+      -22.6
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      0.8333337,
+      0.833333254,
+      0.8333337
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -2.79999924,
+      9.35,
+      -24.423666
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.833333433,
+      0.833333254,
+      0.833333433
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -2.79999924,
+      9.35,
+      -24.423666
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.833333433,
+      0.833333254,
+      0.833333433
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window",
+    "pos": [
+      6.09999847,
+      9.35,
+      -24.423666
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.833333433,
+      0.833333254,
+      0.833333433
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      6.09999847,
+      9.35,
+      -24.423666
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.833333433,
+      0.833333254,
+      0.833333433
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Piano room welcome/Z1 Specials Chalkboard - fitted geometry",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Specials Chalkboard"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Next room wayfinding/Z1 Specials Chalkboard - fitted geometry",
+    "pos": [
+      0.0460000038,
+      1.19999981,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Z1 Specials Chalkboard"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.968 -12.95",
+    "pos": [
+      0.0625,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.968 -12.95/Decor - lantern-storm",
+    "pos": [
+      14.0296631,
+      8.95,
+      -12.9338064
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.968 -12.95/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      14.0296631,
+      8.95,
+      -12.9338064
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.968 -12.95/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      14.1736336,
+      9.472406,
+      -12.927969
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      1.87526882,
+      1.87526834,
+      1.87526882
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.15 -24.422",
+    "pos": [
+      0.0,
+      0.0,
+      -0.0625
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.15 -24.422/Decor - lantern-storm",
+    "pos": [
+      13.166193,
+      8.95,
+      -24.4836617
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.87526858,
+      1.87526858,
+      1.87526858
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.15 -24.422/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      13.166193,
+      8.95,
+      -24.4836617
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.87526858,
+      1.87526858,
+      1.87526858
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 13.15 -24.422/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      13.17203,
+      9.472406,
+      -24.6276321
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.87526858,
+      1.87526858,
+      1.87526858
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -5.4 -24.422",
+    "pos": [
+      0.0,
+      0.0,
+      -0.0625
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -5.4 -24.422/Decor - lantern-storm",
+    "pos": [
+      -5.38380671,
+      8.95,
+      -24.4836617
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.87526858,
+      1.87526858,
+      1.87526858
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -5.4 -24.422/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -5.38380671,
+      8.95,
+      -24.4836617
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.87526858,
+      1.87526858,
+      1.87526858
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -5.4 -24.422/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -5.37796926,
+      9.472406,
+      -24.6276321
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      1.87526858,
+      1.87526858,
+      1.87526858
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 6.8 -4.987",
+    "pos": [
+      0.0,
+      0.0,
+      0.06250048
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 6.8 -4.987/Decor - lantern-storm",
+    "pos": [
+      6.783807,
+      8.95,
+      -4.925337
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.8752687,
+      1.8752687,
+      1.8752687
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 6.8 -4.987/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      6.783807,
+      8.95,
+      -4.925337
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.8752687,
+      1.8752687,
+      1.8752687
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern 6.8 -4.987/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      6.77796936,
+      9.472406,
+      -4.78136635
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.8752687,
+      1.8752687,
+      1.8752687
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -0.8 -4.987",
+    "pos": [
+      0.0,
+      0.0,
+      0.06250048
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -0.8 -4.987/Decor - lantern-storm",
+    "pos": [
+      -0.816193342,
+      8.95,
+      -4.925337
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.8752687,
+      1.8752687,
+      1.8752687
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -0.8 -4.987/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -0.816193342,
+      8.95,
+      -4.925337
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.8752687,
+      1.8752687,
+      1.8752687
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/06 - Windows, performance notices and personal details/Fitted lantern -0.8 -4.987/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -0.822030663,
+      9.472406,
+      -4.78136635
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.8752687,
+      1.8752687,
+      1.8752687
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation",
+    "pos": [
+      -7.12,
+      6.327,
+      -15.514
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.870000243,
+      0.97,
+      1.00000024
+    ],
+    "children": 5,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf",
+    "pos": [
+      -7.12,
+      6.327,
+      -13.8784
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.9265503,
+      0.97,
+      1.00000024
+    ],
+    "children": 39,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge-side inset moulding",
+    "pos": [
+      -7.20099974,
+      8.29125,
+      -14.091506
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.04447441,
+      1.6102,
+      0.03200001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge-side inset moulding",
+    "pos": [
+      -7.03899956,
+      8.29125,
+      -14.091506
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.04447441,
+      1.6102,
+      0.03200001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Iron hinge barrel",
+    "pos": [
+      -7.12,
+      7.3843,
+      -13.8552361
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.0602257662,
+      0.1261,
+      0.06500001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Small iron hinge plate",
+    "pos": [
+      -7.20999956,
+      7.3843,
+      -13.9664221
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.157513559,
+      0.1552,
+      0.0250000078
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -7.226,
+      7.34065,
+      -13.9895859
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -7.226,
+      7.42795,
+      -13.9895859
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Small iron hinge plate",
+    "pos": [
+      -7.02999973,
+      7.3843,
+      -13.9664221
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.157513559,
+      0.1552,
+      0.0250000078
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -7.01399946,
+      7.34065,
+      -13.9895859
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -7.01399946,
+      7.42795,
+      -13.9895859
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Iron hinge barrel",
+    "pos": [
+      -7.12,
+      9.1012,
+      -13.8552361
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.0602257662,
+      0.1261,
+      0.06500001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Small iron hinge plate",
+    "pos": [
+      -7.20999956,
+      9.1012,
+      -13.9664221
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.157513559,
+      0.1552,
+      0.0250000078
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -7.226,
+      9.05755,
+      -13.9895859
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -7.226,
+      9.14485,
+      -13.9895859
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Small iron hinge plate",
+    "pos": [
+      -7.02999973,
+      9.1012,
+      -13.9664221
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.157513559,
+      0.1552,
+      0.0250000078
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -7.01399946,
+      9.05755,
+      -13.9895859
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -7.01399946,
+      9.14485,
+      -13.9895859
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf",
+    "pos": [
+      -7.12,
+      6.327,
+      -17.149601
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.9265503,
+      0.97,
+      1.00000024
+    ],
+    "children": 39,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge-side inset moulding",
+    "pos": [
+      -7.201,
+      8.29125,
+      -16.9364929
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.04447441,
+      1.6102,
+      0.03200001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge-side inset moulding",
+    "pos": [
+      -7.039,
+      8.29125,
+      -16.9364929
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.04447441,
+      1.6102,
+      0.03200001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Iron hinge barrel",
+    "pos": [
+      -7.12,
+      7.3843,
+      -17.1727638
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.0602257662,
+      0.1261,
+      0.06500001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Small iron hinge plate",
+    "pos": [
+      -7.21,
+      7.3843,
+      -17.0615788
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.157513559,
+      0.1552,
+      0.0250000078
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -7.22600031,
+      7.34065,
+      -17.038414
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -7.22600031,
+      7.42795,
+      -17.038414
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Small iron hinge plate",
+    "pos": [
+      -7.03,
+      7.3843,
+      -17.0615788
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.157513559,
+      0.1552,
+      0.0250000078
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -7.014,
+      7.34065,
+      -17.038414
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -7.014,
+      7.42795,
+      -17.038414
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Iron hinge barrel",
+    "pos": [
+      -7.12,
+      9.1012,
+      -17.1727638
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.0602257662,
+      0.1261,
+      0.06500001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Small iron hinge plate",
+    "pos": [
+      -7.21,
+      9.1012,
+      -17.0615788
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.157513559,
+      0.1552,
+      0.0250000078
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -7.22600031,
+      9.05755,
+      -17.038414
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -7.22600031,
+      9.14485,
+      -17.038414
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Small iron hinge plate",
+    "pos": [
+      -7.03,
+      9.1012,
+      -17.0615788
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.157513559,
+      0.1552,
+      0.0250000078
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -7.014,
+      9.05755,
+      -17.038414
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z2 - Green Well Piano Lounge/07 - Gate-driven saloon doors to Z3/Z2 Louvred Oak Saloon Doors - gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -7.014,
+      9.14485,
+      -17.038414
+    ],
+    "rot": [
+      90.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.02409031,
+      0.007000004,
+      0.02522001
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/03 - Handcrafted roulette table and dealer station/Hand-built thirty-seven-pocket roulette wheel",
+    "pos": [
+      -30.7,
+      6.33100033,
+      -11.2
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 8,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 25,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -40.943203,
+      9.25,
+      -20.5
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.8796301,
+      0.8796296,
+      0.8796301
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -40.943203,
+      9.25,
+      -20.5
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.8796301,
+      0.8796296,
+      0.8796301
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -40.943203,
+      9.25,
+      -8.2
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.8796301,
+      0.8796296,
+      0.8796301
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -40.943203,
+      9.25,
+      -8.2
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.8796301,
+      0.8796296,
+      0.8796301
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -36.0,
+      9.25,
+      -24.3953133
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.87962985,
+      0.8796296,
+      0.87962985
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -36.0,
+      9.25,
+      -24.3953133
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.87962985,
+      0.8796296,
+      0.87962985
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -13.5,
+      9.25,
+      -24.3953133
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.87962985,
+      0.8796296,
+      0.87962985
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -13.5,
+      9.25,
+      -24.3953133
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.87962985,
+      0.8796296,
+      0.87962985
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/West window settle and unfinished small supper",
+    "pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - Wagon wheel - southeast wall",
+    "pos": [
+      -7.92369556,
+      9.000036,
+      -7.34432268
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      0.897000134,
+      0.896999955,
+      0.897000134
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Muted amber window pool",
+    "pos": [
+      -40.56126,
+      9.25,
+      -20.5
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Muted amber window pool",
+    "pos": [
+      -40.56126,
+      9.25,
+      -8.2
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Muted amber window pool",
+    "pos": [
+      -36.0,
+      9.25,
+      -24.2772579
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Muted amber window pool",
+    "pos": [
+      -13.5,
+      9.25,
+      -24.2772579
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -22.2",
+    "pos": [
+      -0.0524978638,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -22.2/Decor - lantern-storm",
+    "pos": [
+      -40.7536049,
+      8.95,
+      -22.2172737
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -22.2/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -40.7536049,
+      8.95,
+      -22.2172737
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -22.2/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -40.9071732,
+      9.507233,
+      -22.2235
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -16.5",
+    "pos": [
+      -0.0524978638,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -16.5/Decor - lantern-storm",
+    "pos": [
+      -40.7536049,
+      8.95,
+      -16.5172729
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -16.5/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -40.7536049,
+      8.95,
+      -16.5172729
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -16.5/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -40.9071732,
+      9.507233,
+      -16.5234985
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -5.9",
+    "pos": [
+      -0.0524978638,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -5.9/Decor - lantern-storm",
+    "pos": [
+      -40.7536049,
+      8.95,
+      -5.917273
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -5.9/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -40.7536049,
+      8.95,
+      -5.917273
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -40.702 -5.9/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -40.9071732,
+      9.507233,
+      -5.92349958
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -38.1 -24.418",
+    "pos": [
+      0.0,
+      0.0,
+      -0.05249977
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -38.1 -24.418/Decor - lantern-storm",
+    "pos": [
+      -38.0827255,
+      8.95,
+      -24.4696064
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -38.1 -24.418/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -38.0827255,
+      8.95,
+      -24.4696064
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -38.1 -24.418/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -38.0765,
+      9.507233,
+      -24.6231747
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -32.6 -24.418",
+    "pos": [
+      0.0,
+      0.0,
+      -0.05249977
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -32.6 -24.418/Decor - lantern-storm",
+    "pos": [
+      -32.5827255,
+      8.95,
+      -24.4696064
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -32.6 -24.418/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -32.5827255,
+      8.95,
+      -24.4696064
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -32.6 -24.418/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -32.5765,
+      9.507233,
+      -24.6231747
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -19 -24.418",
+    "pos": [
+      0.0,
+      0.0,
+      -0.05249977
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -19 -24.418/Decor - lantern-storm",
+    "pos": [
+      -18.9827271,
+      8.95,
+      -24.4696064
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -19 -24.418/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -18.9827271,
+      8.95,
+      -24.4696064
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -19 -24.418/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -18.9765015,
+      9.507233,
+      -24.6231747
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -9.9 -24.418",
+    "pos": [
+      0.0,
+      0.0,
+      -0.05249977
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -9.9 -24.418/Decor - lantern-storm",
+    "pos": [
+      -9.882727,
+      8.95,
+      -24.4696064
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -9.9 -24.418/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -9.882727,
+      8.95,
+      -24.4696064
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -9.9 -24.418/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -9.8765,
+      9.507233,
+      -24.6231747
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -39 -5.034",
+    "pos": [
+      0.0,
+      0.0,
+      0.052500248
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -39 -5.034/Decor - lantern-storm",
+    "pos": [
+      -39.0172729,
+      8.95,
+      -4.98239231
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -39 -5.034/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -39.0172729,
+      8.95,
+      -4.98239231
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -39 -5.034/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -39.0235,
+      9.507233,
+      -4.82882357
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -29.4 -5.034",
+    "pos": [
+      0.9,
+      0.0,
+      0.052500248
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -29.4 -5.034/Decor - lantern-storm",
+    "pos": [
+      -29.4172726,
+      8.95,
+      -4.98239231
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -29.4 -5.034/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -29.4172726,
+      8.95,
+      -4.98239231
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -29.4 -5.034/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -29.4234982,
+      9.507233,
+      -4.82882357
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -20.35 -5.034",
+    "pos": [
+      0.0,
+      0.0,
+      0.052500248
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -20.35 -5.034/Decor - lantern-storm",
+    "pos": [
+      -20.3672733,
+      8.95,
+      -4.98239231
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -20.35 -5.034/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -20.3672733,
+      8.95,
+      -4.98239231
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -20.35 -5.034/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -20.3734989,
+      9.507233,
+      -4.82882357
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -10.5 -5.034",
+    "pos": [
+      0.0,
+      0.0,
+      0.052500248
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -10.5 -5.034/Decor - lantern-storm",
+    "pos": [
+      -10.5172729,
+      8.95,
+      -4.98239231
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -10.5 -5.034/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -10.5172729,
+      8.95,
+      -4.98239231
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -10.5 -5.034/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -10.5234995,
+      9.507233,
+      -4.82882357
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -22.5",
+    "pos": [
+      0.052500248,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -22.5/Decor - lantern-storm",
+    "pos": [
+      -7.444392,
+      8.95,
+      -22.4827271
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -22.5/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -7.444392,
+      8.95,
+      -22.4827271
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -22.5/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -7.29082346,
+      9.507233,
+      -22.4765015
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -10.2",
+    "pos": [
+      0.052500248,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -10.2/Decor - lantern-storm",
+    "pos": [
+      -7.444392,
+      8.95,
+      -10.1827269
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -10.2/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -7.444392,
+      8.95,
+      -10.1827269
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/07 - Timber mounted amber practicals/Fitted iron lantern -7.496 -10.2/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -7.29082346,
+      9.507233,
+      -10.1765
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation",
+    "pos": [
+      -35.6614075,
+      6.327,
+      -4.66
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.6888288,
+      0.96,
+      0.96
+    ],
+    "children": 5,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf",
+    "pos": [
+      -36.9564056,
+      6.327,
+      -4.66
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.733602762,
+      0.96,
+      0.96
+    ],
+    "children": 39,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge-side inset moulding",
+    "pos": [
+      -36.7876778,
+      8.271,
+      -4.73776
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.03521293,
+      1.59359992,
+      0.0307200011
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge-side inset moulding",
+    "pos": [
+      -36.7876778,
+      8.271,
+      -4.58223963
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.03521293,
+      1.59359992,
+      0.0307200011
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Iron hinge barrel",
+    "pos": [
+      -36.9747467,
+      7.3734,
+      -4.66
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.047684174,
+      0.124799989,
+      0.0623999946
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Small iron hinge plate",
+    "pos": [
+      -36.8867149,
+      7.3734,
+      -4.7464
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.124712475,
+      0.153599992,
+      0.024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -36.8683739,
+      7.3302,
+      -4.76175976
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -36.8683739,
+      7.4166,
+      -4.76175976
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Small iron hinge plate",
+    "pos": [
+      -36.8867149,
+      7.3734,
+      -4.5736
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.124712475,
+      0.153599992,
+      0.024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -36.8683739,
+      7.3302,
+      -4.55824
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -36.8683739,
+      7.4166,
+      -4.55824
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Iron hinge barrel",
+    "pos": [
+      -36.9747467,
+      9.072599,
+      -4.66
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.047684174,
+      0.124799989,
+      0.0623999946
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Small iron hinge plate",
+    "pos": [
+      -36.8867149,
+      9.072599,
+      -4.7464
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.124712475,
+      0.153599992,
+      0.024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -36.8683739,
+      9.0294,
+      -4.76175976
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -36.8683739,
+      9.1158,
+      -4.76175976
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Small iron hinge plate",
+    "pos": [
+      -36.8867149,
+      9.072599,
+      -4.5736
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.124712475,
+      0.153599992,
+      0.024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -36.8683739,
+      9.0294,
+      -4.55824
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/West leaf/Hinge screw",
+    "pos": [
+      -36.8683739,
+      9.1158,
+      -4.55824
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf",
+    "pos": [
+      -34.36641,
+      6.327,
+      -4.66
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.733602762,
+      0.96,
+      0.96
+    ],
+    "children": 39,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge-side inset moulding",
+    "pos": [
+      -34.5351372,
+      8.271,
+      -4.73776
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.03521293,
+      1.59359992,
+      0.0307200011
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge-side inset moulding",
+    "pos": [
+      -34.5351372,
+      8.271,
+      -4.58223963
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.03521293,
+      1.59359992,
+      0.0307200011
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Recessed oak beading"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Iron hinge barrel",
+    "pos": [
+      -34.34807,
+      7.3734,
+      -4.66
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.047684174,
+      0.124799989,
+      0.0623999946
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Small iron hinge plate",
+    "pos": [
+      -34.4361,
+      7.3734,
+      -4.7464
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.124712475,
+      0.153599992,
+      0.024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -34.45444,
+      7.3302,
+      -4.76175976
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -34.45444,
+      7.4166,
+      -4.76175976
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Small iron hinge plate",
+    "pos": [
+      -34.4361,
+      7.3734,
+      -4.5736
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.124712475,
+      0.153599992,
+      0.024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -34.45444,
+      7.3302,
+      -4.55824
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -34.45444,
+      7.4166,
+      -4.55824
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Iron hinge barrel",
+    "pos": [
+      -34.34807,
+      9.072599,
+      -4.66
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.047684174,
+      0.124799989,
+      0.0623999946
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Small iron hinge plate",
+    "pos": [
+      -34.4361,
+      9.072599,
+      -4.7464
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.124712475,
+      0.153599992,
+      0.024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -34.45444,
+      9.0294,
+      -4.76175976
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -34.45444,
+      9.1158,
+      -4.76175976
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Small iron hinge plate",
+    "pos": [
+      -34.4361,
+      9.072599,
+      -4.5736
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.124712475,
+      0.153599992,
+      0.024
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -34.45444,
+      9.0294,
+      -4.55824
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z3 - Green Well Gambling Hall/08 - Existing gate driven doors to office/Z3 Louvred Oak Saloon Doors - authoritative gate presentation/East leaf/Hinge screw",
+    "pos": [
+      -34.45444,
+      9.1158,
+      -4.55824
+    ],
+    "rot": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.0190736726,
+      0.006720002,
+      0.0249600075
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "Metal_Black"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -40.943203,
+      9.3,
+      4.39999962
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.8796301,
+      0.8796296,
+      0.8796301
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -40.943203,
+      9.3,
+      4.39999962
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.8796301,
+      0.8796296,
+      0.8796301
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -40.943203,
+      9.3,
+      12.0
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.8796301,
+      0.8796296,
+      0.8796301
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -40.943203,
+      9.3,
+      12.0
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      0.8796301,
+      0.8796296,
+      0.8796301
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -38.1,
+      9.3,
+      20.9687424
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8101853,
+      0.810185134,
+      0.8101853
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -38.1,
+      9.3,
+      20.9687424
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8101853,
+      0.810185134,
+      0.8101853
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window",
+    "pos": [
+      -21.35,
+      9.3,
+      20.9687424
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8101853,
+      0.810185134,
+      0.8101853
+    ],
+    "children": 31,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/05 - Visitor lounge and personal belongings/Decor - Southwest Six-Pane Window/Window Bloom",
+    "pos": [
+      -21.35,
+      9.3,
+      20.9687424
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8101853,
+      0.810185134,
+      0.8101853
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Amber window radiance",
+    "pos": [
+      -40.56126,
+      9.300001,
+      4.39999962
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Amber window radiance",
+    "pos": [
+      -40.56126,
+      9.300001,
+      12.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Amber window radiance",
+    "pos": [
+      -38.1,
+      9.3,
+      20.840271
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Amber window radiance",
+    "pos": [
+      -21.3499985,
+      9.3,
+      20.840271
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 0,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 -2.3",
+    "pos": [
+      -0.0524978638,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 -2.3/Decor - lantern-storm",
+    "pos": [
+      -40.7536049,
+      8.95,
+      -2.317273
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 -2.3/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -40.7536049,
+      8.95,
+      -2.317273
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 -2.3/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -40.9071732,
+      9.507233,
+      -2.32349944
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 7.5",
+    "pos": [
+      -0.0524978638,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 7.5/Decor - lantern-storm",
+    "pos": [
+      -40.7536049,
+      8.95,
+      7.482727
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 7.5/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -40.7536049,
+      8.95,
+      7.482727
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 7.5/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -40.9071732,
+      9.507233,
+      7.47650051
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 18.9",
+    "pos": [
+      -0.0524978638,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 18.9/Decor - lantern-storm",
+    "pos": [
+      -40.7536049,
+      8.95,
+      18.8827267
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 18.9/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -40.7536049,
+      8.95,
+      18.8827267
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -40.702 18.9/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -40.9071732,
+      9.507233,
+      18.8765011
+    ],
+    "rot": [
+      0.0,
+      270.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -38.8 -4.284",
+    "pos": [
+      0.0,
+      0.0,
+      -0.052500248
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -38.8 -4.284/Decor - lantern-storm",
+    "pos": [
+      -38.7827263,
+      8.95,
+      -4.33560753
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -38.8 -4.284/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -38.7827263,
+      8.95,
+      -4.33560753
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -38.8 -4.284/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -38.7765,
+      9.507233,
+      -4.48917627
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -33.15 -4.284",
+    "pos": [
+      0.0,
+      0.0,
+      -0.052500248
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -33.15 -4.284/Decor - lantern-storm",
+    "pos": [
+      -33.13273,
+      8.95,
+      -4.33560753
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -33.15 -4.284/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -33.13273,
+      8.95,
+      -4.33560753
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -33.15 -4.284/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -33.126503,
+      9.507233,
+      -4.48917627
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -24 -4.284",
+    "pos": [
+      0.0,
+      0.0,
+      -0.052500248
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -24 -4.284/Decor - lantern-storm",
+    "pos": [
+      -23.9827271,
+      8.95,
+      -4.33560753
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -24 -4.284/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -23.9827271,
+      8.95,
+      -4.33560753
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -24 -4.284/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -23.9765015,
+      9.507233,
+      -4.48917627
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.9 -4.284",
+    "pos": [
+      0.0,
+      0.0,
+      -0.052500248
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.9 -4.284/Decor - lantern-storm",
+    "pos": [
+      -18.8827267,
+      8.95,
+      -4.33560753
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.9 -4.284/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -18.8827267,
+      8.95,
+      -4.33560753
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.9 -4.284/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -18.8765011,
+      9.507233,
+      -4.48917627
+    ],
+    "rot": [
+      0.0,
+      180.0,
+      0.0
+    ],
+    "scale": [
+      2.00028634,
+      2.00028634,
+      2.00028634
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -36.15 20.9699",
+    "pos": [
+      0.0,
+      0.0,
+      0.05249977
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -36.15 20.9699/Decor - lantern-storm",
+    "pos": [
+      -36.1672745,
+      8.95,
+      21.0215073
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -36.15 20.9699/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -36.1672745,
+      8.95,
+      21.0215073
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -36.15 20.9699/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -36.1735,
+      9.507233,
+      21.1750755
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -31 20.9699",
+    "pos": [
+      0.0,
+      0.0,
+      0.05249977
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -31 20.9699/Decor - lantern-storm",
+    "pos": [
+      -31.0172729,
+      8.95,
+      21.0215073
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -31 20.9699/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -31.0172729,
+      8.95,
+      21.0215073
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -31 20.9699/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -31.0234985,
+      9.507233,
+      21.1750755
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -26.6 20.9699",
+    "pos": [
+      0.0,
+      0.0,
+      0.05249977
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -26.6 20.9699/Decor - lantern-storm",
+    "pos": [
+      -26.6172733,
+      8.95,
+      21.0215073
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -26.6 20.9699/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -26.6172733,
+      8.95,
+      21.0215073
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -26.6 20.9699/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -26.6234989,
+      9.507233,
+      21.1750755
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.1 20.9699",
+    "pos": [
+      0.0,
+      0.0,
+      0.05249977
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.1 20.9699/Decor - lantern-storm",
+    "pos": [
+      -18.1172733,
+      8.95,
+      21.0215073
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.1 20.9699/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -18.1172733,
+      8.95,
+      21.0215073
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -18.1 20.9699/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -18.1234989,
+      9.507233,
+      21.1750755
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.00028658,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 0",
+    "pos": [
+      0.05249977,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 0/Decor - lantern-storm",
+    "pos": [
+      -16.6653919,
+      8.95,
+      0.0172728747
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 0/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -16.6653919,
+      8.95,
+      0.0172728747
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 0/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -16.5118237,
+      9.507233,
+      0.02349934
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 8.5",
+    "pos": [
+      0.05249977,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 8.5/Decor - lantern-storm",
+    "pos": [
+      -16.6653919,
+      8.95,
+      8.517273
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 8.5/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -16.6653919,
+      8.95,
+      8.517273
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 8.5/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -16.5118237,
+      9.507233,
+      8.52349949
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 18.6",
+    "pos": [
+      0.05249977,
+      0.0,
+      0.0
+    ],
+    "rot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "children": 3,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 18.6/Decor - lantern-storm",
+    "pos": [
+      -16.6653919,
+      8.95,
+      18.6172733
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 2,
+    "active": true,
+    "materials": []
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 18.6/Decor - lantern-storm/lantern-storm-base",
+    "pos": [
+      -16.6653919,
+      8.95,
+      18.6172733
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a",
+      "universal-glass"
+    ]
+  },
+  {
+    "path": "Z4 - Green Well Private Office/06 - Timber mounted amber practicals/Fitted iron lantern -16.717 18.6/Decor - lantern-storm/lantern-storm-handle",
+    "pos": [
+      -16.5118237,
+      9.507233,
+      18.6234989
+    ],
+    "rot": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "scale": [
+      2.00028658,
+      2.000286,
+      2.00028658
+    ],
+    "children": 0,
+    "active": true,
+    "materials": [
+      "universal-a"
+    ]
+  }
+]

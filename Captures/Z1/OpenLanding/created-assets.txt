@@ -1,0 +1,25 @@
+Editor/Z1OpenLandingArt.cs
+Meshes/Landing welcome notice Z1 Depth Tested World Lettering.asset
+Meshes/Mortised oak passage frame - no gate or trigger Counter Golden Oak Trim.asset
+Meshes/Mortised oak passage frame - no gate or trigger Counter Polished Oak.asset
+Meshes/Mortised oak passage frame - no gate or trigger Counter Recessed Walnut.asset
+Meshes/Mortised oak passage frame - no gate or trigger Walnut portal jamb 18.04.asset
+Meshes/Mortised oak passage frame - no gate or trigger Walnut portal jamb 20.36.asset
+Meshes/North wall oak settle - clear central passage Counter Golden Oak Trim.asset
+Meshes/North wall oak settle - clear central passage Counter Polished Oak.asset
+Meshes/North wall oak settle - clear central passage Counter Recessed Walnut.asset
+Meshes/Open east connection - low joinery removed Counter Polished Oak.asset
+Meshes/Open east connection - low joinery removed Fitted arrival corner pilaster 16.08.asset
+Meshes/Rear bay fitted wainscot and wall posts Counter Golden Oak Trim.asset
+Meshes/Rear bay fitted wainscot and wall posts Counter Polished Oak.asset
+Meshes/Rear bay fitted wainscot and wall posts Counter Recessed Walnut.asset
+Meshes/Z1 Fitted Landing Threshold.asset
+Meshes/Z1 Hidden Stair Boundary With Portal Opening.asset
+Meshes/Z1 Lower Wall Skin With Open Landing Portal.asset
+Meshes/Z1 Rear Bay Open Side Counter Golden Oak Trim.asset
+Meshes/Z1 Rear Bay Open Side Counter Recessed Walnut.asset
+Meshes/Z1 Rear Bay Woven Rug.asset
+Meshes/Z1 Restored Stock House Lettering.asset
+Meshes/Z1 Retained Eave Closures.asset
+Meshes/Z1 Return Wall With Open Landing Portal.asset
+Meshes/Z1 Upper Wall Skin With Open Landing Portal.asset

@@ -1,0 +1,6 @@
+{
+  "projectFileVersion": 3,
+  "sourceFiles": ["OpeningCutscene.yarn"],
+  "excludeFiles": [],
+  "baseLanguage": "en"
+}

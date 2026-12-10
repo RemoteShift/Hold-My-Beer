@@ -1,0 +1,137 @@
+Assets/_Testing/Art/Level 2/Z4 Office/Assemblies/Z4 Cash Safe and North Archive.prefab
+Assets/_Testing/Art/Level 2/Z4 Office/Assemblies/Z4 Owner Desk and Accounts.prefab
+Assets/_Testing/Art/Level 2/Z4 Office/Assemblies/Z4 Visitor Lounge.prefab
+Assets/_Testing/Art/Level 2/Z4 Office/Editor/Z4OfficeArt.cs
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Cream Route Map and Correspondence.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Dark Red Sealing Wax.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Faded Account Ink.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Faded Blue Cartographic Ink.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Faded Green Writing Leather.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Faded Rust Star Medallion.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Ledger Cloth Spine.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Narrow Ochre Diamond Runner.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Sage Herringbone Visitor Carpet.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Worn Charcoal Safe Paint.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Materials/Z4 Worn Ledger Leather.mat
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/01 - Fitted timber office shell 0c0ed170 Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/01 - Fitted timber office shell 0c0ed170 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/02 - Continuous supported west gable 86ddd68d Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/02 - Continuous supported west gable 86ddd68d Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/02 - Continuous supported west gable 86ddd68d Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/02 - Continuous supported west gable 86ddd68d Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/07 - Three distinct worn rugs and local wear 53c9f969 Z1 Drink Rings and Scuffs.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/07 - Three distinct worn rugs and local wear 53c9f969 Z1 Pooled Candle Wax.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/07 - Three distinct worn rugs and local wear 53c9f969 Z4 Worn Ledger Leather.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Banded payroll notes 72f2f147 Z4 Cream Route Map and Corresponden.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Banded payroll notes 72f2f147 Z4 Faded Account Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Banded payroll notes 72f2f147 Z4 Faded Green Writing Leather.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Banded payroll notes c7918ec4 Z4 Cream Route Map and Corresponden.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Banded payroll notes c7918ec4 Z4 Faded Account Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Banded payroll notes c7918ec4 Z4 Faded Green Writing Leather.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Candle chandelier fixed to roof tie -22.1 15.55 c3e79833 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Candle chandelier fixed to roof tie -22.1 15.55 c3e79833 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Candle chandelier fixed to roof tie -28.8 2 2a17f7e8 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Candle chandelier fixed to roof tie -28.8 2 2a17f7e8 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Candle chandelier fixed to roof tie -28.8 9.9 a34b8157 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Candle chandelier fixed to roof tie -28.8 9.9 a34b8157 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Candle chandelier fixed to roof tie -38.3 2 67d90315 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Candle chandelier fixed to roof tie -38.3 2 67d90315 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/County route map on a fitted timber hanger e2482b12 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/County route map on a fitted timber hanger e2482b12 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/County route map on a fitted timber hanger e2482b12 Z4 Cream Route Map and Corresponden.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/County route map on a fitted timber hanger e2482b12 Z4 Faded Account Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/County route map on a fitted timber hanger e2482b12 Z4 Faded Blue Cartographic Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Darlene fitted oak presentation mount e4a90b32 Counter Golden Oak Trim.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Darlene fitted oak presentation mount e4a90b32 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Darlene fitted oak presentation mount e4a90b32 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Darlene fitted oak presentation mount e4a90b32 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -16.717 0 91aacdfb Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -16.717 18.6 6bb5b306 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -16.717 8.5 2c26e317 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -18.1 20.93 b3207958 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -18.1 20.9699 41f1db49 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -18.9 -4.284 3412ec1e Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -24 -4.284 c05357f7 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -26.6 20.93 5fc319c8 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -26.6 20.9699 d249bf39 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -31 20.93 a7bb8247 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -31 20.9699 48d21bce Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -33.15 -4.284 74b58a7c Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -36.15 20.93 3ce60f95 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -36.15 20.9699 dd114aac Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -38.8 -4.284 6f6368cc Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -40.702 18.9 3fed4c4c Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -40.702 -2.3 456169ee Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted iron lantern -40.702 7.5 7495b3f9 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Fitted stand below unchanged refill barrel 9d995f55 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -16.627 15.55 5ea4892d Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -16.627 2 7e48e498 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -16.627 20.91 757a27f5 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -16.627 20.9499 56cb3f8c Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -16.627 -4.264 69885539 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -16.627 9.9 29e989ac Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -19.65 21.06 a2da37d4 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -19.65 21.0999 9e696eab Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -20.1 -4.414 2a744e70 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -26.1 21.06 e8b12d9c Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -26.1 21.0999 eed8e6e3 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -26.1 -4.414 3d6494ba Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -32 21.06 b385cd19 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -32 21.0999 997aeeda Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -32 -4.414 01e60a3a Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -36.8 21.06 06efb65f Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -36.8 21.0999 e2f29d74 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -38 -4.414 d95bccfc Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -40.792 15.55 31fa12b0 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -40.792 2 f9648e1d Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -40.792 20.91 2c5d819c Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -40.792 20.9499 c38bf535 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -40.792 -4.264 4e90f646 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated bearing post -40.792 9.9 085c8da0 Solid Geometry.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated riveted iron cash safe 6656df32 Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated riveted iron cash safe 6656df32 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Floor seated riveted iron cash safe 6656df32 Z4 Worn Charcoal Safe Paint.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Folded sealed correspondence 36d36138 Z4 Cream Route Map and Corresponden.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Folded sealed correspondence 36d36138 Z4 Dark Red Sealing Wax.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Folded sealed correspondence 36d36138 Z4 Faded Account Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Folded sealed correspondence 870619fb Z4 Cream Route Map and Corresponden.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Folded sealed correspondence 870619fb Z4 Dark Red Sealing Wax.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Folded sealed correspondence 870619fb Z4 Faded Account Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Folded sealed correspondence 8e97af3b Z4 Cream Route Map and Corresponden.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Folded sealed correspondence 8e97af3b Z4 Dark Red Sealing Wax.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Folded sealed correspondence 8e97af3b Z4 Faded Account Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Iron office keys on small split ring caf21f88 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Iron office keys on small split ring f7b77d61 Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Oak boards continuing the west gable 6b8b4eef Z1 Roof Board Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Oak office money box with iron fittings efd9490d Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Oak office money box with iron fittings efd9490d Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Oak office money box with iron fittings efd9490d Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Oak office money box with iron fittings efd9490d Z1 Aged Iron.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Oak office money box with iron fittings efd9490d Z4 Faded Account Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Owner desk and interrupted accounts afbefede Z4 Faded Green Writing Leather.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Owner's open ledger and accounting lines 799e94ca Z4 Cream Route Map and Corresponden.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Owner's open ledger and accounting lines 799e94ca Z4 Faded Account Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Owner's open ledger and accounting lines 799e94ca Z4 Ledger Cloth Spine.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Owner's open ledger and accounting lines 799e94ca Z4 Worn Ledger Leather.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Sorting tray with wages and reserve coins 444ff390 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Sorting tray with wages and reserve coins 444ff390 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Sorting tray with wages and reserve coins 6d3c3509 Counter Polished Oak.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Sorting tray with wages and reserve coins 6d3c3509 Counter Recessed Walnut.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Unrolled delivery route map 5eb1130c Z4 Cream Route Map and Corresponden.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Unrolled delivery route map 5eb1130c Z4 Faded Account Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Unrolled delivery route map 5eb1130c Z4 Faded Blue Cartographic Ink.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Ward key 12e1b714 Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Ward key 4a8bd2b7 Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Ward key a5ccea2b Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Ward key f9e53f58 Z1 Aged Brass.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Z4 Ceiling Cutout Shell Remainder.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Z4 Faded Rust Star Medallion.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Z4 Finished Original Deck.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Z4 Narrow Ochre Diamond Runner.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Z4 Oak Wainscot Skin.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Z4 Roof Fitted Timber Wall Skin.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Z4 Sage Herringbone Visitor Carpet.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Meshes/Z4 Two Plane Gable Backing.asset
+Assets/_Testing/Art/Level 2/Z4 Office/Textures/Z4 Faded Rust Star Medallion.png
+Assets/_Testing/Art/Level 2/Z4 Office/Textures/Z4 Narrow Ochre Diamond Runner.png
+Assets/_Testing/Art/Level 2/Z4 Office/Textures/Z4 Sage Herringbone Visitor Carpet.png

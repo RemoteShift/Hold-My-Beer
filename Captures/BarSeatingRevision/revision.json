@@ -1,0 +1,211 @@
+{
+  "hinges": [
+    {
+      "leaf": "West leaf",
+      "bottomGap": 0.379999638,
+      "axis": [
+        -7.516,
+        8.029221,
+        -14.2980061
+      ],
+      "barrelAxisError": 0.0,
+      "receiverBackFace": -7.4795
+    },
+    {
+      "leaf": "East leaf",
+      "bottomGap": 0.379999638,
+      "axis": [
+        -7.516,
+        8.029221,
+        -16.7319946
+      ],
+      "barrelAxisError": 0.0,
+      "receiverBackFace": -7.4795
+    }
+  ],
+  "bars": [
+    {
+      "bar": "Environment/Saloon Dressing/Counter Assemblies/East Bar",
+      "shift": [
+        -2.85,
+        0.0,
+        0.0
+      ],
+      "beforeMin": [
+        12.18696,
+        6.33153057,
+        6.1304636
+      ],
+      "beforeMax": [
+        13.02696,
+        7.57153034,
+        14.3372107
+      ],
+      "afterMin": [
+        9.336962,
+        6.33153,
+        6.13046455
+      ],
+      "afterMax": [
+        10.1769619,
+        7.571531,
+        14.33721
+      ]
+    },
+    {
+      "bar": "Environment/Saloon Dressing/Counter Assemblies/South Bar",
+      "shift": [
+        0.0,
+        0.0,
+        1.85
+      ],
+      "beforeMin": [
+        -29.3714867,
+        6.33153,
+        -23.920826
+      ],
+      "beforeMax": [
+        -21.1647415,
+        7.571531,
+        -23.08083
+      ],
+      "afterMin": [
+        -29.3714867,
+        6.33153,
+        -22.0708237
+      ],
+      "afterMax": [
+        -21.1647415,
+        7.571531,
+        -21.2308273
+      ]
+    }
+  ],
+  "seating": [
+    {
+      "kind": "chair",
+      "replaces": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/Eastern card game with pause-card hand/Decor - chair-dinner-farm-a",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic bow-back chair - Eastern card game with pause-card hand 0",
+      "floorError": 0.0
+    },
+    {
+      "kind": "chair",
+      "replaces": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/Eastern card game with pause-card hand/Decor - chair-dinner-farm-b",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic bow-back chair - Eastern card game with pause-card hand 1",
+      "floorError": 0.0
+    },
+    {
+      "kind": "chair",
+      "replaces": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/Eastern card game with pause-card hand/Decor - chair-dinner-farm-a",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic bow-back chair - Eastern card game with pause-card hand 2",
+      "floorError": 0.0
+    },
+    {
+      "kind": "chair",
+      "replaces": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/South-west poker game with a recently vacated seat/Decor - chair-dinner-farm-a",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic bow-back chair - South-west poker game with a recently vacated seat 3",
+      "floorError": 0.0
+    },
+    {
+      "kind": "chair",
+      "replaces": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/South-west poker game with a recently vacated seat/Decor - chair-dinner-farm-b",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic bow-back chair - South-west poker game with a recently vacated seat 4",
+      "floorError": 0.0
+    },
+    {
+      "kind": "chair",
+      "replaces": "Z3 - Green Well Gambling Hall/04 - Inhabited card games and pause-card keepsakes/South-west poker game with a recently vacated seat/Decor - chair-dinner-farm-a",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic bow-back chair - South-west poker game with a recently vacated seat 5",
+      "floorError": 0.0
+    },
+    {
+      "kind": "chair",
+      "replaces": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/Decor - chair-dinner-farm-a",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic bow-back chair - 06 - Windows, personal belongings and service corners 6",
+      "floorError": -4.76837158E-07
+    },
+    {
+      "kind": "stool",
+      "replaces": "Z3 - Green Well Gambling Hall/03 - Handcrafted roulette table and dealer station/Braced oak bar stool -32.5 -13.7",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Level 1 wooden stool - Braced oak bar stool -32.5 -13.7",
+      "floorError": 0.0,
+      "sourceMesh": "stool-wooden-a-fantasy.fbx"
+    },
+    {
+      "kind": "stool",
+      "replaces": "Z3 - Green Well Gambling Hall/03 - Handcrafted roulette table and dealer station/Braced oak bar stool -30.6 -13.7",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Level 1 wooden stool - Braced oak bar stool -30.6 -13.7",
+      "floorError": 0.0,
+      "sourceMesh": "stool-wooden-a-fantasy.fbx"
+    },
+    {
+      "kind": "stool",
+      "replaces": "Z3 - Green Well Gambling Hall/03 - Handcrafted roulette table and dealer station/Braced oak bar stool -35.2 -11.4",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Level 1 wooden stool - Braced oak bar stool -35.2 -11.4",
+      "floorError": 4.76837158E-07,
+      "sourceMesh": "stool-wooden-a-fantasy.fbx"
+    },
+    {
+      "kind": "stool",
+      "replaces": "Z3 - Green Well Gambling Hall/03 - Handcrafted roulette table and dealer station/Braced oak bar stool -29.8 -7.7",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Level 1 wooden stool - Braced oak bar stool -29.8 -7.7",
+      "floorError": 4.76837158E-07,
+      "sourceMesh": "stool-wooden-a-fantasy.fbx"
+    },
+    {
+      "kind": "stool",
+      "replaces": "Z3 - Green Well Gambling Hall/05 - Existing bar and stocked cashier service/Braced oak bar stool -28 -21.8",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Level 1 wooden stool - Braced oak bar stool -28 -21.8",
+      "floorError": -4.76837158E-07,
+      "sourceMesh": "stool-wooden-a-fantasy.fbx"
+    },
+    {
+      "kind": "stool",
+      "replaces": "Z3 - Green Well Gambling Hall/05 - Existing bar and stocked cashier service/Braced oak bar stool -23 -21.8",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Level 1 wooden stool - Braced oak bar stool -23 -21.8",
+      "floorError": -4.76837158E-07,
+      "sourceMesh": "stool-wooden-a-fantasy.fbx"
+    },
+    {
+      "kind": "bench",
+      "replaces": "Z1 - Green Well Landing Lounge/03 - Inhabited lounge groups/Panelled settle by the stairwell/Handcrafted oak settle",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic slatted bench - Handcrafted oak settle",
+      "floorError": 0.0,
+      "seatHeight": 0.59
+    },
+    {
+      "kind": "bench",
+      "replaces": "Z1 - Green Well Landing Lounge/10 - Open stair landing and rear lounge bay/02 - Accessible landing sitting and coat bay/North wall oak settle - clear central passage",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic slatted bench - North wall oak settle - clear central passage",
+      "floorError": 4.76837158E-07,
+      "seatHeight": 0.59
+    },
+    {
+      "kind": "bench",
+      "replaces": "Z2 - Green Well Piano Lounge/04 - Listening tables and worn woven rugs/South wall oak settle with musician satchel",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic slatted bench - South wall oak settle with musician satchel",
+      "floorError": 4.76837158E-07,
+      "seatHeight": 0.59
+    },
+    {
+      "kind": "bench",
+      "replaces": "Z3 - Green Well Gambling Hall/06 - Windows, personal belongings and service corners/West window settle and unfinished small supper",
+      "model": "Level 2 - Grounded doors, working bars and rustic seating/02 - Rustic seating fitted to existing footprints/Rustic slatted bench - West window settle and unfinished small supper",
+      "floorError": -4.76837158E-07,
+      "seatHeight": 0.6
+    }
+  ],
+  "assets": [
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Materials/Rustic chair weathered oak.mat",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Materials/Rustic chair worn contact edges.mat",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Materials/Rustic chair old grey green paint remnants.mat",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Door receiver and hinge mounting Counter Recessed Walnut.asset",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Door receiver and hinge mounting Z1 Aged Iron.asset",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Prefabs/Rustic slatted saloon bench.prefab",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Prefabs/Level 1 wooden stool - decorative.prefab",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Rustic captain chair Rustic chair weathered oak.asset",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Rustic captain chair Rustic chair worn contact edges.asset",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Meshes/Rustic captain chair Rustic chair old grey green paint remnants.asset",
+    "Assets/_Testing/Art/Level 2/Rustic Furniture and Bar Revision/Prefabs/Rustic bow-back captain chair.prefab"
+  ]
+}

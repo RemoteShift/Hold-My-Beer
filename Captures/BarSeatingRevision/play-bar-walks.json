@@ -1,0 +1,72 @@
+{
+  "startedThrough": "Unity MCP Play Mode",
+  "startFrame": 12939,
+  "endFrame": 13755,
+  "elapsed": 9.986542,
+  "playerDiameter": 1.0,
+  "playerAlive": true,
+  "colliderEnabled": true,
+  "rigidbodyCollision": true,
+  "results": [
+    {
+      "room": "Z1",
+      "physicallyWalked": true,
+      "waypointsReached": 5,
+      "waypointsTotal": 5,
+      "position": [
+        8.376163,
+        7.318065,
+        14.94728
+      ]
+    },
+    {
+      "room": "Z3",
+      "physicallyWalked": true,
+      "waypointsReached": 6,
+      "waypointsTotal": 6,
+      "position": [
+        -30.0983715,
+        7.318065,
+        -19.5676918
+      ]
+    }
+  ],
+  "navSamples": [
+    {
+      "point": [
+        12.1,
+        6.35,
+        8.0
+      ],
+      "found": true,
+      "distance": 0.0166664124
+    },
+    {
+      "point": [
+        12.1,
+        6.35,
+        12.0
+      ],
+      "found": true,
+      "distance": 0.0166664124
+    },
+    {
+      "point": [
+        -25.0,
+        6.35,
+        -23.0
+      ],
+      "found": true,
+      "distance": 0.0166664124
+    },
+    {
+      "point": [
+        -30.1,
+        6.35,
+        -22.65
+      ],
+      "found": true,
+      "distance": 0.0166664124
+    }
+  ]
+}

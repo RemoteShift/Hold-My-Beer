@@ -1,0 +1,23 @@
+{
+  "assets": [
+    "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Engraved Antique Brass.mat",
+    "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Worn Blued Steel.mat",
+    "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Worn Walnut Grip.mat",
+    "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Deep Olive Felt.mat",
+    "Assets/_Testing/Art/Level 2/Darlene Revolver/Materials/Darlene Shaded Amber Wick.mat",
+    "Assets/_Testing/Art/Level 2/Darlene Revolver/Meshes/Darlene Engraved Frontier Revolver.asset",
+    "Assets/_Testing/Art/Level 2/Darlene Revolver/Meshes/Darlene Fitted Felt Cradle and Shaded Display Lamp.asset"
+  ],
+  "modelVertexCount": 16824,
+  "modelTriangles": 5608,
+  "worldWidth": 1.22,
+  "source": "Environment/Saloon Dressing/Wall Displays/Darlene",
+  "newVisual": "Environment/Saloon Dressing/Wall Displays/Darlene/Hero - Engraved Frontier Revolver",
+  "originalPickupComponent": 4062652,
+  "originalProgression": 4079040,
+  "originalPrompt": 4068928,
+  "textDisabled": true,
+  "retiredGlock": true,
+  "sideLights": 2,
+  "rootCollider": "{\"BoxCollider\":{\"m_Material\":{\"instanceID\":0},\"m_IncludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_ExcludeLayers\":{\"serializedVersion\":\"2\",\"m_Bits\":0},\"m_LayerOverridePriority\":0,\"m_IsTrigger\":false,\"m_ProvidesContacts\":false,\"m_Enabled\":true,\"serializedVersion\":\"3\",\"m_Size\":{\"x\":1.0,\"y\":1.0,\"z\":1.0},\"m_Center\":{\"x\":0.0,\"y\":0.0,\"z\":0.0}}}"
+}

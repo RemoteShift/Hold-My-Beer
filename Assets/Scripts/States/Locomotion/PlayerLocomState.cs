@@ -17,16 +17,13 @@ public abstract class PlayerLocomState : IState
 
     public virtual void Update()
     {
-        CachedCameraMoveDirection = GetCameraRelativeMoveDirection();
+        RefreshMovementDirection();
 
-        if (player.input.DashPressed)
-        {
-            player.Dash();
-            return;
-        }
     }
 
-    public virtual void FixedUpdate() {}
+    public void RefreshMovementDirection() { CachedCameraMoveDirection = GetCameraRelativeMoveDirection(); }
+
+    public virtual void FixedUpdate() { RefreshMovementDirection(); }
 
     protected Vector3 GetCameraRelativeMoveDirection()
     {
@@ -34,6 +31,9 @@ public abstract class PlayerLocomState : IState
 
         if (input.sqrMagnitude < 0.01f)
             return Vector3.zero;
+
+        if (CameraLook.TryGetInstance(out var look))
+            return (look.MovementRotation * new Vector3(input.x, 0f, input.y)).normalized;
 
         if (Camera.main)
         {
@@ -52,26 +52,4 @@ public abstract class PlayerLocomState : IState
         return Vector3.zero;
     }
 
-    protected Vector3 GetMoveDirection()
-    {
-        var input = player.input.moveInput;
-        if (input.magnitude > 0.1f)
-        {
-            var moveDir = (player.transform.right * input.x) + (player.transform.forward * input.y);
-            return moveDir.normalized;
-        }
-
-        if (Camera.main)
-        {
-            Vector3 camForward = Camera.main.transform.forward;
-            camForward.y = 0f;
-
-            if (camForward.sqrMagnitude > 0.0001f)
-            {
-                return camForward.normalized;
-            }
-        }
-
-        return player.transform.forward;
-    }
 }

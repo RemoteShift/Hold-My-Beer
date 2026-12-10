@@ -1,0 +1,46 @@
+{
+  "before": {
+    "rootPosition": [
+      -7.455587,
+      6.327,
+      -15.514
+    ],
+    "westPosition": [
+      -1.88,
+      0.0,
+      0.0
+    ],
+    "westScale": [
+      1.065,
+      1.0,
+      1.0
+    ],
+    "eastPosition": [
+      1.88,
+      0.0,
+      0.0
+    ],
+    "eastScale": [
+      1.065,
+      1.0,
+      1.0
+    ]
+  },
+  "clearOpeningWidth": 2.48,
+  "hingeSpacing": 2.4,
+  "hingeX": -7.516,
+  "sweptTowardWallOffset": 0.112999946,
+  "originalGatePosition": [
+    -7.22770166,
+    8.322471,
+    -15.5144587
+  ],
+  "openAngle": 112.0,
+  "degreesPerSecond": 160.0,
+  "assets": [
+    "Assets/_Testing/Art/Level 2/Z2 Portal Refit/Meshes/Z2 fitted portal Counter Recessed Walnut.asset",
+    "Assets/_Testing/Art/Level 2/Z2 Portal Refit/Meshes/Z2 fitted portal Counter Golden Oak Trim.asset",
+    "Assets/_Testing/Art/Level 2/Z2 Portal Refit/Meshes/Z2 fitted portal Counter Polished Oak.asset",
+    "Assets/_Testing/Art/Level 2/Z2 Portal Refit/Meshes/Z2 fitted portal Z1 Aged Iron.asset"
+  ]
+}

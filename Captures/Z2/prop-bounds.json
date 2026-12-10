@@ -1,0 +1,962 @@
+[
+  {
+    "name": "Decor - lantern-storm",
+    "id": -463222,
+    "parent": "Fitted lantern -6.761 -11",
+    "min": [
+      -6.95663738,
+      8.9,
+      -11.15
+    ],
+    "max": [
+      -6.67036247,
+      9.967985,
+      -10.85
+    ],
+    "rotation": "(0.0, 270.0, 0.0)"
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "id": -468288,
+    "parent": "Suspended candle chandelier -11.2",
+    "min": [
+      3.78775549,
+      9.85,
+      -12.15
+    ],
+    "max": [
+      5.612244,
+      10.84,
+      -10.25
+    ],
+    "rotation": "(0.0, 0.0, 0.0)"
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "id": -468332,
+    "parent": "Suspended candle chandelier -20.5",
+    "min": [
+      6.08775568,
+      9.85,
+      -21.4499989
+    ],
+    "max": [
+      7.91224432,
+      10.84,
+      -19.5500011
+    ],
+    "rotation": "(0.0, 0.0, 0.0)"
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": -468416,
+    "parent": "Fitted lantern 13.978 -16.02",
+    "min": [
+      13.8873615,
+      8.950001,
+      -16.17
+    ],
+    "max": [
+      14.1736374,
+      10.0179863,
+      -15.8700008
+    ],
+    "rotation": "(0.0, 90.0, 0.0)"
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": -468474,
+    "parent": "Fitted lantern 13.978 -20.08",
+    "min": [
+      13.8873615,
+      8.950001,
+      -20.23
+    ],
+    "max": [
+      14.1736374,
+      10.0179863,
+      -19.93
+    ],
+    "rotation": "(0.0, 90.0, 0.0)"
+  },
+  {
+    "name": "Decor - mason-jar-4july",
+    "id": -468528,
+    "parent": "03 - Piano performance corner and musician belongings",
+    "min": [
+      13.725,
+      8.296,
+      -17.3877468
+    ],
+    "max": [
+      13.955,
+      8.559301,
+      -17.2122517
+    ],
+    "rotation": "(0.0, 5.0, 0.0)"
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "id": -468590,
+    "parent": "03 - Piano performance corner and musician belongings",
+    "min": [
+      13.7400007,
+      8.296,
+      -18.95784
+    ],
+    "max": [
+      13.96,
+      8.755194,
+      -18.74216
+    ],
+    "rotation": "(0.0, 7.0, 0.0)"
+  },
+  {
+    "name": "Companion music stand - clear of pianist",
+    "id": -469358,
+    "parent": "03 - Piano performance corner and musician belongings",
+    "min": [
+      12.3391724,
+      6.32699966,
+      -16.3439941
+    ],
+    "max": [
+      12.9608269,
+      7.99200058,
+      -15.6699991
+    ],
+    "rotation": "(0.0, 0.0, 0.0)"
+  },
+  {
+    "name": "Decor - Saloon Woven Runner",
+    "id": -469790,
+    "parent": "03 - Piano performance corner and musician belongings",
+    "min": [
+      8.650001,
+      6.329,
+      -19.9749985
+    ],
+    "max": [
+      11.3499994,
+      6.329,
+      -16.125
+    ],
+    "rotation": "(0.0, 90.0, 0.0)"
+  },
+  {
+    "name": "Decor - chest-wooden-round-small-fantasy",
+    "id": -469800,
+    "parent": "03 - Piano performance corner and musician belongings",
+    "min": [
+      13.4080515,
+      6.327,
+      -20.275
+    ],
+    "max": [
+      13.998,
+      6.908234,
+      -19.3249989
+    ],
+    "rotation": "(0.0, 270.0, 0.0)"
+  },
+  {
+    "name": "Decor - book-fantasy-a",
+    "id": -469840,
+    "parent": "03 - Piano performance corner and musician belongings",
+    "min": [
+      13.5130262,
+      6.908234,
+      -19.9456081
+    ],
+    "max": [
+      13.8930254,
+      6.985061,
+      -19.65439
+    ],
+    "rotation": "(0.0, 90.0, 0.0)"
+  },
+  {
+    "name": "Decor - table-round-a-fantasy",
+    "id": -469856,
+    "parent": "North listening pair - clear recipe approach",
+    "min": [
+      -3.09,
+      6.327,
+      -11.2385807
+    ],
+    "max": [
+      -1.31000018,
+      7.207415,
+      -9.46142
+    ],
+    "rotation": "(0.0, 14.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -469906,
+    "parent": "North listening pair - clear recipe approach",
+    "min": [
+      -2.634924,
+      7.19257736,
+      -10.575
+    ],
+    "max": [
+      -2.445076,
+      7.340872,
+      -10.3650007
+    ],
+    "rotation": "(0.0, 34.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -469918,
+    "parent": "North listening pair - clear recipe approach",
+    "min": [
+      -1.98492408,
+      7.192578,
+      -10.345
+    ],
+    "max": [
+      -1.79507613,
+      7.34087229,
+      -10.1350012
+    ],
+    "rotation": "(0.0, 34.0, 0.0)"
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "id": -469930,
+    "parent": "North listening pair - clear recipe approach",
+    "min": [
+      -2.20500016,
+      7.19069242,
+      -10.0750008
+    ],
+    "max": [
+      -2.035,
+      7.491285,
+      -9.905001
+    ],
+    "rotation": "(0.0, 26.0, 0.0)"
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "id": -469942,
+    "parent": "North listening pair - clear recipe approach",
+    "min": [
+      -2.39999986,
+      7.19257736,
+      -10.347744
+    ],
+    "max": [
+      -2.22,
+      7.61012,
+      -10.1722565
+    ],
+    "rotation": "(0.0, 0.0, 0.0)"
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "id": -469964,
+    "parent": "North listening pair - clear recipe approach",
+    "min": [
+      -2.07000017,
+      7.18964767,
+      -10.7896748
+    ],
+    "max": [
+      -1.79,
+      7.30915546,
+      -10.5103264
+    ],
+    "rotation": "(0.0, 22.0, 0.0)"
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "id": -500172,
+    "parent": "North listening pair - clear recipe approach",
+    "min": [
+      -3.989139,
+      6.327,
+      -10.712141
+    ],
+    "max": [
+      -3.310861,
+      7.50358343,
+      -9.98786
+    ],
+    "rotation": "(0.0, 84.0, 0.0)"
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "id": -500194,
+    "parent": "North listening pair - clear recipe approach",
+    "min": [
+      -2.44780278,
+      6.327,
+      -12.123373
+    ],
+    "max": [
+      -1.752197,
+      7.50358343,
+      -11.4766293
+    ],
+    "rotation": "(0.0, 3.1, 0.0)"
+  },
+  {
+    "name": "Decor - table-round-b-fantasy",
+    "id": -470086,
+    "parent": "Central listening pair with an empty chair",
+    "min": [
+      5.082243,
+      6.327,
+      -12.625
+    ],
+    "max": [
+      6.917757,
+      7.153525,
+      -10.775
+    ],
+    "rotation": "(0.0, 21.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -470136,
+    "parent": "Central listening pair with an empty chair",
+    "min": [
+      5.555,
+      7.14291048,
+      -11.9194288
+    ],
+    "max": [
+      5.765,
+      7.292581,
+      -11.7205706
+    ],
+    "rotation": "(0.0, 51.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -470148,
+    "parent": "Central listening pair with an empty chair",
+    "min": [
+      6.205,
+      7.143978,
+      -11.6894293
+    ],
+    "max": [
+      6.415,
+      7.29364872,
+      -11.490571
+    ],
+    "rotation": "(0.0, 51.0, 0.0)"
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "id": -470160,
+    "parent": "Central listening pair with an empty chair",
+    "min": [
+      5.995,
+      7.128372,
+      -11.425
+    ],
+    "max": [
+      6.165,
+      7.414154,
+      -11.255
+    ],
+    "rotation": "(0.0, 39.0, 0.0)"
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "id": -470172,
+    "parent": "Central listening pair with an empty chair",
+    "min": [
+      5.79999971,
+      7.133523,
+      -11.6977434
+    ],
+    "max": [
+      5.98,
+      7.55106544,
+      -11.5222559
+    ],
+    "rotation": "(0.0, 0.0, 0.0)"
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "id": -470194,
+    "parent": "Central listening pair with an empty chair",
+    "min": [
+      6.13,
+      7.1317,
+      -12.1398373
+    ],
+    "max": [
+      6.41,
+      7.24423075,
+      -11.8601627
+    ],
+    "rotation": "(0.0, 33.0, 0.0)"
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "id": -500216,
+    "parent": "Central listening pair with an empty chair",
+    "min": [
+      4.16954374,
+      6.327,
+      -11.8559589
+    ],
+    "max": [
+      4.79045534,
+      7.50358343,
+      -11.184042
+    ],
+    "rotation": "(0.0, 90.8, 0.0)"
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "id": -500238,
+    "parent": "Central listening pair with an empty chair",
+    "min": [
+      5.86540174,
+      6.327,
+      -13.5289783
+    ],
+    "max": [
+      6.534598,
+      7.50358343,
+      -12.9110222
+    ],
+    "rotation": "(0.0, 359.5, 0.0)"
+  },
+  {
+    "name": "Decor - table-round-a-fantasy",
+    "id": -470316,
+    "parent": "South listening pair facing the piano",
+    "min": [
+      4.56,
+      6.327,
+      -21.4392776
+    ],
+    "max": [
+      6.33999968,
+      7.11645365,
+      -19.66072
+    ],
+    "rotation": "(0.0, 28.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -470366,
+    "parent": "South listening pair facing the piano",
+    "min": [
+      5.00499964,
+      7.10314941,
+      -20.754179
+    ],
+    "max": [
+      5.21499968,
+      7.2527914,
+      -20.5858212
+    ],
+    "rotation": "(0.0, 68.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -470378,
+    "parent": "South listening pair facing the piano",
+    "min": [
+      5.65499973,
+      7.10314941,
+      -20.5241776
+    ],
+    "max": [
+      5.865,
+      7.2527914,
+      -20.35582
+    ],
+    "rotation": "(0.0, 68.0, 0.0)"
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "id": -470390,
+    "parent": "South listening pair facing the piano",
+    "min": [
+      5.44499969,
+      7.10052824,
+      -20.2749977
+    ],
+    "max": [
+      5.615,
+      7.38687849,
+      -20.105
+    ],
+    "rotation": "(0.0, 52.0, 0.0)"
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "id": -470402,
+    "parent": "South listening pair facing the piano",
+    "min": [
+      5.24999952,
+      7.10314941,
+      -20.5477428
+    ],
+    "max": [
+      5.43,
+      7.520692,
+      -20.3722553
+    ],
+    "rotation": "(0.0, 0.0, 0.0)"
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "id": -470424,
+    "parent": "South listening pair facing the piano",
+    "min": [
+      5.58,
+      7.10025,
+      -20.9899845
+    ],
+    "max": [
+      5.85999966,
+      7.21039724,
+      -20.7100124
+    ],
+    "rotation": "(0.0, 44.0, 0.0)"
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "id": -500260,
+    "parent": "South listening pair facing the piano",
+    "min": [
+      3.6108613,
+      6.327,
+      -20.91214
+    ],
+    "max": [
+      4.28913927,
+      7.50358343,
+      -20.1878586
+    ],
+    "rotation": "(0.0, 84.0, 0.0)"
+  },
+  {
+    "name": "Decor - Level 1 oak listening chair",
+    "id": -500282,
+    "parent": "South listening pair facing the piano",
+    "min": [
+      5.31487942,
+      6.327,
+      -22.3595448
+    ],
+    "max": [
+      5.985121,
+      7.50358343,
+      -21.7404537
+    ],
+    "rotation": "(0.0, 359.4, 0.0)"
+  },
+  {
+    "name": "South wall oak settle with musician satchel",
+    "id": -470540,
+    "parent": "04 - Listening tables and worn woven rugs",
+    "min": [
+      -3.175,
+      6.327,
+      -24.461998
+    ],
+    "max": [
+      -0.825000048,
+      7.907,
+      -23.6719971
+    ],
+    "rotation": "(0.0, 0.0, 0.0)"
+  },
+  {
+    "name": "Decor - haversack-closed",
+    "id": -470630,
+    "parent": "04 - Listening tables and worn woven rugs",
+    "min": [
+      -2.8,
+      6.91700029,
+      -24.1880875
+    ],
+    "max": [
+      -2.39999986,
+      6.97622347,
+      -23.81591
+    ],
+    "rotation": "(0.0, 12.0, 0.0)"
+  },
+  {
+    "name": "Decor - Saloon Woven Runner",
+    "id": -471052,
+    "parent": "04 - Listening tables and worn woven rugs",
+    "min": [
+      8.7,
+      6.329,
+      -9.6
+    ],
+    "max": [
+      10.3,
+      6.329,
+      -5.2
+    ],
+    "rotation": "(0.0, 180.0, 0.0)"
+  },
+  {
+    "name": "Decor - cabinet-ground-wood",
+    "id": -471062,
+    "parent": "05 - Service cupboard and refill setting",
+    "min": [
+      -6.79,
+      6.32699966,
+      -19.825
+    ],
+    "max": [
+      -6.04282475,
+      7.503681,
+      -18.075
+    ],
+    "rotation": "(0.0, 90.0, 0.0)"
+  },
+  {
+    "name": "Decor - jug-milk-metal-a",
+    "id": -471102,
+    "parent": "05 - Service cupboard and refill setting",
+    "min": [
+      -6.441216,
+      7.503681,
+      -19.4800034
+    ],
+    "max": [
+      -6.191609,
+      7.901211,
+      -19.2200012
+    ],
+    "rotation": "(0.0, 25.0, 0.0)"
+  },
+  {
+    "name": "Decor - basket-bread-braided-fantasy",
+    "id": -471140,
+    "parent": "05 - Service cupboard and refill setting",
+    "min": [
+      -6.510147,
+      7.503681,
+      -19.065
+    ],
+    "max": [
+      -6.14267731,
+      7.73921776,
+      -18.635
+    ],
+    "rotation": "(0.0, 65.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -471152,
+    "parent": "05 - Service cupboard and refill setting",
+    "min": [
+      -6.44045353,
+      7.503681,
+      -18.460001
+    ],
+    "max": [
+      -6.292371,
+      7.67147446,
+      -18.24
+    ],
+    "rotation": "(0.0, 8.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -471238,
+    "parent": "Supported clean-mug shelf",
+    "min": [
+      -6.801,
+      8.06,
+      -19.51927
+    ],
+    "max": [
+      -6.60100031,
+      8.21046,
+      -19.3807316
+    ],
+    "rotation": "(0.0, 80.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -471250,
+    "parent": "Supported clean-mug shelf",
+    "min": [
+      -6.801,
+      8.06,
+      -19.01927
+    ],
+    "max": [
+      -6.60100031,
+      8.21046,
+      -18.8807316
+    ],
+    "rotation": "(0.0, 80.0, 0.0)"
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "id": -471262,
+    "parent": "Supported clean-mug shelf",
+    "min": [
+      -6.801,
+      8.06,
+      -18.51927
+    ],
+    "max": [
+      -6.60100031,
+      8.21046,
+      -18.3807316
+    ],
+    "rotation": "(0.0, 80.0, 0.0)"
+  },
+  {
+    "name": "Decor - broom-farm",
+    "id": -471330,
+    "parent": "05 - Service cupboard and refill setting",
+    "min": [
+      -6.79,
+      6.327,
+      -12.6816616
+    ],
+    "max": [
+      -6.098935,
+      8.033224,
+      -12.218338
+    ],
+    "rotation": "(341.9, 88.2, 2.3)"
+  },
+  {
+    "name": "Decor - bucket-wooden-a-fantasy",
+    "id": -471344,
+    "parent": "05 - Service cupboard and refill setting",
+    "min": [
+      -6.4260006,
+      6.32700062,
+      -12.1249037
+    ],
+    "max": [
+      -6.03600025,
+      6.667267,
+      -11.7750959
+    ],
+    "rotation": "(0.0, 4.0, 0.0)"
+  },
+  {
+    "name": "Decor - Freestanding Coat Tree",
+    "id": -470640,
+    "parent": "06 - Windows, performance notices and personal details",
+    "min": [
+      12.4879589,
+      6.32700062,
+      -23.46767
+    ],
+    "max": [
+      13.5120411,
+      8.423728,
+      -22.4323311
+    ],
+    "rotation": "(0.0, 46.0, 0.0)"
+  },
+  {
+    "name": "Decor - Southwest Six-Pane Window",
+    "id": -471368,
+    "parent": "06 - Windows, performance notices and personal details",
+    "min": [
+      13.9613323,
+      8.160076,
+      -8.650001
+    ],
+    "max": [
+      14.2279987,
+      10.5399246,
+      -6.84999943
+    ],
+    "rotation": "(0.0, 270.0, 0.0)"
+  },
+  {
+    "name": "Decor - Southwest Six-Pane Window",
+    "id": -471618,
+    "parent": "06 - Windows, performance notices and personal details",
+    "min": [
+      13.9613323,
+      8.160076,
+      -23.5
+    ],
+    "max": [
+      14.2279987,
+      10.5399246,
+      -21.7
+    ],
+    "rotation": "(0.0, 270.0, 0.0)"
+  },
+  {
+    "name": "Decor - Southwest Six-Pane Window",
+    "id": -471868,
+    "parent": "06 - Windows, performance notices and personal details",
+    "min": [
+      -3.69999933,
+      8.160076,
+      -24.682
+    ],
+    "max": [
+      -1.89999914,
+      10.5399246,
+      -24.4153328
+    ],
+    "rotation": "(0.0, 180.0, 0.0)"
+  },
+  {
+    "name": "Decor - Southwest Six-Pane Window",
+    "id": -472118,
+    "parent": "06 - Windows, performance notices and personal details",
+    "min": [
+      5.19999838,
+      8.160076,
+      -24.682
+    ],
+    "max": [
+      6.99999857,
+      10.5399246,
+      -24.4153328
+    ],
+    "rotation": "(0.0, 180.0, 0.0)"
+  },
+  {
+    "name": "Decor - Wanted notice - 1",
+    "id": -472528,
+    "parent": "06 - Windows, performance notices and personal details",
+    "min": [
+      -3.91829967,
+      8.65,
+      -4.82555
+    ],
+    "max": [
+      -2.88169956,
+      10.0735,
+      -4.727
+    ],
+    "rotation": "(0.0, 180.0, 0.0)"
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": -472626,
+    "parent": "Fitted lantern 13.968 -12.95",
+    "min": [
+      13.8873615,
+      8.950001,
+      -13.0999994
+    ],
+    "max": [
+      14.1736374,
+      10.0179863,
+      -12.8
+    ],
+    "rotation": "(0.0, 90.0, 0.0)"
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": -472684,
+    "parent": "Fitted lantern 13.15 -24.422",
+    "min": [
+      13.0,
+      8.950001,
+      -24.627636
+    ],
+    "max": [
+      13.2999992,
+      10.0179863,
+      -24.3413582
+    ],
+    "rotation": "(0.0, 180.0, 0.0)"
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": -472742,
+    "parent": "Fitted lantern -5.4 -24.422",
+    "min": [
+      -5.55,
+      8.950001,
+      -24.627636
+    ],
+    "max": [
+      -5.25,
+      10.0179863,
+      -24.3413582
+    ],
+    "rotation": "(0.0, 180.0, 0.0)"
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": -472800,
+    "parent": "Fitted lantern 6.8 -4.987",
+    "min": [
+      6.65,
+      8.950001,
+      -5.067638
+    ],
+    "max": [
+      6.95000029,
+      10.0179863,
+      -4.781363
+    ],
+    "rotation": "(0.0, 0.0, 0.0)"
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "id": -472858,
+    "parent": "Fitted lantern -0.8 -4.987",
+    "min": [
+      -0.950000048,
+      8.950001,
+      -5.067638
+    ],
+    "max": [
+      -0.65,
+      10.0179863,
+      -4.781363
+    ],
+    "rotation": "(0.0, 0.0, 0.0)"
+  },
+  {
+    "name": "Decor - boot-rain-dirty-a",
+    "id": -472912,
+    "parent": "06 - Windows, performance notices and personal details",
+    "min": [
+      12.4295092,
+      6.32700062,
+      -23.795
+    ],
+    "max": [
+      12.6704912,
+      6.755419,
+      -23.505
+    ],
+    "rotation": "(0.0, 35.0, 0.0)"
+  },
+  {
+    "name": "Decor - boot-rain-dirty-b",
+    "id": -472924,
+    "parent": "06 - Windows, performance notices and personal details",
+    "min": [
+      12.8473015,
+      6.32700062,
+      -24.145
+    ],
+    "max": [
+      13.0526981,
+      6.7364645,
+      -23.855
+    ],
+    "rotation": "(0.0, 27.0, 0.0)"
+  }
+]

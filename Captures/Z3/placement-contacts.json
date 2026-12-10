@@ -1,0 +1,1010 @@
+[
+  {
+    "name": "Floor seated bearing post -40.792 -24.438",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -7.406 -24.438",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -40.792 -18",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -7.406 -18",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -40.792 -11.2",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -7.406 -11.2",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -40.792 -5.054",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -7.406 -5.054",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -16.2 -24.428",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -16.2 -18",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -16.2 -5.054",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -34 -24.548",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -32 -24.548",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -19.9 -24.548",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -11.5 -24.548",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -32 -4.904",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -21.3 -4.904",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Floor seated bearing post -11.5 -4.904",
+    "role": "roof bearing post",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-full-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.4260006,
+    "low": 7.4260006,
+    "error": 0.0
+  },
+  {
+    "name": "Roulette table oak case and walnut trestles",
+    "role": "roulette table trestles",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Braced oak bar stool -32.5 -13.7",
+    "role": "bar stool feet",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Braced oak bar stool -30.6 -13.7",
+    "role": "bar stool feet",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Braced oak bar stool -35.2 -11.4",
+    "role": "bar stool feet",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Braced oak bar stool -29.8 -7.7",
+    "role": "bar stool feet",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Green felt eight-sided card table",
+    "role": "poker table feet",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decorative pause card - Controls",
+    "role": "pause-menu world card",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decorative pause card - Audio",
+    "role": "pause-menu world card",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decorative pause card - Resume",
+    "role": "pause-menu world card",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.215001,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-b",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Oxblood felt eight-sided poker table",
+    "role": "poker table feet",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decorative pause card - Restart",
+    "role": "pause-menu world card",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decorative pause card - Main Menu",
+    "role": "pause-menu world card",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decorative pause card - Quit",
+    "role": "pause-menu world card",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - coins-pile-small-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-full-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.21500063,
+    "low": 7.21500063,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-b",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.33100033,
+    "low": 6.33100033,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.359999,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.360001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.359999,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.359999,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.359999,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.360001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.36,
+    "low": 8.36,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.179999,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.179999,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.179999,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.179999,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.179999,
+    "error": -9.536743E-07
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-full-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.18,
+    "low": 9.18,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-ink-quill-a",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.571531,
+    "low": 7.571531,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - pouch-money-small-standing-closed-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.571531,
+    "low": 7.571531,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - coins-columns-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.571531,
+    "low": 7.571531,
+    "error": 0.0
+  },
+  {
+    "name": "Braced oak bar stool -28 -21.8",
+    "role": "bar stool feet",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Braced oak bar stool -23 -21.8",
+    "role": "bar stool feet",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Fitted low oak refill cradle support",
+    "role": "original refill barrel support",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - cabinet-ground-wood",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - pouch-money-small-standing-opened-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.470062,
+    "low": 7.470062,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chest-wooden-round-small-fantasy",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "West window settle and unfinished small supper",
+    "role": "west settle feet",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - table-round-b-fantasy",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bread-bowl",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.057793,
+    "low": 7.057793,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - beer-glass-wood-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.057793,
+    "low": 7.057793,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bottle-beer-empty-summer-camp",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.057793,
+    "low": 7.057793,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - candle-table-a-lit-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 7.057793,
+    "low": 7.057793,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chair-dinner-farm-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - haversack-closed",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 6.927,
+    "low": 6.92700052,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Decor - crate-wood-a-short-fantasy",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bag-standing-farm",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - pouch-money-small-lying-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 6.68621,
+    "low": 6.68621,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - bucket-wooden-a-fantasy",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - broom-farm",
+    "role": "floor-seated broom leaning on wall",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32700062,
+    "error": 4.76837158E-07
+  },
+  {
+    "name": "Decor - crate-wood-a-short-fantasy",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - basket-bun-wheat-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 6.67979574,
+    "low": 6.67979574,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - Freestanding Coat Tree",
+    "role": "coat tree on floor",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.32699966,
+    "error": -4.76837158E-07
+  },
+  {
+    "name": "Decor - boot-rain-dirty-a",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - boot-rain-dirty-b",
+    "role": "floor prop",
+    "floor": true,
+    "support": 6.327,
+    "low": 6.327,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.72,
+    "low": 9.72,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.72,
+    "low": 9.72,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.72,
+    "low": 9.72,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - chandelier-candle-a-fantasy",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 9.72,
+    "low": 9.72,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.95,
+    "error": 0.0
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  },
+  {
+    "name": "Decor - lantern-storm",
+    "role": "tabletop or shelf prop",
+    "floor": false,
+    "support": 8.95,
+    "low": 8.950001,
+    "error": 9.536743E-07
+  }
+]

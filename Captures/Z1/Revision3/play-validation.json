@@ -1,0 +1,62 @@
+{
+  "time": 22.1288147,
+  "frame": 2411,
+  "paths": [
+    {
+      "name": "Charger 1",
+      "onMesh": true,
+      "success": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Charger 2",
+      "onMesh": true,
+      "success": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Chair Thrower 2",
+      "onMesh": true,
+      "success": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Chair Thrower 1",
+      "onMesh": true,
+      "success": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Haymaker 1",
+      "onMesh": true,
+      "success": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Powder Keg 1",
+      "onMesh": true,
+      "success": true,
+      "status": "PathComplete"
+    },
+    {
+      "name": "Powder Keg 2",
+      "onMesh": true,
+      "success": true,
+      "status": "PathComplete"
+    }
+  ],
+  "movementBlockers": [],
+  "recipeViewBlockers": [],
+  "refillAccess": [
+    {
+      "name": "Beer Tap",
+      "artBlockers": []
+    },
+    {
+      "name": "Barrel Centre",
+      "artBlockers": []
+    }
+  ],
+  "activeZ1": 7,
+  "gate": true
+}

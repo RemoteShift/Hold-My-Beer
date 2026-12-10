@@ -1,0 +1,7 @@
+Refill locations unchanged. Tap accent retained; barrel accent copied from Level 1 (intensity 40, range 3.705794, spot angle 52.82618). Added fitted support beneath the original barrel stand.
+Blueprint dashed boundary is the stairwell railing. Replaced its lounge-facing visual with solid timber panelling; retained stair flights, real stair handrails, the arrival opening and every original collider.
+Removed duplicated tabletop sets and rebuilt four separated, supported drink/snack settings. Moved the settle beside the stair enclosure, gave its coat tree/boots/bag separate footprints, and cleared chairs from the small round tables. Original pushable chairs retained.
+Removed the redundant overlapping shelf assembly, separated service stock, rebuilt bar stools at useful seat height and moved them out of the Powder Keg's footprint. Floor supports and boiler label brackets now meet their surfaces.
+Windows, notices, trophies, wall signs and lantern backplates fitted to their actual wall/post planes. Shifted the east bar sconce into the gap between shelf banks.
+East and north joinery back faces brought into the wall finish; recipe alcove pilasters/header now have fitted wall-bearing blocks.
+Added a supported wall service cabinet with bread, a metal jug and a closed service tin; kept the centre of the room open and rebuilt wear at the new furniture positions.
